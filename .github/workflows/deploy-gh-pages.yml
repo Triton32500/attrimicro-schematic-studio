@@ -24,7 +24,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
-          cache: "pnpm"
+        # corepack provides pnpm; cache disabled to avoid PATH lookup issues
       - name: Enable corepack
         run: corepack enable
       - name: Install
