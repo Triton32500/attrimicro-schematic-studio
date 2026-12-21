@@ -1,0 +1,9 @@
+* 555 Timer - Astable Multivibrator
+* Basic old IC example
+V1 VCC 0 DC 5
+R1 VCC TRIG 10k
+R2 TRIG THRESH 10k
+C1 THRESH 0 10n
+X1 TRIG THRESH OUT VCC 0 555
+.tran 1u 10m
+.end
