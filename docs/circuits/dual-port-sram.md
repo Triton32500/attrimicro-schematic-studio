@@ -1,6 +1,6 @@
 # Dual-Port SRAM
 
-*Electronic Circuits Study â€” Memory*
+*Electronic Circuits Study â€" Memory*
 
 ---
 

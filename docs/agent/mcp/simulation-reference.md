@@ -104,8 +104,8 @@ and `timing.remoteWaitMs` (preparation and GET headers, not body).
 
 ## Batch and history
 
-`simulation_batch` prepares 1–16 points from one saved Project revision.
-Use `prepare-batch` with `items:[{id,folderId},…]` for separate nominal folders.
+`simulation_batch` prepares 1-16 points from one saved Project revision.
+Use `prepare-batch` with `items:[{id,folderId},...]` for separate nominal folders.
 For a version-1 sweep save the entire `runPlan` with `simulation_edit`.
 For example, on a copy of the SKY130 OTA AC folder, use the actual binding
 and Instance IDs for the load.
@@ -158,7 +158,7 @@ setplot noise2
 write out.raw all
 ```
 
-`prepare-plot` presets (`preset:{kind:"ac",analysisIndex:0,signals:[…]}`):
+`prepare-plot` presets (`preset:{kind:"ac",analysisIndex:0,signals:[...]}`):
 DC/TRAN linear, AC log frequency with magnitude and phase, Noise log
 frequency/density. It copies an editable template and `plot.json` into
 `plots/<name>/`, never overwriting (edit it or choose a new name), and runs

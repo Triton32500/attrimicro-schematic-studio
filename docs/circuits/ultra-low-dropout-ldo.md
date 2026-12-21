@@ -1,6 +1,6 @@
 # Ultra-Low Dropout LDO
 
-*Electronic Circuits Study â€” LDO*
+*Electronic Circuits Study â€" LDO*
 
 ---
 

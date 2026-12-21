@@ -1,6 +1,6 @@
 # Split-ADC (Calibration)
 
-*Electronic Circuits Study â€” ADC*
+*Electronic Circuits Study â€" ADC*
 
 ---
 

@@ -43,7 +43,7 @@ integration is [PowerPoint local deployment](powerpoint-local.md).
   JSON sent in chunks of at most 30,000 characters and joined in any order;
   [`taskpane.js`](../../apps/editor/public/office/taskpane.js) speaks the same.
 - Picture tags: `AC_FORMAT` = `analog-canvas-office-v1`, `AC_NAME`,
-  `AC_DOCUMENT` (the Cell shown), `AC_PROJECT_N` and `AC_PROJECT_0`… (the
+  `AC_DOCUMENT` (the Cell shown), `AC_PROJECT_N` and `AC_PROJECT_0`... (the
   Project text in 30,000-character parts). The picture is named
   `Analog Canvas: <name>`.
 - `/office/` is the install page and links the manifest.

@@ -1,6 +1,6 @@
 # Phase Margin and Control System Theory in Analog Design
 
-*Analog IC Design — Medium/Advanced*
+*Analog IC Design - Medium/Advanced*
 
 ---
 
@@ -37,7 +37,7 @@ PM = 180° + \angle L(j\omega_{0dB})
 \]
 
 - PM > 60°: well-damped, stable.
-- PM 45–60°: acceptable.
+- PM 45-60°: acceptable.
 - PM < 30°: ringing/overshoot, near instability.
 - PM < 0°: unstable (oscillation).
 
@@ -118,7 +118,7 @@ Output capacitor ESR creates a zero; load current changes pole. PM varies with l
 
 ### PLL
 
-Loop filter (charge pump + RC) sets PM. Damping factor \(\zeta\) relates to PM. Typical PM 45–60°.
+Loop filter (charge pump + RC) sets PM. Damping factor \(\zeta\) relates to PM. Typical PM 45-60°.
 
 ### Buck converter
 

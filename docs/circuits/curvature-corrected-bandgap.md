@@ -1,6 +1,6 @@
 # Curvature-Corrected Bandgap
 
-*Electronic Circuits Study â€” Bandgap*
+*Electronic Circuits Study â€" Bandgap*
 
 ---
 

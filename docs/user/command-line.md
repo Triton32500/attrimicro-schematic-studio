@@ -135,7 +135,7 @@ and keep the previous reader and original bytes for rollback.
 
 | Surface           | Input and output                                            | Support boundary                                                                                                         |
 | ----------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Project file      | Read schemas 24–93, write 93                                | Supported migration through Canvas. Internal object fields are private. A plugin limited to 89 must decline edits to 93. |
+| Project file      | Read schemas 24-93, write 93                                | Supported migration through Canvas. Internal object fields are private. A plugin limited to 89 must decline edits to 93. |
 | RNL               | Read and write 0.4                                          | Supported interchange. Check drawing and connectivity independently.                                                     |
 | EDA Source        | Read 2 and 3, write 3                                       | Supported Cell interchange. Use release schemas and golden examples.                                                     |
 | Agent API and MCP | Agent API 3.0 requests and replies via the released adapter | Supported documented operations with granted scopes. No direct database access.                                          |
@@ -207,7 +207,7 @@ node canvas-local.mjs check ota --version 0.17.164 --runtime runtime.json --json
 ```
 
 The workspace must have one saved source Testbench for
-`sky130-core-continuous-ngspice46-v1` with 1–23 Specs. The headless report stops at 24 rows, so a full report is refused as potentially incomplete. The command
+`sky130-core-continuous-ngspice46-v1` with 1-23 Specs. The headless report stops at 24 rows, so a full report is refused as potentially incomplete. The command
 runs ngspice 46 WebAssembly locally. It never installs a release, signs in,
 submits a job or writes to the Project.
 
@@ -241,7 +241,7 @@ file hashes and `measurements` with values, units and Spec judgments.
 
 The Gallery and Cloud Projects need the website. Open the
 workspace's `project.icproj.json` in the web editor (**File → Import →
-Project File…**) to continue there. [Local workspaces](../agent/local-workspace.md)
+Project File...**) to continue there. [Local workspaces](../agent/local-workspace.md)
 describe the underlying mode.
 
 ## Device lookup

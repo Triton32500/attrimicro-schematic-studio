@@ -54,7 +54,7 @@ alone. An editor page loaded before it could plan lists answers
 `editor.semantic-control`).
 
 Choose [batch mode](../shared/authoring.md#batches-and-limits) on focused Circuit tools or `apply_actions`. Default `mode:"all"` commits edits together as one Undo step or refuses them all. `apply_actions` keeps every action family (Cell structure, reset,
-history). A refusal names its action as `actions[i] (kind): …` with
+history). A refusal names its action as `actions[i] (kind): ...` with
 `actionIndex` and `actionKind`; `ACTION_COMPILE_FAILED` also lists every
 refused action in `issues`.
 
@@ -62,7 +62,7 @@ In an atomic `apply_actions` call, wires may name pins of parts the same list
 places; a wire given a new pin's coordinates needs them from a Snapshot
 (`pins` read) first. Several `connect` actions share one call,
 planned in order and committed once (one Undo); a failure leaves no wiring
-and names its connect, `actions[i] (connect): Wire N (<from> → <to>): …`.
+and names its connect, `actions[i] (connect): Wire N (<from> → <to>): ...`.
 `wireIntent` takes one intent or an ordered array. Multiple taps on one original Route may use pre-batch Route/leg IDs;
 the planner follows split children.
 
@@ -200,7 +200,7 @@ in `total`; diagnostics `inspect` lists everything.
   `diagnosticGroups` (arrays of `diagnostics`, `added`, `removed`) for a union.
   For example, add `wireOrdinals:[9]` for the ninth wire's plan. For current
   connectivity, use `connectivity` with `refresh:true` separately.
-- For ordered pages set `limit` (1–1000), then repeat the same selection
+- For ordered pages set `limit` (1-1000), then repeat the same selection
   with `cursor:nextCursor` until `coverage.complete`. Concatenate corresponding
   top-level and diagnostic delta arrays in order, keeping duplicates.
   `total`, `matched` and `returned` distinguish an empty match from omitted
@@ -466,7 +466,7 @@ records:
 
 - Header after the title line: `* @RNL(type="header") { @USE-PACKAGE(name="rnl-std-all", version="0.4"); @VERSION("0.4")}`
   (`//` comments in Spectre). A subcircuit's records go between its `.subckt`
-  and `.ends`, in `* @RNL { … }`; the file level's after the header.
+  and `.ends`, in `* @RNL { ... }`; the file level's after the header.
 
 <!-- End RNL version guidance -->
 

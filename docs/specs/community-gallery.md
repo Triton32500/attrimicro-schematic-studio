@@ -113,16 +113,16 @@ restrictive CSP.
   the Gallery wall has no bulk-download button or menu.
 - No account is blocked for how it reads or writes; the account blocks and
   trap circuits of before 2026-11-09 are retired with their records.
-- Gallery `GET` and `HEAD` requests (`/api/gallery` and `/api/gallery/…`)
+- Gallery `GET` and `HEAD` requests (`/api/gallery` and `/api/gallery/...`)
   bypass the API flood limiter, including Projects, previews, reference
   images and bulk netlists. Private and owner-only routes still authenticate.
   Other `/api/*` requests keep a flood limit of 1200 requests a minute per
   client address (Workers rate limiting, `API_RATE_LIMITER`). Past it:
-  `429 {"error":"too-many-requests","retryAfterSeconds":60,"usage":…}` with
+  `429 {"error":"too-many-requests","retryAfterSeconds":60,"usage":...}` with
   `Retry-After: 60`. It is neither a download quota nor a daily allowance.
   Also uncounted: the
   Owner's backup and smoke credentials, requests with no client address, and
-  `/api/arena/…`, which is forwarded unchanged. A failing limiter lets
+  `/api/arena/...`, which is forwarded unchanged. A failing limiter lets
   requests through.
 
 ## Public surface
@@ -205,7 +205,7 @@ restrictive CSP.
   drawn blocks, or hide them to show top-level circuits only), `reference=0` (no reference image from its author; not
   offered on a dataset's wall), `sim=1` (entries with a Sim mark visible to this reader), `liked=1` (signed
   out selects none),
-  `parts=0-10,…` (ANY taxonomy size; a key the taxonomy no longer has reads
+  `parts=0-10,...` (ANY taxonomy size; a key the taxonomy no longer has reads
   as the size holding its lower bound, `41-` as `31-`; one no size holds
   narrows nothing), `q`, authorized
   `attention`/`reason`.
@@ -321,7 +321,7 @@ restrictive CSP.
   During a search a `matchReason` comes first in that line (`Tag · op amp`,
   `In the description`, `By the author`, `In the technical details`); the card keeps
   its size. An opened card whose function came from the platform says so
-  (`Classified by the platform: DAC · Current Steering`, `…, reviewed:`).
+  (`Classified by the platform: DAC · Current Steering`, `..., reviewed:`).
   Search and filters use all published tags.
 - A dataset tile titled `<Dataset> #<n> · <name>` shows `<name>`; its byline
   carries the number (`Image2Net #746 (redrawn) · Nov 11`). A like count of 0
@@ -444,7 +444,7 @@ diagrams`.
   `icm.gallery-filters.v1`; a link naming any narrowing replaces it. `q` and
   `netlist` live only in the URL and any reload clears them, returning to the
   stored `tier`. Returning from another page or My
-  shelf restores the tab’s last matching wall and reading position after
+  shelf restores the tab's last matching wall and reading position after
   confirming the reader, while fresh ordinary and pinned pages load. The list
   supplies its opaque reader scope in `X-Gallery-Reader`; a response without
   it can be displayed but cannot supply a saved wall. A
@@ -526,7 +526,7 @@ A phone (`(max-width: 700px) and (pointer: coarse)`,
 `apps/editor/src/phone-viewing.ts`) browses the Gallery and views circuits;
 drawing needs a computer or a tablet. `/g/<id>` shows the circuit's preview,
 Feedback with the same reading and posting rules as the opened tile,
-facts, description, tags, its SPICE netlist on request and the card’s sharing actions.
+facts, description, tags, its SPICE netlist on request and the card's sharing actions.
 `/editor` says to draw on a computer or a tablet and links the Gallery.
 Neither loads the editor or preloads it. "Open the editor anyway" opens it for that tab
 (`icm.phone-editor` in sessionStorage).
@@ -656,7 +656,7 @@ resetsAt, exempt}`. Updates spend nothing.
 - Bound requests send `cloudProjectId` and `expectedGalleryEntryId`; the Durable
   Object scopes the draft to the account, answers 409 on a changed link, and
   commits publication and link atomically without saving the draft.
-- **Use an existing Gallery publication…** retargets an unlinked saved draft,
+- **Use an existing Gallery publication...** retargets an unlinked saved draft,
   keeping id, byline, likes and history and retiring the old link; nothing
   matches automatically. **Publish as a new entry** leaves the old entry.
 
@@ -681,7 +681,7 @@ the open Project when Publish opens; the Worker does not.
   severity) in any Cell;
   `subject` is the part the label names.
 - The Publish dialog lists each failure with its count and up to 8 findings
-  ("… and N more"). **Arrange labels** runs `arrange-labels` with
+  ("... and N more"). **Arrange labels** runs `arrange-labels` with
   `includeManual` on the parts whose labels `label-clearance` names (free text
   and Net labels stay; only reported parts move, by the repair rules of
   names-and-labels.md), as one undoable transaction, then evaluates the
@@ -698,7 +698,7 @@ the open Project when Publish opens; the Worker does not.
   with a reason shown to the submitter.
 - `GET /api/gallery/mine`: own entries with `status`, `rejectReason`,
   `recycledAt`, `likes`, `withdrawnByCurator`; `scope=ai-seats` for AI seats
-  (others 403 `ai-accounts-only`; unknown 400 `invalid-scope`). With `limit` (1–60), the AI list returns `entries`, `total` and an opaque `nextCursor` scoped to its optional `status`. Continue newest first after the last creation time and ID. The unpaged request retains its original response.
+  (others 403 `ai-accounts-only`; unknown 400 `invalid-scope`). With `limit` (1-60), the AI list returns `entries`, `total` and an opaque `nextCursor` scoped to its optional `status`. Continue newest first after the last creation time and ID. The unpaged request retains its original response.
 - The account page's Statistics tab shows the Gallery's (`source=community|datasets`
   picks its stores, all by default); an account's own are in its
   [Profile Insights](#directory-and-insights). Both read:
@@ -720,7 +720,7 @@ aiGenerated,netlistable,simulatable}`; `simulatable`: it carries a
     likes received; `types` (each circuit's first tag of a circuit-function
     group, the boards' rule; null untagged), the 12 most used `tags`,
     `devices` by kind, `sizes` (the component ranges), `transistorBins`
-    (0, 1–5, 6–10, 11–20, 21–50, 51+) and `weeks` (the last 16, Monday UTC,
+    (0, 1-5, 6-10, 11-20, 21-50, 51+) and `weeks` (the last 16, Monday UTC,
     people and AI).
   - Devices are the drawn parts of the top Cell and of each called Cell, once
     per call: NMOS, PMOS, BJT, JFET, resistor, capacitor, inductor, diode, source,
@@ -800,9 +800,9 @@ aiGenerated,netlistable,simulatable}`; `simulatable`: it carries a
   re-serialization do not. Reading a public entry's history is
   open to anyone; a private one's, and restoring, to moderators and the
   owner.
-- `GET …/versions` (newest first), `…/versions/<versionId>/preview.svg`,
-  `…/versions/<versionId>/project` (`no-store`, folders only for testbench
-  readers), `POST …/versions/<versionId>/restore` (snapshots first; keeps status
+- `GET .../versions` (newest first), `.../versions/<versionId>/preview.svg`,
+  `.../versions/<versionId>/project` (`no-store`, folders only for testbench
+  readers), `POST .../versions/<versionId>/restore` (snapshots first; keeps status
   and byline).
 - Compare matches by stable Cell and Instance ids (delete/recreate is
   add/remove), comparing parameters, placement, labels, definitions and
@@ -897,7 +897,7 @@ aiGenerated,netlistable,simulatable}`; `simulatable`: it carries a
 ### Contributor portfolios
 
 - `/@username` and `GET /api/gallery/portfolio/<username>` resolve current
-  and former names to one account. Use lowercase canonical URLs and 3–30
+  and former names to one account. Use lowercase canonical URLs and 3-30
   ASCII letters, digits, hyphens or underscores. Reserve service, official
   and AI seat names. AuthDO serializes case-insensitive claims from both
   regions, retains aliases permanently and removes the profile on account
@@ -1115,7 +1115,7 @@ status, checkedAt, folders}` → `{recorded: true, check}`. The server makes the
     stored now are 409 `stale-content`, checked again as the verdict is written;
     an entry without a testbench is 409 `no-testbench`. The verdict replaces the
     entry's, with `origin: "local"`.
-- `node scripts/gallery-sim-verify.mjs ID…|--all [--apply]` is that check: the
+- `node scripts/gallery-sim-verify.mjs ID...|--all [--apply]` is that check: the
   headless engine (output/headless) prepares each folder under the Profile its
   experiment names, runs it through `routeNgspiceSimulationRequest` with the
   local ngspice and local model files, and judges it. Dry run without `--apply`.
@@ -1161,7 +1161,7 @@ simulator, reason?, origin?, folders}` with per-Spec condition, value, unit and
   Ids are `<prefix>-<id>` (`ag-308`); community ids never contain a hyphen;
   routes dispatch by id; feed and tags take `source=<key>` for one dataset's
   wall. A key the Gallery does not have answers
-  `400 {"error":"unknown-source","sources":[…]}`, never the whole wall.
+  `400 {"error":"unknown-source","sources":[...]}`, never the whole wall.
 - Without `source`, the feed and tags answer the community wall with every
   dataset in it (#1697): one order across the stores (each row's cursor resumes
   them all), totals, `filterCounts` and tag counts summed, `sources` each
@@ -1201,7 +1201,7 @@ createdAt?, parentEntryId?}]}` (≤10), validated like submissions with the pref
   `invalid-parent`; `null` clears an existing link and omitting it preserves
   it on update); existing ids are replaced in place (version kept); per-entry
   `{id, ok, created, previewRevision}` or `{id, ok: false, error}`. Imports
-  post from the CLI with `pnpm gallery:import-batches … --post`
+  post from the CLI with `pnpm gallery:import-batches ... --post`
   ([Batch drawing](../agent/batch-drawing.md)).
 - API tokens (#1769, "Owner tokens" when the Owner's): one labelled token per
   machine or CI. The Owner's opens community submissions/updates, dataset entry
@@ -1213,7 +1213,7 @@ createdAt?, parentEntryId?}]}` (≤10), validated like submissions with the pref
   ([device tokens](web-agent-session.md#device-tokens)).
   A person's own same-origin session (else 401; 403 for an AI account) mints
   one with `POST /api/auth/owner-tokens {label, term?}` → `{id, label, token,
-createdAt, expiresAt}` (`acot_…`, shown once; AuthDO keeps its SHA-256),
+createdAt, expiresAt}` (`acot_...`, shown once; AuthDO keeps its SHA-256),
   lists that account's with `GET /api/auth/owner-tokens` → `{tokens: [{id,
 label, createdAt, lastUsedAt, expiresAt}]}`, and revokes one of them with
   `DELETE /api/auth/owner-tokens/<id>`.
@@ -1275,12 +1275,12 @@ true` in `config/gallery-sources.json` (AnalogGenie, MIT; CircuitThink,
 [{id, name, verdict, category, detail, reason, families, components,
 previewRevision, figureRevision}]}`, every listed one; the page sorts,
   filters and counts them itself.
-- `GET …/comparisons/<id>` → `{id, sourceNetlist}`: the dataset's own
+- `GET .../comparisons/<id>` → `{id, sourceNetlist}`: the dataset's own
   netlist. Our netlist is the entry's netlist alone
   (`GET /api/gallery/<id>?summary=1&netlist=spice`), which spends no open.
-- `GET …/comparisons/<id>/figure[?v=<figureRevision>]` → the original figure
+- `GET .../comparisons/<id>/figure[?v=<figureRevision>]` → the original figure
   (`image/png`, `image/jpeg` or `image/webp`), immutable when `v` names it.
-- `POST …/comparisons` (Owner session or Owner token, as the entry import):
+- `POST .../comparisons` (Owner session or Owner token, as the entry import):
   `{comparisons: [{id, verdict, category?, detail?, reason?, families?,
 sourceNetlist?, figure?: {type, data}}]}` (≤10; `data` base64, ≤512 KB
   decoded, its bytes the named type; `families` from MOS, BJT, Op-amp,
@@ -1306,7 +1306,7 @@ narrower keeps the three tabs together above the page actions.
   passes and author, and marks the selected drawing.
 - Search, Source, Sort and filter chips stay above the list. Tags, authors
   and My drawings open over the page without shifting the list. Each
-  source shows its count, … while pending or ! on failure. All sources
+  source shows its count, ... while pending or ! on failure. All sources
   includes each available queue. Netlist filters the Gallery extraction mark.
 - Original retains queue order. Newest, Most liked and Open issues sort
   by descending creation time, likes and current open issues. Least
@@ -1329,7 +1329,7 @@ narrower keeps the three tabs together above the page actions.
   previews at low priority. Changing drawings cancels obsolete work.
 - Previous, list position and Next precede the title and Like count. The
   title reveals the full name, author, fixes, id, source, device count and
-  revision. Feedback counts and Pass this version… stay in the toolbar.
+  revision. Feedback counts and Pass this version... stay in the toolbar.
 - The drawing shares the upper workspace with its reference when available
   and otherwise uses the full width. Each picture zooms in place by wheel.
   Redraw offers Auto check and Open ↗ in a new editor tab. Publishing there
@@ -1348,12 +1348,12 @@ narrower keeps the three tabs together above the page actions.
   uses the icons inside the composer to flag an issue or send a comment
   (the default). Ctrl+Enter sends the selected kind. The posted item is
   selected in the list.
-  Pass this version… asks once more, naming the version. A drawing's author comments on it but
+  Pass this version... asks once more, naming the version. A drawing's author comments on it but
   neither submits an issue nor passes it. Visitors get no composer.
 - Each picture offers Select, Pan, Fit and enlargement. Signed-in readers
   can Box a region at any zoom. Inspecting a device or SPICE row leaves
-  the draft unchanged. **Comment at …** attaches the selected device on
-  its side. **Point at … instead** replaces a location. Clearing the chip
+  the draft unchanged. **Comment at ...** attaches the selected device on
+  its side. **Point at ... instead** replaces a location. Clearing the chip
   targets the whole drawing.
 - Each SPICE view numbers the original lines, colors comments and directives,
   wraps or expands on request and folds subcircuits. Tools appear inside
@@ -1405,7 +1405,7 @@ narrower keeps the three tabs together above the page actions.
   our picture; a click keeps them.
 - The address keeps the list (`?scope=<random|community|key>`, `&refs=0|1`
   when the reference filter differs from its default, `&author=`,
-  `&mine=<all|flagged|passed|no-reference>`, `&tags=<tag,…>`). A linked
+  `&mine=<all|flagged|passed|no-reference>`, `&tags=<tag,...>`). A linked
   drawing can open outside that list. Back to browsing returns to the list
   with its filters. A Gallery tile's feedback opens from its card
   ([Search, tags and authors](#search-tags-and-authors)). Statistics shows the Owner each person's reviews,
@@ -1478,29 +1478,29 @@ referenceRevision?`. `POST` accepts `{revision, kind, flags?, note, anchor?}`
   and returns `{review}`. Cached pages can still send `verdict` and `marks`.
   A signed-out write returns 401. When supplied, `X-Canvas-Reviewer` must match
   the authenticated account or the write returns 409 `account-changed`.
-  Owner resolves with `PATCH …/reviews/<reviewId>` and `{resolved: true}`.
+  Owner resolves with `PATCH .../reviews/<reviewId>` and `{resolved: true}`.
   The issue's author retags with `{flags}`. Other accounts get 403
   `not-yours` for a tag edit. The region holding the review writes either.
   Use a fresh `Idempotency-Key` for each tag edit and repeat that key when
   retrying the same edit.
-- `PATCH …/reviews/<messageId>` with the comment, reply, issue or pass ID,
+- `PATCH .../reviews/<messageId>` with the comment, reply, issue or pass ID,
   its original `revision` and an `action` of `edit` (with `note`), `delete`,
   `undo` (with the deletion key in `deletion`) or `withdraw` goes to that
   message's writer region. Use a fresh `Idempotency-Key` per change and keep
   it on retry. A wrong revision or superseded action returns 409. Undo is
   offered for up to 15 seconds, with 30 seconds from deletion for delivery.
   The tab retains unconfirmed changes for retry under the same account.
-- `…/reviews/<reviewId>/replies/intent` prepares a submission key.
+- `.../reviews/<reviewId>/replies/intent` prepares a submission key.
   The note is required and ≤1000 characters. A changed session rejects the
   browser's expected reviewer with 409 `reviewer-changed`. The draft keeps
   its target and words on failure.
   Retries use the same [submission receipt](regional-actions.md#command-delivery).
-- `GET …/reviews/versions` lists the available public drawing revision hashes.
-  `GET …/reviews/versions/<revision>/preview.svg` serves the exact revision
+- `GET .../reviews/versions` lists the available public drawing revision hashes.
+  `GET .../reviews/versions/<revision>/preview.svg` serves the exact revision
   or returns 404 when it is unavailable.
 - `GET /api/gallery/review/<scope>/issues` (Owner) → `{issues, disputed}`:
   open issues counting now, and entries whose counting reviews both pass and
-  hold an open issue. `…/people` (signed in): see Fixes.
+  hold an open issue. `.../people` (signed in): see Fixes.
 
 ### Fixes
 
@@ -1533,7 +1533,7 @@ changes, addressed}]}`: remaining contributions on all versions (`reviews`:
   reference window offers it, unticked: ticked, saying they may share it,
   it is put the same way after the entry saves; a failure leaves the entry
   published and the notice says how to attach it.
-- Anyone reads it: `GET …/reference[?v=<revision>]` (immutable when
+- Anyone reads it: `GET .../reference[?v=<revision>]` (immutable when
   `v` names it). The wall and `GET /api/gallery/<id>`'s `entry` mark such
   entries (`hasReference: true`; a Reference word mark on the tile); the
   editor asks for the picture only when its entry says so. The community review queue names it (`reference:
@@ -1559,7 +1559,7 @@ tokens and codes are stored.
   single use, 10 minutes, 5 wrong guesses, 5 sends per address per UTC day.
 - `GET /api/auth/me` → `{user}`: `id`, `displayName`, `email`, `provider`,
   `role`, per-request `isAdmin`, AI `seat`, `switchedFrom`, `isOwner`.
-- `POST /api/auth/profile` (1–40 chars) and `/logout` are same-origin.
+- `POST /api/auth/profile` (1-40 chars) and `/logout` are same-origin.
 - `POST /api/auth/account/delete` `{confirm: "delete-account"}` (same-origin):
   an AI seat gets 409 `ai-account`. GalleryDO deletes the account's circuits,
   versions, likes and Cloud Projects;
@@ -1627,9 +1627,9 @@ Data and creator-credit requests recheck the authority independently.
   marks. Seats cannot rename (409) and are never reused.
 - A one-time migration moved GPT-6 Astra entries after 2026-10-07 21:50 UTC to
   `ai-designer-3`; restoring an older backup re-applies it.
-- `GET /api/auth/ai-accounts` (super-admin); `POST …/switch {userId}`
+- `GET /api/auth/ai-accounts` (super-admin); `POST .../switch {userId}`
   (same-origin) gives a 30-day seat session and parks a super-admin session in
-  HttpOnly `icm_owner_session` (path `/api/auth`); `POST …/return` restores it
+  HttpOnly `icm_owner_session` (path `/api/auth`); `POST .../return` restores it
   (signing out if none). Sign-out clears both.
 - Seat entries always carry the AI mark; seats publish 500 a day, opens are
   uncounted, and statistics count people only.
@@ -1645,13 +1645,13 @@ Admin routes require a super-admin session (`GALLERY_ADMIN_TOKEN` is retired).
   every presentation flag removes the circuit from the default list. The panel reads
   `GET /api/gallery/presentation` → `{entries, homePinnedIds}` on demand with
   an administrator session (401 without a session, 403 for other accounts).
-- From Settings or a public card’s **…** menu (**Pin**/**Unpin**,
-  **Highlight**/**Unhighlight**, **Verify**/**Unverify**, and **Readings…** on a card with readings or
+- From Settings or a public card's **...** menu (**Pin**/**Unpin**,
+  **Highlight**/**Unhighlight**, **Verify**/**Unverify**, and **Readings...** on a card with readings or
   hidden ones, which ticks the readings to show), an administrator sets or
   clears each presentation field independently on both community and dataset entries.
   `PATCH /api/gallery/<id>/presentation` takes exactly one key,
   `{"pinned": boolean}`, `{"highlighted": boolean}`, `{"verified": boolean}` or
-  `{"hiddenReadings": "all" | [name, …]}` (≤12 names, each ≤80 characters,
+  `{"hiddenReadings": "all" | [name, ...]}` (≤12 names, each ≤80 characters,
   matched ignoring case; `[]` shows every reading again) (else 400
   `invalid-fields`), with an administrator's same-origin session or an Owner
   token (another account's token: 403 `owner-only`). An ordinary author
@@ -1669,9 +1669,9 @@ Admin routes require a super-admin session (`GALLERY_ADMIN_TOKEN` is retired).
   and time recorded; `notify: true` emails the author and answers `emailed`),
   `/restore`; `DELETE /api/gallery/<id>` only from the bin
   (409 otherwise); `GET /api/gallery/recycled`, `/rejected`.
-- `GET /api/gallery/maintenance/schema-backup?table=…`: bounded pages of the
+- `GET /api/gallery/maintenance/schema-backup?table=...`: bounded pages of the
   whole store; `table=inventory` for counts and revision; missing `table` is
-  `table-required`. `GET …/automated-backup`: the same for read-only credentials
+  `table-required`. `GET .../automated-backup`: the same for read-only credentials
   (`GALLERY_BACKUP_TOKEN`; `scope=store` with `STORE_BACKUP_TOKEN`); see
   [off-site backups](../gallery-backup.md).
 - `GET|POST /api/admin/recovery`: point-in-time recovery
@@ -1692,13 +1692,13 @@ Admin routes require a super-admin session (`GALLERY_ADMIN_TOKEN` is retired).
   reads only what changed. It re-exports changed entries' netlists by `id=`
   and still re-reads everything now and then, since an export rule can
   change while Projects stay put.
-- `POST …/schema-current`: `{apply: false}` validates; `{apply: true}` converges
+- `POST .../schema-current`: `{apply: false}` validates; `{apply: true}` converges
   every Project to `CURRENT_PROJECT_FILE_VERSION` only if all are valid.
-- `POST …/netlist-badges` (`{limit?: 1..200}` → `{scanned, changed, unreadable,
+- `POST .../netlist-badges` (`{limit?: 1..200}` → `{scanned, changed, unreadable,
 ruleVersion, remaining}`) re-answers marks behind `NETLIST_MARK_RULE_VERSION`
   (bump it whenever stored answers can go stale); unreadable Projects keep their
   mark and are stamped; it also runs from `triggers.crons`.
-- `POST …/label-looks` (same-origin, ≤20 ids; fields below) brings labels to
+- `POST .../label-looks` (same-origin, ≤20 ids; fields below) brings labels to
   [names and labels](names-and-labels.md) standards. Dry runs report labels,
   Project SHA-256 and electrical/netlist invariance; `apply` needs the SHA-256
   (`stale`), refuses electrical change, and compare-and-sets
@@ -1706,8 +1706,8 @@ ruleVersion, remaining}`) re-answers marks behind `NETLIST_MARK_RULE_VERSION`
   units; `keep` exempts labels; colliding labels keep their look
   (`clearanceKept`); `legacyLooks` applies only to content saved before
   2026-09-24. Non-public rows are `not-public`.
-- `POST …/testbench-privacy`: see [Testbench privacy](#testbench-privacy).
-- `POST …/schema-restore` (same-origin, emergency) rejects regional Project
+- `POST .../testbench-privacy`: see [Testbench privacy](#testbench-privacy).
+- `POST .../schema-restore` (same-origin, emergency) rejects regional Project
   or publication stores with 409. It atomically replaces the Store tables
   from `{backup}`, including likes and their heart counts. An explicit empty
   `galleryLikes` clears likes. A legacy omission requires an empty likes table.
@@ -1742,7 +1742,7 @@ ruleVersion, remaining}`) re-answers marks behind `NETLIST_MARK_RULE_VERSION`
 | `id`, `status`, `savedAt`, `entryId`     | the row read (`entryId` for versions)                                         |
 | `sha`, `labels`, `clearanceKept`, `kept` | Project SHA-256 and the restyled, colliding and kept labels                   |
 | `legacyWithheld`                         | `legacyLooks` asked, but the content is not older than the cutoff             |
-| `changed`, `applied`, `skipped`          | outcome; `skipped` names why (`stale`, `electrical-change`, …)                |
+| `changed`, `applied`, `skipped`          | outcome; `skipped` names why (`stale`, `electrical-change`, ...)                |
 
 ## Retention and privacy
 
@@ -1791,9 +1791,9 @@ ruleVersion, remaining}`) re-answers marks behind `NETLIST_MARK_RULE_VERSION`
 - Matching is bounded; exhaustion is visible and only verified pairs show.
   Algorithm tests: `packages/netlist/src/topology-correspondence.test.ts`.
 - **Personal duplicate check** (`#2742`) compares netlists across only the
-  signed-in account's own circuits — private Cloud Projects on My shelf plus
+  signed-in account's own circuits - private Cloud Projects on My shelf plus
   unlinked active submissions from `/api/gallery/mine` (a saved Project linked
-  via `galleryEntryId` stays one logical circuit) — both as an all-pairs check
+  via `galleryEntryId` stays one logical circuit) - both as an all-pairs check
   on My shelf / My circuits and against the current Cell from Publish
   (**Check My Circuits**, excluding the edited Project and Gallery entry). It
   runs read-only in the browser Web Worker with `credentials: "same-origin"`.

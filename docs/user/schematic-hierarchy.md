@@ -15,7 +15,7 @@ under the row. Type in the filter to find Cells and instances. Roots keep
 their order while you work: Top first when the Project opens, and Cells that
 become roots later at the end. The root you work in stays expanded down to
 where you are. Every Cell command is in the tree. **Edit → Place Cell from this
-Project…** also lists the Cells you can place.
+Project...** also lists the Cells you can place.
 
 - Click a row, double-click a canvas instance, or press **E** to enter it.
   Inside a Cell the canvas shows the exact instance path: **↑** / **Shift+E**
@@ -45,7 +45,7 @@ Project…** also lists the Cells you can place.
   with a reason.
 - **Cell properties** on a row opens the Cell's one sheet: see [Cell
   Pins](#cell-pins) and [Cell parameters](#cell-parameters).
-- **Import Cell…**, in the tree footer of the Web editor, copies a Cell from
+- **Import Cell...**, in the tree footer of the Web editor, copies a Cell from
   another Cloud Project with its children, compatible external models and
   presentation in one undo step and opens it. The copy is independent;
   repeating the import opens it. A name this Project already uses gets a
@@ -58,18 +58,18 @@ the nearest surviving parent. Renaming a Cell does not change the path.
 ### Reshaping the hierarchy
 
 These commands are on a use's row menu in the tree; **New child Cell from
-selection…** is on the menu of any row of the open Cell while parts are selected
+selection...** is on the menu of any row of the open Cell while parts are selected
 on its canvas. Each is one undo step.
 One that edits a Cell with several uses says so under the command and in its
 dialog before it runs, and in the status line after.
 
 - **Make unique copy** gives one instance its own copy of its Cell (`Amp_2`),
   with the same Pins and the same Cells below.
-- **Replace Cell…** switches this use, or every use of the Cell, to another Cell
+- **Replace Cell...** switches this use, or every use of the Cell, to another Cell
   with the same Pin names. Other Cells are listed with the Pins they lack or
   add; cycles are refused. A Cell that lacks a parameter the instance overrides
   says it drops that override. A Library gate keeps its symbol.
-- **New child Cell from selection…** moves the selected parts into a new Cell.
+- **New child Cell from selection...** moves the selected parts into a new Cell.
   Each Net that leaves them becomes a Pin, parent parameters they use pass
   through, and a block takes their place. A selection may not split an
   inductor coupling.
@@ -146,7 +146,7 @@ Project-owned native models are listed under **External circuits** in the
 hierarchy panel, below the Cells. Click a model's row to open its sheet; hover
 it to **Place** it or drag it onto the canvas; **×N** lists the parts that
 place it; right-click for **Delete model** once nothing places it.
-**New external circuit…** in the panel's footer takes a SPICE `.subckt` or
+**New external circuit...** in the panel's footer takes a SPICE `.subckt` or
 Spectre `subckt` body; its name, terminal order and defaults are parsed as you
 type, and on a wide window its Pins and symbol sit beside the source. A new
 model's Pin directions start from their names, as a new Cell's do (`out` an
@@ -181,9 +181,9 @@ Library's component fold (**Community**, or **My components** on the desktop).
   your text.
 - Interface edits update all callers in one undoable step; renaming or
   removing a connected pin asks how to migrate (disconnect keeps the wire as a
-  stub). **Fork model…** makes a private copy for independent edits.
+  stub). **Fork model...** makes a private copy for independent edits.
 - A block without an applied implementation is visibly unimplemented and
-  cannot simulate; **Define implementation…** opens its source. Reviewed PDK
+  cannot simulate; **Define implementation...** opens its source. Reviewed PDK
   interfaces are read-only: set parameters on instances.
 
 The Netlist sidebar and Copy Netlist include the full applied model bodies

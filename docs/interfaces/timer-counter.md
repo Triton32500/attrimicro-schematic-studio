@@ -1,6 +1,6 @@
 # Timer / Counter
 
-*Electronic Circuits Study — Engine*
+*Electronic Circuits Study - Engine*
 
 ## Overview
 

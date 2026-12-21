@@ -1,6 +1,6 @@
 # Current Mirrors: Copying a Bias Current with Precision
 
-*Analog IC Design — Basic to Medium*
+*Analog IC Design - Basic to Medium*
 
 ---
 

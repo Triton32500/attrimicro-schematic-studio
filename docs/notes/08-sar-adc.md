@@ -1,6 +1,6 @@
 # SAR ADC: Successive Approximation in Silicon
 
-*Analog IC Design — Medium*
+*Analog IC Design - Medium*
 
 ---
 

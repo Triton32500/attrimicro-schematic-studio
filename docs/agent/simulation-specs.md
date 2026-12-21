@@ -37,7 +37,7 @@ uniquely named measurement in a reachable source file:
 - Without a condition, an annotation with a unit, label or group is
   `unconstrained` (GUI **Measured only**), not Pass. Keep all metadata and the
   condition in one annotation per measurement; each name has at most one Spec.
-- `group` is a plain token or JSON string (1–80 characters, no control
+- `group` is a plain token or JSON string (1-80 characters, no control
   characters) for display only. `label`, last, is a JSON string or compact
   single-line RichText: up to 16 text/style runs (bold, italic, subscript,
   superscript, overbar) or one inline `math` run; strings up to 256

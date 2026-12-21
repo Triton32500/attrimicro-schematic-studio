@@ -1,6 +1,6 @@
 # Series-Pass LDO
 
-*Electronic Circuits Study â€” LDO*
+*Electronic Circuits Study â€" LDO*
 
 ---
 

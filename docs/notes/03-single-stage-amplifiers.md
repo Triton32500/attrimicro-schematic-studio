@@ -1,6 +1,6 @@
 # Single-Stage Amplifiers: CS, CG, and Source Follower
 
-*Analog IC Design — Basic to Medium*
+*Analog IC Design - Basic to Medium*
 
 ---
 

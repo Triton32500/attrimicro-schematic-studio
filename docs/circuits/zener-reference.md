@@ -1,6 +1,6 @@
 # Zener Voltage Reference: Simple and Rugged
 
-*Electronic Circuits Study — References*
+*Electronic Circuits Study - References*
 
 ## Overview
 A Zener diode operated in reverse breakdown provides a stable reference voltage with minimal components.

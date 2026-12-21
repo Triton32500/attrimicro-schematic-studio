@@ -1,6 +1,6 @@
 # Sample and Hold (S/H): Freezing an Analog Voltage
 
-*Electronic Circuits Study — Data Conversion*
+*Electronic Circuits Study - Data Conversion*
 
 ## Overview
 A sample-and-hold circuit captures an analog voltage at a specific instant and holds it steady for conversion or processing.

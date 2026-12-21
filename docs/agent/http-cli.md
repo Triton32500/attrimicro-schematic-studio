@@ -6,7 +6,7 @@ before sending its Claim. See [connection rules](shared/session.md#connection).
 
 The installed adapter runs without an MCP host: run the installer's launch
 (`node <launcher>`, as a host registration does) with `--http <tool>`
-(connect, connection_status, get_context, …) and the tool's JSON arguments on
+(connect, connection_status, get_context, ...) and the tool's JSON arguments on
 standard input; the launcher passes them to the current version.
 `--http batch` runs one call per JSON line (`{"tool": "...", "args": {...}}`)
 on one session, answering each with one line. Send the next line only

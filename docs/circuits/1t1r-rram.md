@@ -1,6 +1,6 @@
 # 1T1R RRAM Cell
 
-*Electronic Circuits Study â€” Memory*
+*Electronic Circuits Study â€" Memory*
 
 ---
 

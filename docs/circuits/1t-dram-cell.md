@@ -1,6 +1,6 @@
 # 1T DRAM Cell
 
-*Electronic Circuits Study â€” Memory*
+*Electronic Circuits Study â€" Memory*
 
 ---
 

@@ -1,6 +1,6 @@
 # Gate-All-Around (GAA) FET
 
-*Electronic Circuits Study â€” MOSFET*
+*Electronic Circuits Study â€" MOSFET*
 
 ---
 

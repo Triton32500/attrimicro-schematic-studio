@@ -27,7 +27,7 @@ maintenance documentation.
 调用与注册见 references/README.md；会话所在 checkout 必须包含 `.agents/skills/`。
 
 需求明确的小任务直接实施。拆票只用于多人、多会话或真实阻塞；每票交付一条可
-验证的纵向行为。宽机械重构按原版 expand–contract 例外。用户可一次授权多个
+验证的纵向行为。宽机械重构按原版 expand-contract 例外。用户可一次授权多个
 阶段；已确认决策在阶段间继承，新事实使其失效时重新讨论。不额外重复 implement
 已包含的 tdd 和 code-review。
 

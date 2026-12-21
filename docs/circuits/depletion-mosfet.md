@@ -1,6 +1,6 @@
 # Depletion-Mode MOSFET
 
-*Electronic Circuits Study â€” MOSFET*
+*Electronic Circuits Study â€" MOSFET*
 
 ---
 

@@ -1,6 +1,6 @@
 # Bandgap Voltage Reference: Temperature-Independent Bias
 
-*Analog IC Design — Medium*
+*Analog IC Design - Medium*
 
 ---
 

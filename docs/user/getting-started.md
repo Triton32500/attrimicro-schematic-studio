@@ -18,9 +18,9 @@ Run `pnpm build` again after pulling package changes, then open the displayed
 loopback URL. The editor starts with an empty `New Circuit` Project whose one
 Cell is `dut`; nothing needs to be opened first.
 
-To start from a netlist, choose **File → Import SPICE / SCS…** and select one
+To start from a netlist, choose **File → Import SPICE / SCS...** and select one
 `.cir`, `.sp`, `.spi` or `.scs` entry plus its local include files.
-**Import Cadence SPICE (`!` globals)…** also treats net names ending in `!` as
+**Import Cadence SPICE (`!` globals)...** also treats net names ending in `!` as
 global Nets. Imported parts start in the **Placement Tray** so you decide the
 layout.
 
@@ -50,7 +50,7 @@ browser-local workspace is not a backup: save or export what you need.
 
 - Open **Library** to pick a symbol, or press `I` to search the whole
   library, then click to place. The **Placement Tray** holds imported or
-  returned parts: drag one out, use **Place…**, or **Place all**. **Return to
+  returned parts: drag one out, use **Place...**, or **Place all**. **Return to
   tray** is undoable and different from Delete.
 - Click to select, `Shift`/`Ctrl`-click to add, drag on blank canvas to
   box-select. Dragging a selected part moves the whole selection; wires inside
@@ -161,7 +161,7 @@ New labels start in a standard look:
 - VDD power and VDD rails: V_DD (`VDDH`, `VCC` likewise; `AVDD` as written).
 - Device names: italic letter over an upright subscript (M₁, R_L, C_L);
   subcircuit `X` names keep their letters over an index (XU₀).
-- Pin and Net names `V…` or `I…` followed by letters or digits (`Vin`,
+- Pin and Net names `V...` or `I...` followed by letters or digits (`Vin`,
   `VBP`, `Iout`): italic V or I with an upright subscript. `IN`, `INP`, `IO`,
   `CLK`, `OUT` and other names are shown as written.
 
@@ -228,22 +228,22 @@ circuit to open or switch to its tab. Search across all folders, filter by
 **Favorites** or **Recent**, and hover over a name for a preview.
 Use **+** for a folder or right-click a folder to create a subfolder.
 Drag a circuit or folder onto another folder or the **My shelf** heading
-to move it. **Move to…** also works without dragging. Only empty folders
+to move it. **Move to...** also works without dragging. Only empty folders
 can be deleted. Gallery → **My shelf** shows the same folders as cards.
 
 Edits are also kept as a browser recovery copy (not a save; clearing site data
 loses it). If a newer unsaved copy is found at start, a banner offers
 **Restore**, **Download backup** or **Ignore**; **File → Recover Unsaved
-Work…** lists copies. Without Cloud, keep working and use **Export Project
-File…** for a portable `.icproj.json`. New, Open, Revert and going to the
+Work...** lists copies. Without Cloud, keep working and use **Export Project
+File...** for a portable `.icproj.json`. New, Open, Revert and going to the
 Gallery ask to **Save to Cloud and continue**, **Continue without saving**
 (discards that working copy) or **Stay**. Returning from the Gallery reopens
-the last Cloud Project of this tab. **Import Project File…** opens a portable
+the last Cloud Project of this tab. **Import Project File...** opens a portable
 file; invalid or future-version files leave your work unchanged.
 
 **Privacy** (status bar and account menu) explains what the site keeps;
 **Stop counting me**, Do Not Track or Global Privacy Control refuse the visitor
-cookie. **Delete account…** removes your account, Cloud Projects, published
+cookie. **Delete account...** removes your account, Cloud Projects, published
 circuits, shared components and likes and cannot be undone; export first.
 
 SPICE files are import inputs: a saved Project keeps the schematic and source
@@ -262,9 +262,9 @@ invalid text) in the Project. See [schematic hierarchy](schematic-hierarchy.md)
 for external models.
 
 The Library's search covers **Official components** and **Community**, which
-starts shut above them; **Edit → Community Components…** also opens it. Click a
+starts shut above them; **Edit → Community Components...** also opens it. Click a
 row to place it, or drag it onto the canvas. **⋯** or right-click holds
-**Details** (its large preview), **Create from…**, **Edit** and
+**Details** (its large preview), **Create from...**, **Edit** and
 deletion, and the funnel filters by type and author. One author's records of one name share a row, and its count lists
 them. **My components**, inside Community, holds your library (private records
 are tagged **Private**), Project drafts and deleted records. Press `I` to find a
@@ -272,7 +272,7 @@ component already in this Project, under its own name.
 
 **Save to my library** keeps an applied definition, with its source, owned
 helper files and artwork (not drafts or testbenches), for you alone to place in
-any Project (sign-in required). **Publish to Community…** asks once, then makes
+any Project (sign-in required). **Publish to Community...** asks once, then makes
 it public; a private record's **⋯** also has it, and a public one's has **Make
 private**. Saving a name you already use adds a version to that record; choose
 **Save as new component** to keep a separate one. **Details → Versions** lists
@@ -287,9 +287,9 @@ them or restore them from **Deleted (all)**.
 ## Netlist and export
 
 **File → Export** saves the whole drawing as SVG, PNG or vector PDF.
-**Export options…** sets the format, scope, background and margin. PNG
+**Export options...** sets the format, scope, background and margin. PNG
 defaults to 3× and fits larger Cells to the raster limits. Set a width or
-scale to preview the pixel size before saving. **Print drawing…** fits the
+scale to preview the pixel size before saving. **Print drawing...** fits the
 complete current Cell to the paper.
 **Edit → Copy selection as PNG/SVG** copies the selection as an image with a
 transparent background (needs HTTPS or localhost and clipboard permission).
@@ -304,7 +304,7 @@ block export. See [netlist export rules](../specs/netlist-export.md#printer-cont
 for the declarations included in the output.
 
 For the active Cell of an open RNL import, **File → Export → RNL Source
-Update…** downloads a JSON drawing update for the original source. See
+Update...** downloads a JSON drawing update for the original source. See
 [source drawing updates](../specs/rnl-interchange.md#source-drawing-updates).
 
 Changing the Netlist process updates following devices in every Cell.
@@ -321,12 +321,12 @@ example, L1 becomes XL1). Wire pin 3 and assign SUB separately. If the new
 device cannot take an explicit value, the original stays intact.
 Values you entered, including W and L, remain independent of the model.
 
-**Netlist → Configuration…** edits the Project's process presets as JSON. `selected`
+**Netlist → Configuration...** edits the Project's process presets as JSON. `selected`
 chooses the entry under `profiles`. See the
 [process rules](../specs/netlist-export.md#process-configuration) for target
 bindings and how changing or filling the Process affects existing parts.
 
-**Netlist → Instances…** edits every instance's `reference`, model `target`
+**Netlist → Instances...** edits every instance's `reference`, model `target`
 and `parameters` as one JSON document, applied together with one undo.
 
 **File → Check and Save** (`Ctrl/Cmd+Shift+S`) checks the Project (ERC and
@@ -341,7 +341,7 @@ overbar (`E̅N̅`) names a separate signal `EN_bar`. **Ctrl SW** uses its CTRL p
 
 ## Import Spectre / SCS
 
-**File → Import SPICE / SCS…** also takes a `.scs` entry with its includes
+**File → Import SPICE / SCS...** also takes a `.scs` entry with its includes
 (`circuit.scs` is preferred among several), converted in the browser. Common
 devices, subcircuits, parameters, DC/AC/PULSE/SIN/PWL sources and simple
 analyses are supported; anything else is an error with file and line, never a
@@ -378,5 +378,5 @@ projects have their own **Version history** (see
 Administrators can run **Check duplicates** at the bottom of the Gallery's left
 column. It compares extracted electrical netlists (not names, layout or
 order), lists groups and **Unable to compare** entries with reasons, and
-**Keep selected, remove…** or **Remove all extra copies** moves extras to the
+**Keep selected, remove...** or **Remove all extra copies** moves extras to the
 admin recycle bin after rechecking them.

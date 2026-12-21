@@ -1,6 +1,6 @@
 # Three-Step ADC
 
-*Electronic Circuits Study â€” ADC*
+*Electronic Circuits Study â€" ADC*
 
 ---
 

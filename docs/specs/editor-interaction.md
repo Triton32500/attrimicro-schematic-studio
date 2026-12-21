@@ -38,8 +38,8 @@ rendering and recovery.
   are formal terminals sharing storage and planner; pin `P` is an ordinary
   terminal. Placement atomically creates the Instance, membership and one
   ordered Cell terminal, so callers see it without an expose step.
-- New Pins allocate `Vinp`, `Vinn`, `Voutp`, `Voutn`, then `Vin2p` … `Vout2n`;
-  Bias Ports `VB1`, `VB2`, …; a named contact or explicit text wins; direction
+- New Pins allocate `Vinp`, `Vinn`, `Voutp`, `Voutn`, then `Vin2p` ... `Vout2n`;
+  Bias Ports `VB1`, `VB2`, ...; a named contact or explicit text wins; direction
   starts `passive`. Duplicate names are valid; placement and rename change only
   the selected Pin (never attach, merge or sync).
 - **Enter Cell** opens only a hierarchical Instance. A Pin shows only its
@@ -195,7 +195,7 @@ One canonical reducer owns the canvas: `Idle`, `SymbolPlacement`,
 - Save (when Cloud or local file saving is available), Undo, Redo, Wire, No
   Connect, Text and the annotation menu are icons with accessible names.
   Save, Wire and No Connect show a tooltip at once on hover or focus.
-  **Shelf** on the Web shows “Browse and organize your saved circuits”.
+  **Shelf** on the Web shows "Browse and organize your saved circuits".
   Other labelled buttons show a tooltip with their label only when a
   narrow window hides it.
 - **Shelf**, **Hierarchy** and **Objects & layers** share the Library dock. Each toolbar
@@ -247,7 +247,7 @@ One canonical reducer owns the canvas: `Idle`, `SymbolPlacement`,
 - Without an ordered corner, a fresh orthogonal connection avoids a leg inside
   the tapped conductor or over another pin of its part: compiled corner, else
   the opposite, else one extra turn. A wire from a Junction keeps its leg.
-- One target resolver serves hover and clicks: 7 document units clamped to 6–24
+- One target resolver serves hover and clicks: 7 document units clamped to 6-24
   screen pixels, ranked by closest conductor point before quantization. A
   captured target completes in one click; Alt suppresses capture; ambiguous
   coincident Nets need a clearer target; a Junction and its arms are one target.

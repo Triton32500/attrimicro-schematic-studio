@@ -56,7 +56,7 @@ their IDs, never resolved to the first.
   order), so wiring needs no read. HTTP asks with `includePlaced` only when
   `capabilities.transactionForms` lists `placed`; otherwise it reads the new
   parts from a Snapshot.
-- References follow the GUI: a device's starts with its prefix (R, C, M, …), a
+- References follow the GUI: a device's starts with its prefix (R, C, M, ...), a
   `place-cell` instance's with X; omitted, the next free name is taken (`R1`,
   `X2`; a block that emits nothing gets none). A device placed under another
   prefix takes its own in front and is drawn as asked (NMOS `NB` is `MNB`
@@ -75,7 +75,7 @@ their IDs, never resolved to the first.
   `set-instance-display` (`instanceIds`, `showReference`, `showValue`,
   `showParameters`) toggles the same attached labels, keeping placement and
   style; never imitate them with free text. `showSupplyPins` draws a block's
-  (op-amp, comparator, gate, flip-flop, converter …) `VDD`/`VSS` as pins to
+  (op-amp, comparator, gate, flip-flop, converter ...) `VDD`/`VSS` as pins to
   wire (a wired one must be disconnected before
   `false`, one set by `set-terminal-net` returned to `net: null` before
   `true`); hidden, each takes `set-terminal-net`. On a Cell's block,
@@ -93,7 +93,7 @@ their IDs, never resolved to the first.
   with its unit (`10u` on a current source reads `10µA`, `1Meg` on a resistor
   `1MΩ`) while the netlist keeps `10u`; a value with a unit, a lone `M` or an
   expression shows as authored. MOS keeps
-  its W/L fraction, and geometry R/C shows `W=… L=…` with its non-unit multiplier.
+  its W/L fraction, and geometry R/C shows `W=... L=...` with its non-unit multiplier.
   A block's value goes by its textbook name where the number alone says
   nothing: a Shockley diode shows `V_BO = 10V`, a UJT `R_BB = 7kΩ`.
   A separate multiplier label shows only while that summary is hidden.
@@ -225,7 +225,7 @@ their IDs, never resolved to the first.
   input on its row runs straight. `opamp-differential` / `-wide` put OUT+ in
   line with IN+; use them where that keeps wires from crossing. A placed one
   switches with `set_instance_symbol` (same pin names, Nets kept).
-- AND/NAND/OR/NOR/XOR/XNOR have 2–4 inputs: place `nor-gate-3`, `xor-gate-4`,
+- AND/NAND/OR/NOR/XOR/XNOR have 2-4 inputs: place `nor-gate-3`, `xor-gate-4`,
   or `set-property {target, set:{inputs:"3"}}` (symbol and default target
   change; shared inputs keep wires). Removing a wired input is refused, as is a
   gate bound to a cell or Cell until its model is cleared.
@@ -321,7 +321,7 @@ clock with `set-switch-control {target, control:"Φ_1"}` on each switch, as
 Properties' `control` does (netlist `S1 a b PHI1 VSS ideal_switch`; the label
 keeps its visibility, so a phase drawn once over ganged switches stays one
 label; `null` clocks it by its own name), driven by a Net named `Φ1` or a Cell Pin
-`Φ1`; an undriven phase becomes a Cell input (`.subckt … PHI1`) passed up
+`Φ1`; an undriven phase becomes a Cell input (`.subckt ... PHI1`) passed up
 through callers. `text:"EN_bar"` (drawn E̅N̅) is its own signal: draw the
 inverter if the circuit makes it, else the testbench drives both. Free text
 clocks nothing. `externally-controlled-switch` uses its CTRL pin. An SPDT
@@ -399,7 +399,7 @@ information). Hidden bulk needs no decorative wire.
   `arrange-labels` sets an upside-down supply name upright beside its marker,
   and puts a VDD name drawn over another part over its bar when that is clear.
 - A Cell drawn as an op-amp, comparator or other Library block, with no
-  hand-made artwork: place the Library part (`opamp`, `comparator`, …) in the
+  hand-made artwork: place the Library part (`opamp`, `comparator`, ...) in the
   parent, then `set-model {target, model: "<Cell name>"}`. It keeps its look
   and calls the Cell; the Cell's Pins must match the part's (`IN+`/`IN-`/`OUT`,
   or `INP`/`INN`), and `model: ""` unbinds it. `set-cell-symbol-artwork` is
@@ -417,8 +417,8 @@ information). Hidden bulk needs no decorative wire.
   - a labelled function box with its own pins (power stage, clock generator,
     8-to-3 encoder): a Cell of that name. `create-cell {id, name}`, a `port`
     per pin in it (`documentId` the Cell), then `place-cell` in the parent; arrange
-    with `set-cell-symbol-pins`/`-size`. It prints `X1 … name` and an empty
-    `.subckt name … .ends`; `verify` against a netlist that leaves `name`
+    with `set-cell-symbol-pins`/`-size`. It prints `X1 ... name` and an empty
+    `.subckt name ... .ends`; `verify` against a netlist that leaves `name`
     undefined reports topology equal and one `binding` difference
     (`compare:{bindings:false}`).
 - `set-port-direction` sets one terminal or a whole Port; `set-vdd-mode`
@@ -472,7 +472,7 @@ information). Hidden bulk needs no decorative wire.
   Symbol origin in multiples of 10. Unnamed Pins stay (on an unplaced Cell,
   where the first placement puts them); a named Pin without `offset` stays on
   an unchanged side, else takes the first free slot inside the body (`0`,
-  `-pitch`, `pitch`, …). `pack:true` closes gaps in pin order along the named
+  `-pitch`, `pitch`, ...). `pack:true` closes gaps in pin order along the named
   Pins' sides (or every side when `pins` is omitted) at `pitch` and fits the
   body 10 units from corners. Unknown names and shared slots are refused with
   the names or free slots. Callers keep their Nets; stretched
@@ -748,8 +748,8 @@ means deleting the Cell.
   Manual, locked, hidden and restyled labels stay and are named
   (`LABELS_LEFT_IN_PLACE`); `includeManual:true` is a repair: only parts with
   a label the label findings report (struck, `VISUAL_LABEL_CROWDED`,
-  overlapping, far, run on) — and aligned or mirrored cohort peers moving
-  flush with them — move, hand-moved labels included, jointly per cohort
+  overlapping, far, run on) - and aligned or mirrored cohort peers moving
+  flush with them - move, hand-moved labels included, jointly per cohort
   (mirrored pairs try outward unwired sides when facing inward and colliding;
   rows/columns move uniformly, falling back per member only when a text-on-text
   overlap remains) by the least clear move (at most two grid steps when
@@ -849,7 +849,7 @@ disconnect keeping wires; reorder keeps identity.
 For a User Component each definition target takes a transient `authoring`:
 `{symbolMode:"automatic"}` or
 `{symbolMode:"custom",artworkText:"<Symbol JSON>"}` (bare, as
-`set-cell-symbol-artwork` takes it, or `{"symbol":…}`; required to
+`set-cell-symbol-artwork` takes it, or `{"symbol":...}`; required to
 create Custom; omitted on edit keeps the capture), optional `terminalDirections`
 by formal port name (input/output/inout/passive), and an optional complete
 `pinMap` from formal names to `{pinName}` or `{supply:"VSS"|"VDD"}` (identical

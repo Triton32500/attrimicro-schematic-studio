@@ -1,6 +1,6 @@
 # CTAT Voltage Reference
 
-*Electronic Circuits Study â€” Bandgap*
+*Electronic Circuits Study â€" Bandgap*
 
 ---
 

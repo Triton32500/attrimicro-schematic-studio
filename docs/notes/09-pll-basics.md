@@ -1,6 +1,6 @@
 # Phase-Locked Loop (PLL): Locking Frequency and Phase
 
-*Analog IC Design — Medium*
+*Analog IC Design - Medium*
 
 ---
 

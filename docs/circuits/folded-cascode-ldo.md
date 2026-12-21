@@ -1,6 +1,6 @@
 # Folded Cascode LDO
 
-*Electronic Circuits Study â€” LDO*
+*Electronic Circuits Study â€" LDO*
 
 ---
 

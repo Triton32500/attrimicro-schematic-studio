@@ -1,6 +1,6 @@
 # Analog Devices ADC Approach
 
-*Electronic Circuits Study â€” ADC*
+*Electronic Circuits Study â€" ADC*
 
 ---
 

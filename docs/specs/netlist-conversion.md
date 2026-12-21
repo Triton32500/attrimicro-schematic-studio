@@ -73,7 +73,7 @@ Request `{ text, source, target, fragment }`; `source`/`target` are `spice`,
   parenthesis, a brace, a quote or another backslash, which escapes no name.
   SPICE→Spectre does not add escapes.
 - Spectre instance names gain the SPICE prefix if needed (collisions block);
-  declared subcircuits and reviewed SKY130 wrappers use X even when named M….
+  declared subcircuits and reviewed SKY130 wrappers use X even when named M....
   At the endpoint, undeclared M/D/Q follow model designators and other
   masters need an explicit X or declaration.
 - The editor's import reads a design whole (#2294):

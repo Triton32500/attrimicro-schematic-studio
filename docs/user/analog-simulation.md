@@ -8,14 +8,14 @@ experiments run on your own computer, in the browser.
 ## Testbench and Specs
 
 Click **Testbench** in the toolbar, next to **Netlist** (or **Circuit ›
-Netlist › Testbench…**). It shows the Testbench of the Cell chosen in
+Netlist › Testbench...**). It shows the Testbench of the Cell chosen in
 **Cell**:
 
 - **New Testbench** writes a starter, `testbench.spice`: it includes the
   Cell's netlist as `circuit.spice` and, for a Cell with pins, calls it as
   `XDUT` with its ports in export order. Add your sources, loads, models and
   analyses.
-- **Import files…**, **Import folder…**, or a drop on the panel brings your
+- **Import files...**, **Import folder...**, or a drop on the panel brings your
   own files. A review lists each file as new, replacing, unchanged or skipped
   before anything changes; Canvas never takes a copy of `circuit.spice`, which
   it writes from the drawing.
@@ -65,7 +65,7 @@ delete experiments. Several experiments may share one testbench.
 an OP analysis:
 
 - **A Cell with pins** is the circuit under test: the experiment gets a
-  `testbench.spice` calling it (`XDUT …`, ports in order) where you add
+  `testbench.spice` calling it (`XDUT ...`, ports in order) where you add
   sources, loads and clocks.
 - **A Cell without pins** is a testbench you drew and runs as it is.
 
@@ -125,7 +125,7 @@ environment.
 ### Run
 
 **Run** captures the source and starts a run.
-**Preview input netlist…** (experiment menu) compiles without running.
+**Preview input netlist...** (experiment menu) compiles without running.
 **Cancel run** stops it. The run continues when you close or minimize Code,
 and stops if you close the browser tab. Input errors affect only
 that run. Older version-1 configurations keep their saved
@@ -154,8 +154,8 @@ re-evaluated against live edits.
 
 Explorer lists source files and runs; select files or a folder and choose
 Download. Raw files, per-analysis CSV and `specs.csv` are there for external
-plotting. **View executed netlist…** shows the deck a run actually used, and
-**Export diagnostic bundle…** its complete evidence.
+plotting. **View executed netlist...** shows the deck a run actually used, and
+**Export diagnostic bundle...** its complete evidence.
 **Archive current run** saves the result in this browser. In **Run history**,
 choose **Open result** to revisit it without rerunning. **Download complete
 run** saves the evidence separately. From an archive with a captured Project,

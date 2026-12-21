@@ -62,7 +62,7 @@ SchematicDocument + Symbol Resolver + optional bounds → validate
 ## Style overrides
 
 `presentation.styleOverrides` stores scale intent (typography, Wire, symbol,
-annotation strokes, Junction radius; each 0.5–2, absent = 1;
+annotation strokes, Junction radius; each 0.5-2, absent = 1;
 [schema](../../packages/model/src/schema/presentation.ts)), composed once by
 `resolveDocumentStyleProfile`. Invalid scales reject, never clamp; clearing
 restores the base without rewriting objects. An object's `documentStyle`

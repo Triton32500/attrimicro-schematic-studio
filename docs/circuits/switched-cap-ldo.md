@@ -1,6 +1,6 @@
 # Switched-Capacitor LDO
 
-*Electronic Circuits Study â€” LDO*
+*Electronic Circuits Study â€" LDO*
 
 ---
 

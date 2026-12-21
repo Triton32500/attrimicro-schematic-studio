@@ -12,7 +12,7 @@ This guide explains how Verilog code is produced for each circuit block, how it 
 
 ## Part 1: From Circuit to Verilog
 
-### Step 1 — Define the specification
+### Step 1 - Define the specification
 
 Write what the block must do. List inputs, outputs, timing, and constraints.
 
@@ -21,17 +21,17 @@ Example: a 4-bit counter.
 - Output: count[3:0]
 - Behavior: increments on clk when enable=1; resets to 0 when rst=1.
 
-### Step 2 — Choose the modeling style
+### Step 2 - Choose the modeling style
 
 Verilog supports three styles:
 
-1. **Behavioral** — describe what happens (always blocks, if/else).
-2. **Dataflow** — describe how data moves (assign statements).
-3. **Structural** — describe how sub-blocks connect (module instances).
+1. **Behavioral** - describe what happens (always blocks, if/else).
+2. **Dataflow** - describe how data moves (assign statements).
+3. **Structural** - describe how sub-blocks connect (module instances).
 
 Pick behavioral for simple logic, structural for hierarchical designs.
 
-### Step 3 — Write the module
+### Step 3 - Write the module
 
 Every Verilog file starts with a module.
 
@@ -44,7 +44,7 @@ module counter4 (
 );
 ```
 
-### Step 4 — Add the logic
+### Step 4 - Add the logic
 
 ```verilog
 always @(posedge clk or posedge rst) begin
@@ -56,7 +56,7 @@ end
 endmodule
 ```
 
-### Step 5 — Simulate
+### Step 5 - Simulate
 
 Write a testbench. Run with a simulator (Icarus Verilog, ModelSim, Vivado).
 
@@ -75,11 +75,11 @@ module tb_counter4;
 endmodule
 ```
 
-### Step 6 — Synthesize
+### Step 6 - Synthesize
 
 Convert Verilog to a gate-level netlist using a synthesis tool (Yosys, Vivado, Design Compiler). The tool maps your code to standard cells.
 
-### Step 7 — Place and route
+### Step 7 - Place and route
 
 Physical layout of the gates on silicon (or FPGA). Produces the final bitstream or GDSII.
 
@@ -127,7 +127,7 @@ For digital simulators, analog blocks are replaced by behavioral models:
 
 ## Part 3: How All Blocks Connect
 
-### Step 1 — Create a top-level module
+### Step 1 - Create a top-level module
 
 The top module instantiates all sub-modules and connects them.
 
@@ -143,7 +143,7 @@ module top_system (
 );
 ```
 
-### Step 2 — Instantiate sub-modules
+### Step 2 - Instantiate sub-modules
 
 ```verilog
 // Digital blocks
@@ -155,7 +155,7 @@ adc_model u_adc (.clk(clk), .vin(adc_in), .dout(adc_code));
 dac_model u_dac (.clk(clk), .din(dac_code), .vout(dac_out));
 ```
 
-### Step 3 — Connect with wires
+### Step 3 - Connect with wires
 
 Signals flow through named wires. Each output of one block drives an input of another.
 
@@ -167,11 +167,11 @@ processing u_proc (.clk(clk), .in(adc_code), .out(dac_code));
 dac_model u_dac (.clk(clk), .din(dac_code), .vout(dac_out));
 ```
 
-### Step 4 — Add clock and reset distribution
+### Step 4 - Add clock and reset distribution
 
 One clock tree drives all blocks. Reset synchronizers ensure clean de-assertion.
 
-### Step 5 — Add interfaces
+### Step 5 - Add interfaces
 
 Standard buses connect blocks:
 - **APB** for slow peripherals.
@@ -180,15 +180,15 @@ Standard buses connect blocks:
 
 Each interface has its own Verilog module (master/slave).
 
-### Step 6 — Simulate the full system
+### Step 6 - Simulate the full system
 
 Run mixed-signal simulation. Verify data flows from ADC → processing → DAC. Check timing.
 
-### Step 7 — Synthesize and implement
+### Step 7 - Synthesize and implement
 
 Synthesize digital logic. Analog blocks stay as black boxes or get replaced by real layouts.
 
-### Step 8 — Final connection (tape-out or bitstream)
+### Step 8 - Final connection (tape-out or bitstream)
 
 - **FPGA**: generate bitstream, program device.
 - **ASIC**: generate GDSII, send to foundry.

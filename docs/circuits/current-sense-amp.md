@@ -1,6 +1,6 @@
 # Current Sense Amplifier: Measuring Current via a Shunt
 
-*Electronic Circuits Study — Sensing*
+*Electronic Circuits Study - Sensing*
 
 ## Overview
 A current sense amplifier measures the voltage drop across a small shunt resistor and amplifies it to a usable level, enabling current monitoring.

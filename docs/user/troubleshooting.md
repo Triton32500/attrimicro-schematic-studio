@@ -18,7 +18,7 @@ reporting a missing construct.
 
 ## Recovery copies
 
-**File → Recover Unsaved Work…** lists this browser's safety copies. A damaged
+**File → Recover Unsaved Work...** lists this browser's safety copies. A damaged
 latest copy offers the previous one; a copy from a newer schema can be
 downloaded but not restored. If a warning says recovery cannot be saved, use
 its download button. A reload within a fraction of a second of an edit may

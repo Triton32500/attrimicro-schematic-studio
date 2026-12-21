@@ -1,6 +1,6 @@
 # Cache Memory (L1/L2/L3)
 
-*Electronic Circuits Study — Memory*
+*Electronic Circuits Study - Memory*
 
 ## Overview
 

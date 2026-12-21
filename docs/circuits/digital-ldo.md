@@ -1,6 +1,6 @@
 # Digital LDO
 
-*Electronic Circuits Study â€” LDO*
+*Electronic Circuits Study â€" LDO*
 
 ---
 

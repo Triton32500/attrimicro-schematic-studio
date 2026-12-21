@@ -28,7 +28,7 @@ References are SPICE or AnalogGenie structural Spectre. Each task directory
 keeps the Project, netlist, figure, prompt, `agent.log` and `verdict.json`;
 the batch writes `summary.json` and `review-queue.jsonl`.
 
-`gradeNetlists(actual, reference)` decides `exact` by device–net graph
+`gradeNetlists(actual, reference)` decides `exact` by device-net graph
 isomorphism, ignoring names and hierarchy, with ground and supplies as fixed
 classes and interchangeable two-terminal ends and MOS drain/source; bodies
 count unless one side omits them (`--body` forces). Outcomes: `match`,
@@ -36,9 +36,9 @@ count unless one side omits them (`--body` forces). Outcomes: `match`,
 
 | First drawing              | Second drawing                   | Path        | Accepted |
 | -------------------------- | -------------------------------- | ----------- | -------- |
-| match                      | —                                | `first`     | first    |
-| no reference               | —                                | `unchecked` | none     |
-| reference cannot be graded | —                                | `review`    | none     |
+| match                      | -                                | `first`     | first    |
+| no reference               | -                                | `unchecked` | none     |
+| reference cannot be graded | -                                | `review`    | none     |
 | mismatch, blocked or error | match                            | `second`    | second   |
 | mismatch                   | mismatch isomorphic to the first | `agreed`    | first    |
 | mismatch, blocked or error | not run, or anything else        | `review`    | none     |

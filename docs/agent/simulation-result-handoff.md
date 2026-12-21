@@ -128,7 +128,7 @@ status and any retained error; it cannot tell whether current inputs match and
 grants no execution or cancellation authority. Large finished receipts omit
 arrays only after publication (`resultPreview`); download complete files.
 
-Over HTTP, File `simulation-input` `action:"downloads"` with 1–32
+Over HTTP, File `simulation-input` `action:"downloads"` with 1-32
 `artifactIds` returns `downloads` in order, each ready, pending or failed
 independently. Download ready ones; retry pending ones with fresh request IDs,
 never a new simulation. MCP `simulation_data` `sync` does this itself.
@@ -150,6 +150,6 @@ for capacity and retention, or [evidence storage](simulation-evidence-storage.md
 for usage and recovery.
 
 `.icproj.json` exports are source-only. A restored run with a captured Project
-offers **Download project + results…**, a ZIP evidence bundle of the
+offers **Download project + results...**, a ZIP evidence bundle of the
 prepare-time `project.icproj.json` (omitted when too large or changed during
 preparation) plus `results/`.

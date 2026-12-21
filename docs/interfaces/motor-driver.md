@@ -1,6 +1,6 @@
 # Motor Driver
 
-*Electronic Circuits Study — Engine*
+*Electronic Circuits Study - Engine*
 
 ## Overview
 

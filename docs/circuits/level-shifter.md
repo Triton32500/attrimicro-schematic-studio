@@ -1,6 +1,6 @@
 # Level Shifter: Bridging Voltage Domains
 
-*Electronic Circuits Study — Interface*
+*Electronic Circuits Study - Interface*
 
 ## Overview
 A level shifter translates a signal from one voltage domain to another, enabling communication between blocks with different supply voltages.

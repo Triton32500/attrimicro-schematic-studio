@@ -1,6 +1,6 @@
 # NMOS Enhancement MOSFET
 
-*Electronic Circuits Study â€” MOSFET*
+*Electronic Circuits Study â€" MOSFET*
 
 ---
 

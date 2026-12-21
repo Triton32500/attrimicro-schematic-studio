@@ -1,6 +1,6 @@
 # Precision ADC with Calibration
 
-*Electronic Circuits Study â€” ADC*
+*Electronic Circuits Study â€" ADC*
 
 ---
 

@@ -1,6 +1,6 @@
 # CAN Bus
 
-*Electronic Circuits Study — Interface*
+*Electronic Circuits Study - Interface*
 
 ## Overview
 

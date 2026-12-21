@@ -1,6 +1,6 @@
 # Memory Architecture
 
-*Electronic Circuits Study — Memory*
+*Electronic Circuits Study - Memory*
 
 ## Overview
 

@@ -1,6 +1,6 @@
 # Charge Pump: Voltage Multiplication Without Inductors
 
-*Electronic Circuits Study — Power Management*
+*Electronic Circuits Study - Power Management*
 
 ## Overview
 A charge pump moves charge between capacitors using switches, multiplying or inverting voltage without inductors.

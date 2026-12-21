@@ -1,6 +1,6 @@
 # High-Resolution ADC (24-bit)
 
-*Electronic Circuits Study â€” ADC*
+*Electronic Circuits Study â€" ADC*
 
 ---
 

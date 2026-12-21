@@ -1,6 +1,6 @@
 # 8T SRAM Cell (Read-Decoupled)
 
-*Electronic Circuits Study â€” Memory*
+*Electronic Circuits Study â€" Memory*
 
 ---
 

@@ -1,6 +1,6 @@
 # Native (Zero-Vth) MOSFET
 
-*Electronic Circuits Study â€” MOSFET*
+*Electronic Circuits Study â€" MOSFET*
 
 ---
 

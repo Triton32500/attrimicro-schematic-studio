@@ -1,6 +1,6 @@
 # Brokaw Bandgap Reference
 
-*Electronic Circuits Study â€” Bandgap*
+*Electronic Circuits Study â€" Bandgap*
 
 ---
 

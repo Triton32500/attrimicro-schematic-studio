@@ -1,6 +1,6 @@
 # Sub-1V Bandgap (DIBL-based)
 
-*Electronic Circuits Study â€” Bandgap*
+*Electronic Circuits Study â€" Bandgap*
 
 ---
 

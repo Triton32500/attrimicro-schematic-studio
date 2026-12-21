@@ -1,6 +1,6 @@
 # Oscillators: Generating a Clock from Noise
 
-*Analog IC Design — Medium*
+*Analog IC Design - Medium*
 
 ---
 

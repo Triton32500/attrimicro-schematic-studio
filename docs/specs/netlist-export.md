@@ -356,7 +356,7 @@ TD={td}`, Spectre `T1 (p1 n1 p2 n2) tline z0=z0 td=td`; defaults `z0` =
 - A chopper or SPDT (`spdt-switch`, `simple-spdt-switch`) calls one generated
   body of ideal switches on the clock its label names, passed last:
   `ideal_chopper` (`INP INN OUTP OUTN CK`; straight while high, crossed while
-  low) and `ideal_spdt` (`COM A B CK`; COM–A while high, COM–B while low).
+  low) and `ideal_spdt` (`COM A B CK`; COM-A while high, COM-B while low).
   SPICE switches each path with an `S` card, the low side on the negated
   threshold; Spectre uses the hard `bsource`. One side conducts at
   a time; the complement is the part's own.
@@ -455,13 +455,13 @@ TD={td}`, Spectre `T1 (p1 n1 p2 n2) tline z0=z0 td=td`; defaults `z0` =
 - Global spelling comes from claims, formal names, declarations and hints in
   authority order; authored-token collisions block; Cadence bang spelling is an
   explicit operation profile only.
-- Unnamed local Nets get transient `net0`, `net1`, … in stable order, skipping
+- Unnamed local Nets get transient `net0`, `net1`, ... in stable order, skipping
   authored names; Formal Port Nets use the Port name.
 - Globals need explicit names; global `0` is the reference; other globals use the
   dialect declaration, never ports; except `0`, a Net cannot be both formal Pin
   and global.
 - An unconnected terminal needs `NoConnect`; each gets an exporter-only node
-  `NC0001`, … (information `GENERATED_NO_CONNECT_NODE`).
+  `NC0001`, ... (information `GENERATED_NO_CONNECT_NODE`).
 - Coordinates, styling and flightlines never affect the IR.
 
 ## Transient Export IR
@@ -502,8 +502,8 @@ Printers are pure functions of a validated IR.
   never includes, sections, options, analyses, stimuli or saves, except the
   one [GPDK045 library include](#process-configuration). An independent
   source the SPICE import kept as written, its AC and PULSE, SIN or PWL in its
-  dc text (`0.9 AC 1 0 PULSE(…)`), prints in Spectre's terms
-  (`type=pulse val0=… dc=0.9 mag=1 phase=0`); SPICE prints the text unchanged.
+  dc text (`0.9 AC 1 0 PULSE(...)`), prints in Spectre's terms
+  (`type=pulse val0=... dc=0.9 mag=1 phase=0`); SPICE prints the text unchanged.
 - Values hold numbers as SPICE reads them; Spectre prints each one in its own
   spelling: the digits as written, the scale respelled (SPICE's `Meg` is
   Spectre's `M`, SPICE's `M` and `m` its `m`, `mil` a plain decimal) and no
@@ -599,10 +599,10 @@ Nx`), `pnpMPA` (`c b e`; `a p m`), `rsil`/`rppd`/`rhigh` (`1 2 bn`;
   as R. Switching back returns R/m. Tap dimensions start at 0.78 µm and
   follow the PCell bounds. R and the parallel count must be positive. [IHP wrapper at the pinned revision](https://github.com/IHP-GmbH/IHP-Open-PDK/blob/5e6d592e4002946a4616f798c357f0f3c06cf3b6/ihp-sg13g2/libs.tech/ngspice/models/resistors_mod.lib#L19-L35)
 - [RF MIM](https://github.com/cascode-ai/analog-canvas-pdks/tree/main/processes/sg13g2/models/models/capacitors_mod.lib#L85)
-  supports W/L of 7–75 µm and `wfeed` of 1–30 µm up to W − 1.2 µm.
+  supports W/L of 7-75 µm and `wfeed` of 1-30 µm up to W − 1.2 µm.
   Omission takes 7/7/2 µm. New placements start at 10/10/5 µm.
 - ICS55 uses the four-terminal MOS names in the [v2 9T standard-cell CDL](https://github.com/openecos-projects/icsprout55-pdk/tree/10054695f86cf26a96ea8aba69f7ec414afde593/IP/STD_cell).
-  The SVT placement presets use the CDL’s 230 nm NMOS and 300 nm PMOS
+  The SVT placement presets use the CDL's 230 nm NMOS and 300 nm PMOS
   widths at L = 60 nm. The binding supplies structural export.
 - GPDK045 (Cadence's licensed 45 nm kit) binds four-terminal MOS models
   `nmos1v`, `nmos1v_lvt`, `nmos1v_hvt`, `nmos2v` and the matching `pmos*`
@@ -622,8 +622,8 @@ Nx`), `pnpMPA` (`c b e`; `a p m`), `rsil`/`rppd`/`rhigh` (`1 2 bn`;
   characterization and PCell drawing guidance. SG13G2 passives retain their
   PCell bounds. For SG13G2 HBTs the mask dimensions
   follow the pinned VBIC characterization. `npn13G2` uses 0.90 × 0.07 µm
-  and 1–10 emitters. `npn13G2l` and `npn13G2v` use 1–4 emitters,
-  lengths of 1–2.5 and 1–5 µm and fixed widths of 0.07 and 0.12 µm,
+  and 1-10 emitters. `npn13G2l` and `npn13G2v` use 1-4 emitters,
+  lengths of 1-2.5 and 1-5 µm and fixed widths of 0.07 and 0.12 µm,
   respectively. Omitted dimensions use the wrapper values. The cards
   scale with count and, for variable lengths, length. Width and the
   `pnpMPA` perimeter pass through without scaling the deterministic models. Reviewed scalar
@@ -669,14 +669,14 @@ Nx`), `pnpMPA` (`c b e`; `a p m`), `rsil`/`rppd`/`rhigh` (`1 2 bn`;
   (approximate: contact and head resistance are left out),
   `PROCESS_VALUE_CLAMPED` (the device's size limit stops it short) or
   `PROCESS_VALUE_KEPT`, as export warnings (headless `workspaceNetlist`,
-  Agent `read-netlist` diagnostics) and in the Netlist panel’s conversion preview. A part being placed takes the device's own size.
+  Agent `read-netlist` diagnostics) and in the Netlist panel's conversion preview. A part being placed takes the device's own size.
 - Import reads an `M` card naming a reviewed SKY130 transistor without a
   same-name `.model` as its `X` wrapper; a model binding naming a reviewed device
   warns `REVIEWED_DEVICE_AS_MODEL_CARD`.
 - SKY130's `diode_pw2nd_05v5` and `diode_pd2nw_05v5` are reviewed wrappers
   (`a c`, from the Diode's A and K): `area` in µm² and `perim` in µm pass
-  through as written (wrapper defaults 1 and 1; outside 0.01 µm²–1 mm² or
-  0–4 mm warns `REVIEWED_PARAMETER_OUT_OF_RANGE`), then `m`. A model binding
+  through as written (wrapper defaults 1 and 1; outside 0.01 µm²-1 mm² or
+  0-4 mm warns `REVIEWED_PARAMETER_OUT_OF_RANGE`), then `m`. A model binding
   of either name warns as above, pointing to Properties only.
 
 #### Substrate and negative supplies
@@ -699,8 +699,8 @@ Nx`), `pnpMPA` (`c b e`; `a p m`), `rsil`/`rppd`/`rhigh` (`1 2 bn`;
   20 V devices expose `m` and always print their channel: `nfet_20v0` L 2.95
   W 29.41; `nfet_20v0_nvt` L 1.5 W 30; `nfet_20v0_zvt` L 5 W 30; `pfet_20v0`
   L 0.5 W 30 (µm).
-- 16 V sizes exist only at N: W 5, 20 or 50–60 at L 0.7, or W 5 or 20 at L 2.2;
-  P: W 5–50 at L 0.66 or 2.16 (µm, total W). Edits to an already bound device reject invalid
+- 16 V sizes exist only at N: W 5, 20 or 50-60 at L 0.7, or W 5 or 20 at L 2.2;
+  P: W 5-50 at L 0.66 or 2.16 (µm, total W). Edits to an already bound device reject invalid
   numeric pairs. Set both fields together to change bins. Placement, rebinding
   and legacy load retain the minimal repair to W 5 and L 0.7 N / 0.66 P.
 - Import rejects conflicting fixed dimensions and out-of-bin numeric 16 V calls
@@ -731,8 +731,8 @@ Nx`), `pnpMPA` (`c b e`; `a p m`), `rsil`/`rppd`/`rhigh` (`1 2 bn`;
 #### SG13G2 MOS dimensions
 
 - SG13G2 MOS `w` is total width. PSP103 divides W by NF, supplied as `ng` by
-  the wrapper. The characterized W/ng range is 0.15–10 µm for LV and
-  0.30–10 µm for HV. The characterized L range extends to 10 µm from 0.13 µm
+  the wrapper. The characterized W/ng range is 0.15-10 µm for LV and
+  0.30-10 µm for HV. The characterized L range extends to 10 µm from 0.13 µm
   (LV), 0.45 µm (HV NMOS) or 0.40 µm (HV PMOS). A size warning names the
   characterized limit. PSP103 declares W and L from 1 nm and integer NF from
   one. The PCell technology table lists total W and L up to 10 µm and `ng` up
@@ -774,7 +774,7 @@ Nx`), `pnpMPA` (`c b e`; `a p m`), `rsil`/`rppd`/`rhigh` (`1 2 bn`;
 - Ground: a `.subckt` meeting ground carries `VSS` after the author's
   `vdd`-domain ports (else first), with internal `0` read as `VSS`; an author's
   ground pin is kept instead. If `VSS` names another Pin or Net, the pin is `GND`
-  (`GND__2`, …) with information `GROUND_PIN_RENAMED`. `groundPin` selects the
+  (`GND__2`, ...) with information `GROUND_PIN_RENAMED`. `groundPin` selects the
   policy and `rootAsTopLevel` the deck Cell (`SIMULATION_DECK_GROUND`); the
   analyzer default keeps `0`.
 - Block `VDD`/`VSS`, and the supplies a Circuit Component maps to no pin of its

@@ -137,7 +137,7 @@ assertions and result parsing.
 
 ### Collection review
 
-Maintain a private, versioned Community collection of roughly 100–150
+Maintain a private, versioned Community collection of roughly 100-150
 drawings. Install the approved manifest at the location shown by
 `pnpm gallery:census -- --help`, or supply it with `--collection`.
 The same approved version is used regardless of Gallery growth.
@@ -236,7 +236,7 @@ only changes introduced by the merge itself.
 
 ```text
 Test-Impact: tests-updated
-Test-Impact: no-test-change — <evidence that behavior did not change>
+Test-Impact: no-test-change - <evidence that behavior did not change>
 ```
 
 `pnpm test:impact -- --base HEAD~1` checks the last commit. Use the

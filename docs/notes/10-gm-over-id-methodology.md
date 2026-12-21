@@ -1,6 +1,6 @@
 # The \(g_m/I_D\) Methodology: Sizing Transistors by Efficiency
 
-*Analog IC Design — Medium*
+*Analog IC Design - Medium*
 
 ---
 
@@ -38,7 +38,7 @@ I_D \approx \frac{1}{2}\mu C_{ox}\frac{W}{L}V_{OV}^2
 In weak inversion:
 
 \[
-\frac{g_m}{I_D} \approx \frac{1}{n V_T} \approx 25\text{–}30\ \text{V}^{-1}
+\frac{g_m}{I_D} \approx \frac{1}{n V_T} \approx 25\text{-}30\ \text{V}^{-1}
 \]
 
 ## Electrical use case

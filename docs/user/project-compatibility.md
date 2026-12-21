@@ -7,8 +7,8 @@ rejected before they replace your circuit. Keep the original file when
 reporting an import failure. The [file-format contract](../specs/project-file-format.md)
 is authoritative.
 
-**Import Project File…** opens a portable file, **File → Save** saves to your
-private Cloud Project, **Export Project File…** downloads a portable copy.
+**Import Project File...** opens a portable file, **File → Save** saves to your
+private Cloud Project, **Export Project File...** downloads a portable copy.
 Neither import nor export changes the Cloud save state.
 
 ## What travels with a Project

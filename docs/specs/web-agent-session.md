@@ -167,7 +167,7 @@ GET  /api/agent/openapi.json
 
 ## Device tokens
 
-- On a machine an account remembers, `<launcher> --run -- <command…>` trades
+- On a machine an account remembers, `<launcher> --run -- <command...>` trades
   the installation's device key for an hour's
   [API token](community-gallery.md#reference-datasets) and runs the command
   with it in `ANALOG_CANVAS_TOKEN` alone, forwarding its standard streams and
@@ -285,7 +285,7 @@ issue?}`, signed with Ed25519 over `deviceTokenProofText`
 
 ## Transport
 
-- `GET …/status` authenticates the bearer (also while paused) and reports
+- `GET .../status` authenticates the bearer (also while paused) and reports
   relay observations without forwarding, renewing, resuming or entering the
   request ledger (schema in `packages/agent-adapter/src/envelope.ts`):
   `authorization` active|paused (revoked/expired are typed errors), `editor`

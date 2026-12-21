@@ -53,13 +53,13 @@ A drawing that only matches its netlist is not done.
 
   | Between | Spacing |
   | --- | --- |
-  | Parts stacked on one node | 60 (a 20-unit S–D wire) |
-  | Parts side by side in a row | 60–80 |
-  | Differential-pair halves | 80–120 |
-  | Stage to stage | 100–140 |
-  | Ports, Net labels, names | 20–40 from their pin |
+  | Parts stacked on one node | 60 (a 20-unit S-D wire) |
+  | Parts side by side in a row | 60-80 |
+  | Differential-pair halves | 80-120 |
+  | Stage to stage | 100-140 |
+  | Ports, Net labels, names | 20-40 from their pin |
   | Ground | 30 below its terminal |
-  | Supply rail | 30–40 above the top row |
+  | Supply rail | 30-40 above the top row |
   | Rail end past its outermost tap | 20 |
 
 - **Supplies:** find the actual Net on each source, drain and bulk pin before naming a
@@ -73,19 +73,19 @@ A drawing that only matches its netlist is not done.
   [Cell Pins and supplies](shared/authoring.md#cell-pins-and-supplies).
 - **Clearance:** reserve the complete rendered text box, including subscripts. Keep at
   least 10 grid units clear of unrelated wires, symbols and other text; aim for 20 beside
-  supply rails. Move a label to a clear side or widen the local pitch in 10–20-unit steps
+  supply rails. Move a label to a clear side or widen the local pitch in 10-20-unit steps
   until it fits. Do not shrink text or add a long label lead to meet a pitch target.
 - **Names between facing columns:** a pair drawn gate to gate (common-gate or cascode
   devices of the two halves, an inner mirror pair) puts both names in the gap between the
   inner columns. At 80 the two names sit on the gates; use 120, or move the names to the
   outer sides.
-- **Long wires:** feedback and long returns run 30–40 outside the outermost part, never
-  around an empty frame. Bring connected blocks together (stage to stage 100–140) instead
+- **Long wires:** feedback and long returns run 30-40 outside the outermost part, never
+  around an empty frame. Bring connected blocks together (stage to stage 100-140) instead
   of bridging a gap with wire. A connection that would still run more than about four
   pitches (~250) across empty sheet, or around another block, becomes a
   [distant connection](#bias-and-control-labels).
 - **Unshown circuitry:** parts the source does not show (bias, a block's transistors) sit
-  80–120 from the drawing, packed the same way.
+  80-120 from the drawing, packed the same way.
 - **Self-check** (targets from human-drawn Gallery circuits): area utilization of at
   least 36%, aiming for about 45%. Utilization is the parts' own area, 3,600 grid²
   (60 × 60) each, over the bounding box of the part origins plus 80 on each axis; Cells
@@ -190,7 +190,7 @@ are above those folding nodes, between the PMOS loads and NMOS common-gate devic
 ```
 
 The sketch shows placement only. In the drawing, dots mark junctions, and a crossing
-without one is drawn flat (a hop only under `crossingStyle:"hop"`). `VB1`–`VB4` each
+without one is drawn flat (a hop only under `crossingStyle:"hop"`). `VB1`-`VB4` each
 label an existing shared gate wire once, without an extra vertical stem or open
 circle. Keep the top bias label clear of `VDD` and the bottom one clear of the ground
 region; use [Bias and control labels](#bias-and-control-labels) when space is tight.
@@ -233,7 +233,7 @@ The editor typesets names itself: `M1` → M₁, `VB1` → V_B1, `vin` → v_in,
 ### Bias and control labels
 
 - **Local bias:** on an already connected common-gate wire, place one bound Net label
-  beside its clear middle or end. `VB1`–`VB4` need no extra branch just to hold their text.
+  beside its clear middle or end. `VB1`-`VB4` need no extra branch just to hold their text.
   Retain declared external Ports; place each at a clear end of that wire or on a short
   side entry, with room for its full label, rather than on a vertical stem from the wire's
   middle. Do not create extra Ports for internal bias names.

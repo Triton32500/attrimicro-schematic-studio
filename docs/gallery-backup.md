@@ -16,7 +16,7 @@ its workflows.
   `cloudflare-production` environment and the backups repository's Actions
   secrets; deployment syncs it to the Worker. Rotate by updating both and
   deploying; never commit or print it. It allows
-  `GET /api/gallery/maintenance/automated-backup?table=…` pages; no admin
+  `GET /api/gallery/maintenance/automated-backup?table=...` pages; no admin
   session, writes, restore or private Cloud Projects. Every other Gallery
   read is open to anyone
   ([reader access](specs/community-gallery.md#reader-access)).
@@ -39,7 +39,7 @@ Automated activity pages accept `limit=1..100` (default 1). A batch stops before
 names the last returned row; continue until the empty page with a null cursor.
 Exact-key reads and other scopes keep one-row pages.
 Administrators can read the community scope with
-`schema-backup?scope=activity&table=…`. The export changes no business rows and
+`schema-backup?scope=activity&table=...`. The export changes no business rows and
 enables no replication. `schema-restore` does not restore these tables; retain
 the original capture and reconcile both regions before any data migration.
 After regional open-count synchronization starts, `entryOpens` contains combined
@@ -80,7 +80,7 @@ contains no Project contents and does not alter business rows.
 After paging the full scope, read a new inventory. When revisions differ,
 request `table=changes&after=JSON({epoch,since,until})` using the first and new
 cursor revisions. Follow opaque `nextCursor` values until null; each page holds
-at most 256 `{table,key}` entries. Re-read each with `table=…&key=JSON(key)`:
+at most 256 `{table,key}` entries. Re-read each with `table=...&key=JSON(key)`:
 one row replaces that key locally; zero rows removes it. Keys changed again
 while paging may move to a later revision and are reconciled in the next round.
 
@@ -107,7 +107,7 @@ does the same for the whole store, Gallery plus every private Cloud Project,
 which is backed up only this way. It uses the GitHub CLI login, never a token,
 never overwrites a capture, and keeps the two newest verified snapshots (older
 ones go to the macOS Trash). Administrators can read store pages in the browser
-from `GET /api/gallery/maintenance/schema-backup?table=…`.
+from `GET /api/gallery/maintenance/schema-backup?table=...`.
 
 ## Reading netlists from another machine
 

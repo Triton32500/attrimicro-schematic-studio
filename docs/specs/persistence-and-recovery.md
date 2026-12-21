@@ -129,9 +129,9 @@ DELETE /api/projects/:id           explicitly delete one Project
   publication, favorite or history. Folder changes do not replicate through
   the regional Project journal. Store backups include layouts.
 - Up to 1,000 folders per account. Names are unique among siblings, trimmed
-  to 1–120 characters, without slashes or line breaks. Reject cycles and
+  to 1-120 characters, without slashes or line breaks. Reject cycles and
   deleting nonempty folders.
-- New and renamed Projects accept 1–120 characters after trimming. Older names remain readable and exportable. Rename an overlong Project before Cloud Save.
+- New and renamed Projects accept 1-120 characters after trimming. Older names remain readable and exportable. Rename an overlong Project before Cloud Save.
 - Duplicate is an independent Project (new identity, no Gallery link). Rename
   is a revision-checked Save. Opening an already open Cloud id selects its
   tab without fetching. Delete keeps an open drawing as an unbound unsaved

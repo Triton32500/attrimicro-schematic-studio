@@ -125,7 +125,7 @@ type ModelLibrarySelection =
   for pw2nd and 600 pΩ for pd2nw, divided by area in µm². Terminal-current
   cancellation can hide leakage and corrupt AC conductance. Compare
   [junction current and susceptance](https://github.com/cascode-ai/analog-canvas-pdks/tree/main/processes/sky130/qualification/netlists/sky130-passives/testbench.spice)
-  using `@d…[id]` at OP and the imaginary AC current under unit drive.
+  using `@d...[id]` at OP and the imaginary AC current under unit drive.
 - The SKY130 WASM [parser patch](../../scripts/ngspice-46-musl-strtod.patch)
   preserves ngspice's warning for unknown parameter names when musl signals
   `EINVAL` without consuming a number. Numeric range errors remain fatal.
@@ -300,7 +300,7 @@ type ModelLibrarySelection =
 - `start` runs the frozen preparation identified by ID and digest, even after
   later edits. Run IDs belong to the session or Project owner. Unavailable
   evidence reads as lost. Lost runs never rerun.
-- `prepare-batch` freezes 1–16 folder items from one Project snapshot.
+- `prepare-batch` freezes 1-16 folder items from one Project snapshot.
   A folder with a saved sweep requires `prepare-sweep`, including when selected
   for an ordinary Run or Batch. Supply its folder ID and structure revision.
   Optional `axes` must match the complete saved plan in order. Expand only

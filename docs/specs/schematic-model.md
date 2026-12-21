@@ -111,8 +111,8 @@ resolves from explicit membership (unless it is
 [residue](connectivity-and-routing.md#mos-bulk)), then a configured
 cell-default Net, then
 the one drawn supply of its domain in the Cell (`ground` or a formal `VSS`
-Cell Pin for NMOS; a formal `VDD` Cell Pin or a positive `vdd`-role supply —
-`vdd-port` or power rail not named as a negative supply — for PMOS, excluding
+Cell Pin for NMOS; a formal `VDD` Cell Pin or a positive `vdd`-role supply -
+`vdd-port` or power rail not named as a negative supply - for PMOS, excluding
 `named-ground` and negative-named supplies) as read-only
 `supply-default`, never written. Placing or pasting a Named Ground, or a
 `vdd-port` or power rail named as a negative supply (`VSS`, `VEE`, `VNEG`,
@@ -148,7 +148,7 @@ annotations and unlocked layout references.
 - A native array starts with a selected circuit Instance and adds the other
   ordered members as independent Instances. An authored Reference such as
   `RLOAD<6:0>` and the Properties range fields create the same ordered group
-  (`RLOAD6` through `RLOAD0`). Ascending and descending ranges accept 2–256
+  (`RLOAD6` through `RLOAD0`). Ascending and descending ranges accept 2-256
   members. The collapsed leader shows its continuous range. Expanding shows
   each scalar reference. Device and bound label Properties accept the same declaration
   on Apply or Enter. Display aliases and loaded reference strings remain literal.
@@ -172,7 +172,7 @@ annotations and unlocked layout references.
   `cell-terminal-name` may carry a same-text `formatOverride`;
   `instance-value` resolves authored parameters through the selected model's
   contract. Show Value keeps scalar values and MOS W/L typography; geometry
-  R/C uses `W=… L=…` and the model's non-unit multiplier; a value-role
+  R/C uses `W=... L=...` and the model's non-unit multiplier; a value-role
   parameter with a `valueName` prints it first (`V_BO = 10`). Individual parameter
   labels bind declared names. Missing definitions/values paint no stale text;
   placeholders never supply a value. Opening a Project creates no labels.

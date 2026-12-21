@@ -1,6 +1,6 @@
 # LDMOS (High-Voltage MOSFET)
 
-*Electronic Circuits Study â€” MOSFET*
+*Electronic Circuits Study â€" MOSFET*
 
 ---
 

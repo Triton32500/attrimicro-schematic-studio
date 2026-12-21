@@ -24,19 +24,19 @@ The hosts share only accounts and the way between them. Before any route,
 `routeArenaHosts` redirects:
 
 - On AnalogArena's host:
-  - `/`, `/analytics`, `/schematic`, `/schematic/…`, `/api/arena/…` and
-    `/api/auth/…` stay.
+  - `/`, `/analytics`, `/schematic`, `/schematic/...`, `/api/arena/...` and
+    `/api/auth/...` stay.
   - `GET /api/auth/<github|google>/start` → `302` to the same path on Analog
     Canvas's host (the only host the providers return to); a `return` naming a
     Schematic Arena page becomes that page's full address here
     ([Sign-in return](#sign-in-return)).
   - Every other path the Worker sees → `302` to the same path and query on
     Analog Canvas's host. Static-asset paths never reach the Worker.
-- On Analog Canvas's host, `/arena`, `/arena/…`, `/schematic` and
-  `/schematic/…` → the same Schematic Arena page on AnalogArena's host
-  (`/arena…` becomes `/schematic…`, query kept) through the
+- On Analog Canvas's host, `/arena`, `/arena/...`, `/schematic` and
+  `/schematic/...` → the same Schematic Arena page on AnalogArena's host
+  (`/arena...` becomes `/schematic...`, query kept) through the
   [sign-in handoff](#sign-in-handoff) (`302` to its beginning).
-- Elsewhere (local development), `/arena` and `/arena/…` → `301` to the same
+- Elsewhere (local development), `/arena` and `/arena/...` → `301` to the same
   path under `/schematic` on the same origin.
 
 ## Forwarded identity and routing
@@ -46,7 +46,7 @@ The hosts share only accounts and the way between them. Before any route,
 - Only the Production Worker binds the service `analog-arena` as `ARENA` (not
   the retired Preview Worker, not the local replica). Arena trusts the account
   of whoever calls it, so the binding is the trust boundary.
-- A same-origin regional Canvas without that binding sends `/api/arena/…`
+- A same-origin regional Canvas without that binding sends `/api/arena/...`
   and `GET /api/auth/handoff` to its fixed Production authority, outside
   geographic routing. Method, query and JSON body (up to 64 KiB) survive;
   browser credentials and client account headers do not. The existing regional
@@ -59,9 +59,9 @@ The hosts share only accounts and the way between them. Before any route,
   A capability-authorized proxy call carries unknown connection metadata:
   neither the ECS IP nor its Cloudflare country/network is the visitor's.
   Direct overseas requests keep their connection metadata.
-- Forwarded: exactly `/schematic`, `/schematic/…` and `/api/arena/…` on any
+- Forwarded: exactly `/schematic`, `/schematic/...` and `/api/arena/...` on any
   host that keeps them, plus `/` and `/analytics` on AnalogArena's host only.
-  Nothing else (`/schematics`, `/api/arena`, `/analytics/…`, `/api/auth/…`).
+  Nothing else (`/schematics`, `/api/arena`, `/analytics/...`, `/api/auth/...`).
   `/schematic`, `/schematic/*`, `/arena`, `/arena/*`, `/` and `/analytics` run
   the Worker before static assets, as `/api/*` does.
 - The forwarded request keeps method, URL (Analog Canvas's origin, path,
@@ -98,7 +98,7 @@ Header `x-arena-account` carries the signed-in account as one JSON object:
 
 Binding absent, call throws, or Arena answers 5xx → `503` with
 `cache-control: no-store`: `{ "error": "arena-unavailable" }` for
-`/api/arena/…`, otherwise a small unavailable page linking to the Gallery and
+`/api/arena/...`, otherwise a small unavailable page linking to the Gallery and
 editor. Every other answer, Arena's own `404` included, passes through; Arena
 reserves 5xx for failures, never for answers it designed.
 
@@ -140,7 +140,7 @@ circuit themselves, starting from either side's drawing (#1695).
   signed in as the Canvas account.
 - **Arena links to Canvas.** The Reveal's "Draw it yourself" card links, in a
   new tab, `https://analog-canvas.tokenzhang.com/editor?arena-battle=<battle>&arena-side=a`
-  and `…&arena-side=b`. The Gallery's address with the same query (`/?…`)
+  and `...&arena-side=b`. The Gallery's address with the same query (`/?...`)
   opens the editor too.
 - **Canvas opens it as the Voter's own.** Canvas fetches the side's project
   and opens it as a new, unsaved project with a new identity, named
@@ -209,7 +209,7 @@ on one leaves the other signed in.
 
 `GET /api/auth/<github|google>/start?return=<return>` returns to `<return>`
 after successful sign-in when it is a same-origin path normalizing to
-`/schematic` or `/schematic/…`, or `https://chip-arena.com/schematic…` (the
+`/schematic` or `/schematic/...`, or `https://chip-arena.com/schematic...` (the
 latter via the [sign-in handoff](#sign-in-handoff), signing in both hosts).
 Query kept. Anything else, including no `return`, → `/`; failure →
 `/?auth=failed`.

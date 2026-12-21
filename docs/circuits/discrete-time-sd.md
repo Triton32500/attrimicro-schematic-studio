@@ -1,6 +1,6 @@
 # Discrete-Time Sigma-Delta ADC
 
-*Electronic Circuits Study â€” ADC*
+*Electronic Circuits Study â€" ADC*
 
 ---
 

@@ -1,6 +1,6 @@
 # MOS-Only Bandgap
 
-*Electronic Circuits Study â€” Bandgap*
+*Electronic Circuits Study â€" Bandgap*
 
 ---
 

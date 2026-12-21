@@ -1,6 +1,6 @@
 # Texas Instruments ADC Approach
 
-*Electronic Circuits Study â€” ADC*
+*Electronic Circuits Study â€" ADC*
 
 ---
 

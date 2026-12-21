@@ -68,7 +68,7 @@ consume.
   Author aggregates are separate from this entry budget. Clients follow the
   returned cursor, not the requested page size, until complete; catalog
   changes still reject mixed-revision pages.
-- `GET /api/components?view=previews&ids=<id>:<revision>,…` returns up to 48
+- `GET /api/components?view=previews&ids=<id>:<revision>,...` returns up to 48
   revision-bound preview symbols in request order. Each item applies its
   record's visibility and carries its own changed, missing or repair error; a
   longer or malformed list is refused. Clients read one batch per screenful
@@ -151,7 +151,7 @@ consume.
   metadata and structured duplicate references; without it, legacy shapes are
   unchanged (duplicate refusal still has a code and message). New MCP schemas
   ship as a smoke-tested package; a website merge does not release it.
-- Portable schema 69 / runtime model 58 carry provenance; schemas 24–68 read
+- Portable schema 69 / runtime model 58 carry provenance; schemas 24-68 read
   without invented origins. Rollback must keep a schema-69 reader and the
   journal, never drop origins or turn pending writes into new publications.
 
@@ -162,13 +162,13 @@ consume.
 makePrivate?: string[] (≤500 IDs), planDigest?: string}`.
 - The plan: each author's `shared` records sharing a normalized name form a
   group; the newest by creation time (then ID) is kept and the others are
-  folded into it — their own versions and current definitions become the kept
+  folded into it - their own versions and current definitions become the kept
   record's versions, and they become `superseded` with `supersededBy`, each at
   its next revision. `makePrivate` records that are `shared` become `private`.
   Records the other region writes, and groups past the history cap, are
   skipped with a reason; run it at each entrance for that region's records.
 - The reply: `{dryRun, planDigest, groups:[{authorId, author, name, keep:{id,
-revision, name, createdAt}, fold:[…], outcome, reason?}], private:[{id,
+revision, name, createdAt}, fold:[...], outcome, reason?}], private:[{id,
 outcome, reason?, revision?}], totals:{groups, records, private, skipped,
 failed}}`; outcomes `would-fold`/`folded`/`skipped`/`failed` and
   `would-make-private`/`made-private`/`unchanged`/`skipped`/`failed`.

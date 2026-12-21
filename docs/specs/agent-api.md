@@ -101,7 +101,7 @@ appear only when present. Local and production codecs share one schema.
   ([authoring](../agent/shared/authoring.md)). `actionMode` is `"all"` (default)
   or `"each"` (requires `"each"` in `transactionForms` and a host with history
   groups). In `"all"`, the browser plans and commits them as one edit batch,
-  wire batch, command or focus operation — or runs consecutive sub-batches in
+  wire batch, command or focus operation - or runs consecutive sub-batches in
   order inside one history group, answering one receipt and one Undo step, or
   the first refusal with every earlier one taken back. In `"each"`, the host
   tries each action in order inside one history group, keeps accepted actions so

@@ -27,7 +27,7 @@ owns visual authority.
   is hidden by its symbol's default variant. Every built-in block whose
   subcircuit takes `VDD` and `VSS` has them (op-amps, fully differential
   op-amps, comparators, transconductors, voltage amplifiers, inverter,
-  buffer, 2–4-input gates, D flip-flops, Delay Cell, adder, multiplier, ADC,
+  buffer, 2-4-input gates, D flip-flops, Delay Cell, adder, multiplier, ADC,
   DAC): `signal-pins`, the default, hides them and their leads; `supply-pins`
   draws them, `VDD` north above and `VSS` south below the body, on whole grid
   points, each on a lead from the body's edge, after the symbol's own pins and
@@ -177,7 +177,7 @@ owns visual authority.
   execution.
 - Signed in, the primary action is **Save to my library** (private for a new
   record; a version of an existing one keeps its visibility, shown as **Save
-  new version** for a public record). **Publish to Community…** is separate and
+  new version** for a public record). **Publish to Community...** is separate and
   confirms first. A new candidate whose name the author already uses says it
   will add a version to that record and offers **Save as new component**.
 - The open authoring workspace owns raw GUI/Agent input and shared Undo/Redo.
@@ -201,7 +201,7 @@ owns visual authority.
 - The Library's **Community** fold shows public discovery. **My components**,
   inside it, holds the member's library (public and **Private** records),
   Project drafts/capacity and authorized deleted records; administrators can
-  review all removals. Row menus offer **Publish to Community…** (confirmed) on
+  review all removals. Row menus offer **Publish to Community...** (confirmed) on
   a private record and **Make private** on a public one, to their author and
   administrators. **Details → Versions** lists retained versions. Management results
   use one dismissible message in the fold; successful deletion/restoration

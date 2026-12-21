@@ -54,7 +54,7 @@ redraws seen drawings), whether the name was typed, connected or generated:
 | Device Reference starting with its device letter | the device's one-letter prefix followed by letters/digits | Italic letter, upright subscript rest: M₁, R₁₂, R_L1, C_L, R_FB, M_TAIL |
 | Any other device Reference                       | letters followed by digits                                | Italic letters, upright subscript index: XU₀, OA₁                       |
 | Voltage node (Cell Pin, Bias Voltage, Net label) | `V` followed by letters/digits, then an optional + or −   | Italic `V`, upright subscript rest: V_in, V_BP, V_casP, V_in+, V_bn−    |
-| Current (Cell Pin, Net label)                    | `I` followed by letters/digits, except `IN…` and `IO`     | Italic `I`, upright subscript rest: I_out, I_REF, I₁                    |
+| Current (Cell Pin, Net label)                    | `I` followed by letters/digits, except `IN...` and `IO`     | Italic `I`, upright subscript rest: I_out, I_REF, I₁                    |
 | Greek-led name (any role above)                  | a Greek letter, then Latin letters/digits                 | Italic Greek letter, upright subscript rest: Φ₁, Φ_1pp, φ_S, ω₀         |
 
 - Device letters: R, C, L, M, Q, D, V, I, S, B; X-called parts and Blocks have
@@ -125,8 +125,8 @@ redraws seen drawings), whether the name was typed, connected or generated:
   earlier value-over-name stack or another side's rows; hand-moved ones only
   with `includeManual`) to bounded nearby positions; it never resets all
   labels. `includeManual` is a repair (#2619): only parts with a label the
-  label findings report (struck, crowded, overlapping, far, run on) — and
-  aligned or mirrored cohort peers moving flush with them — are arranged,
+  label findings report (struck, crowded, overlapping, far, run on) - and
+  aligned or mirrored cohort peers moving flush with them - are arranged,
   hand-moved labels included, and every other label stays in the way.
   Structural cohorts (mirrored pairs, aligned rows and columns of like parts)
   are planned jointly so all members stay symmetric or flush, or stay as they

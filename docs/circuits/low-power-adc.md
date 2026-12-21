@@ -1,6 +1,6 @@
 # Low-Power ADC (nW)
 
-*Electronic Circuits Study â€” ADC*
+*Electronic Circuits Study â€" ADC*
 
 ---
 

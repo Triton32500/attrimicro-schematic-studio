@@ -1,6 +1,6 @@
 # NAND Flash Memory
 
-*Electronic Circuits Study â€” Memory*
+*Electronic Circuits Study â€" Memory*
 
 ---
 

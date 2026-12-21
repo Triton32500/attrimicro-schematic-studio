@@ -1,6 +1,6 @@
 # Two-Stage Miller Op-Amp: From Differential Input to Output
 
-*Analog IC Design — Medium*
+*Analog IC Design - Medium*
 
 ---
 

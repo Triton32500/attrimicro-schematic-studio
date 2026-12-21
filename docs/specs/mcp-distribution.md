@@ -198,7 +198,7 @@ version?}`.
   and failed versions only). The editor shows the last `agent.adapter`
   report against its own site's offer and minimum. Before pairing only a
   refused attempt identifies a client. Older peers may omit this metadata.
-- After an update, report the same headers on `POST …/sessions/{id}/adapter`
+- After an update, report the same headers on `POST .../sessions/{id}/adapter`
   using only a held bearer. Require status access, matching process and
   running version. This best-effort report never renews or takes over a
   pairing. Delivery failure cannot undo the update.

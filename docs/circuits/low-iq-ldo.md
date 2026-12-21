@@ -1,6 +1,6 @@
 # Low-Iq LDO
 
-*Electronic Circuits Study â€” LDO*
+*Electronic Circuits Study â€" LDO*
 
 ---
 

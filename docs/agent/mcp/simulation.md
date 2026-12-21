@@ -41,7 +41,7 @@ leaves execution unverified.
    `detail:"text"` reads it, `detail:"mapped"` adds parameter mappings. Reuse
    update revisions/digests without rereading.
 3. `simulation_run` `request:{operation:"run",source}` with optional outer
-   `waitMs` (0–20000): `source:{kind:"project-folder",folderId,expectedStructureRevision}`
+   `waitMs` (0-20000): `source:{kind:"project-folder",folderId,expectedStructureRevision}`
    from the latest source update, or `{kind:"workspace",workspaceId,expectedRevision}`.
    It captures input before waiting, prepares and submits once; the wait never
    starts another run. Keep the owner, request ID and input revision. Send

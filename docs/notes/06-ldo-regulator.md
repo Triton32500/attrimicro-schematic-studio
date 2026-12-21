@@ -1,6 +1,6 @@
 # Low-Dropout (LDO) Regulator: Clean Power from a Noisy Supply
 
-*Analog IC Design — Medium*
+*Analog IC Design - Medium*
 
 ---
 

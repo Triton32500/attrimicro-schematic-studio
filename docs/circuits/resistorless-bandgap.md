@@ -1,6 +1,6 @@
 # Resistorless Bandgap
 
-*Electronic Circuits Study â€” Bandgap*
+*Electronic Circuits Study â€" Bandgap*
 
 ---
 

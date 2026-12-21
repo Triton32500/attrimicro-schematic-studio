@@ -1,6 +1,6 @@
 # Analog Multiplexer: Selecting Among Many Signals
 
-*Electronic Circuits Study — Interface*
+*Electronic Circuits Study - Interface*
 
 ## Overview
 An analog multiplexer (mux) routes one of several analog inputs to a common output under digital control.

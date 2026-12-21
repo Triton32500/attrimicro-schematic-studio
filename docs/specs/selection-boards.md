@@ -7,7 +7,7 @@ Primary owner: `worker/boards.ts`
 The selection board is the one ordered list of public Gallery entries that
 collaborators build together, for example a Season's benchmark. Entries,
 accounts and previews stay the [Gallery's](community-gallery.md). An entry may be
-the community wall's or a reference dataset's circuit (`ag-308`, `ct-001`…).
+the community wall's or a reference dataset's circuit (`ag-308`, `ct-001`...).
 
 ## Rules
 
@@ -21,10 +21,10 @@ the community wall's or a reference dataset's circuit (`ag-308`, `ct-001`…).
 - Any collaborator, a signed-in account that is not blocked, changes it: add,
   replace, remove, move, note, review, rename, slots, lock and unlock. People
   edit on the page. Agents and scripts use the account's API token
-  (`Authorization: Bearer acot_…`, no same-origin check) for batches of up to
+  (`Authorization: Bearer acot_...`, no same-origin check) for batches of up to
   200 changes. Routing an API-token change to the other entrance requires the
   Owner's token.
-- The board holds only public entries, each once, at most its slots (1–500). An
+- The board holds only public entries, each once, at most its slots (1-500). An
   entry that later leaves the public wall stays on the board without its
   name or preview. A reference dataset's circuit must be public in that
   dataset's own store, where its name, facts and drawing are read; the board's
@@ -34,7 +34,7 @@ the community wall's or a reference dataset's circuit (`ag-308`, `ct-001`…).
   the board with "(deleted account)".
 - The page is in English.
 - On a computer or tablet, **Open in Canvas** opens a public circuit in the
-  board’s editor window. The first open starts a window. Later opens use
+  board's editor window. The first open starts a window. Later opens use
   Project tabs and select an existing tab for the same Gallery entry.
 - A board draws each entry plain, as a benchmark Task holds it: no colour on parts,
   labels or wires and none of the drafting drawn over the circuit (frames,
@@ -44,7 +44,7 @@ the community wall's or a reference dataset's circuit (`ag-308`, `ct-001`…).
   maps the board by all three. A type is one of the Gallery taxonomy's groups
   but Design Attributes, set by hand or else taken from the entry's first tag in
   such a group. Transistors are the top Cell's parts of the catalog's
-  transistor category. The map groups counts into 0–9, 10–19 and successive
+  transistor category. The map groups counts into 0-9, 10-19 and successive
   groups of ten, with Unknown for missing counts. An entry is multi-level when
   its project has more than one Cell or its top Cell places an analog, logic
   or signal-flow block or a User Component, else single-level. Both are counted

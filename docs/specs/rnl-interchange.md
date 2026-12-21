@@ -52,7 +52,7 @@ the RNL language and its runtime belong to rnl.
   Canvas package. The Worker API and base MCP connector consume the pure
   packages (`@icm/netlist`, `@icm/symbols`, `@icm/derived`).
 - Upstream decisions this contract follows: Analog Canvas stays compatible
-  with RNL and is no RNL editor — it reads RNL into its own format and writes
+  with RNL and is no RNL editor - it reads RNL into its own format and writes
   it anew on export
   ([rnl roadmap](https://github.com/rich-netlist/rnl/blob/main/docs/roadmap.md));
   public packages come from an immutable catalog
@@ -163,7 +163,7 @@ the RNL language and its runtime belong to rnl.
   11.3). A symbol the file defines binds by position. A subcircuit call that
   reorders a library symbol's pins, or calls a netlisted SPDT switch whose
   package symbol defines usage pins only, binds each pin to the position the
-  call prints it at. Straight artwork is defined in the file (`$CANVAS_CALL_…`). Diagonal
+  call prints it at. Straight artwork is defined in the file (`$CANVAS_CALL_...`). Diagonal
   artwork keeps its package symbol and binds the printed positions by name.
   A card that prints its two pins the other way round (a coupled inductor
   starts at its dotted end) draws its symbol turned over onto itself, each
@@ -195,7 +195,7 @@ the RNL language and its runtime belong to rnl.
   (an AC source drawn as the sine source, as the RNL solver draws one) keeps
   the waveform its card gives, its symbol's own default aside. A Spectre card
   whose name the conversion prefixed with its
-  element's letter (the ammeter's `A1 … vsource` read as `VA1`) gets its own
+  element's letter (the ammeter's `A1 ... vsource` read as `VA1`) gets its own
   name back where the part as drawn can have it.
 - The photodiode, current-regulative diode, thyristor,
   phototransistor, Schottky-clamped NPN and IGBT, and the fuse,
@@ -266,7 +266,7 @@ the RNL language and its runtime belong to rnl.
 - The header declares the kind of each device whose model or subcircuit the
   netlist calls and the file does not ship (no `.model` or `.subckt` of it,
   as a PDK's), where Analog Canvas knows it from the part's symbol: one
-  `@DEVICE(model=…, type=…)` (6.12) per such master, with its terminals'
+  `@DEVICE(model=..., type=...)` (6.12) per such master, with its terminals'
   names for a call whose card does not name them (`X`), where every part
   calling it says the same.
 - `rnl-std-no-labels` hides the labels symbols bring with them (name, value,
@@ -424,12 +424,12 @@ the RNL language and its runtime belong to rnl.
   version and `rnl upgrade` of the version line's upgrade release (core
   0.5.7, the last with the command, rich-netlist/rnl#686), which raises it;
   nothing the import takes from a drawing is taken from it. An older
-  Analog Canvas file (`analog-canvas-extensions` 0.1–0.6) is upgraded the
+  Analog Canvas file (`analog-canvas-extensions` 0.1-0.6) is upgraded the
   same way, with `--package-dir` naming a clone's
   `packages/analog-canvas-extensions` (rich-netlist/rnl#675): it moves to
   0.7. A netlist with no records imports as its circuit.
-- File → Import → `RNL…` opens the source layout using Canvas conventions.
-  `RNL (preserve source appearance)…` opens the authored appearance.
+- File → Import → `RNL...` opens the source layout using Canvas conventions.
+  `RNL (preserve source appearance)...` opens the authored appearance.
   Both read the same netlist, includes and package files and apply the
   electrical comparison before using the drawing.
 - A master the file calls without declaring it, whose every part the file
@@ -446,9 +446,9 @@ the RNL language and its runtime belong to rnl.
   circuit as a separate layer: CircuitIR never carries geometry
   ([circuit IR](circuit-ir.md)).
   - A model the files call but no model card declares is the device type the
-    file declares it (`@DEVICE(model=…, type=…)`, the snapshot's instance
-    `type`), else the type the drawing draws its parts as (`$NMOS…` an
-    nmos, `$PMOS…` a pmos, `$NPN`, `$PNP`, `$DIODE`), where they all agree;
+    file declares it (`@DEVICE(model=..., type=...)`, the snapshot's instance
+    `type`), else the type the drawing draws its parts as (`$NMOS...` an
+    nmos, `$PMOS...` a pmos, `$NPN`, `$PNP`, `$DIODE`), where they all agree;
     a part drawn with its own artwork, or not drawn, is typed by the
     declaration alone. A declared card decides.
   - Where the files draw a circuit, a subcircuit a SPICE file defines but
@@ -554,7 +554,7 @@ the RNL language and its runtime belong to rnl.
     import keeps it a net of that name (#1784);
   - a pin marked `$NO_CONNECT` as a `NoConnect` again: the net the netlist
     import made for its node alone goes, and the marks keep the order the
-    netlist numbered those nodes in (NC0001 …), each with the reason a
+    netlist numbered those nodes in (NC0001 ...), each with the reason a
     `$COMMENT` on the same terminal gives (a comment on anything else is not
     read, `RNL_IMPORT_MARK_SKIPPED`); a pin the file connects to anything
     else, a glyph's among them, keeps its net
@@ -562,7 +562,7 @@ the RNL language and its runtime belong to rnl.
     the import reads it as, a bus member's included;
   - wires along the path RNL draws for them, with every bend: the
     coordinates the file writes and the corners its mode adds (`auto`,
-    `manhattan` …), a route from each pin or point to the next, a
+    `manhattan` ...), a route from each pin or point to the next, a
     wire running straight through a pin or point one route, but one through a
     point another wire (not a dashed body tie) also reaches a route each
     side, which reach it there; a wire whose path the import cannot follow
@@ -715,14 +715,14 @@ the RNL language and its runtime belong to rnl.
   every place and corner fits; one between whole units is moved to the
   nearest (`RNL_IMPORT_SNAPPED`).
 - What RNL itself finds in the file comes in the import report with the place
-  RNL finds it (`RNL top.sp:23:5 RNL4204 wire-net-mismatch: …`), as
+  RNL finds it (`RNL top.sp:23:5 RNL4204 wire-net-mismatch: ...`), as
   `RNL_IMPORT_RNL_ERROR` or `RNL_IMPORT_RNL_FINDING`: errors, violations and
-  the warnings of the standard's domains (RNL0–RNL6); not hints, nor the
-  tools' or implementation's notes (RNL7–RNL9). Findings of one kind at one
+  the warnings of the standard's domains (RNL0-RNL6); not hints, nor the
+  tools' or implementation's notes (RNL7-RNL9). Findings of one kind at one
   place are one, with how many (`(2 times)`).
 - On a level another tool or an Agent wrote, RNL's layout hints (RNL7,
   `rnl check`) come in by line as `RNL_IMPORT_LAYOUT_HINT`
-  (`RNL top.sp:14 RNL7001 crossings: …`): advice, which leaves the drawing
+  (`RNL top.sp:14 RNL7001 crossings: ...`): advice, which leaves the drawing
   as the file draws it. Not on a level Analog Canvas wrote, nor `no-dot`
   (Analog Canvas draws its own dots) or a hint on a value it does not show;
   at most 30, the rest counted.
@@ -762,7 +762,7 @@ the RNL language and its runtime belong to rnl.
 ## Contract
 
 - Mapping table: `packages/rnl/src/symbol-list.json` and the diagonal artwork
-  in `packages/rnl/src/symbol-map.ts` — per Analog Canvas
+  in `packages/rnl/src/symbol-map.ts` - per Analog Canvas
   symbol and variant, its RNL symbol and package, the definition a glyph or
   drawing-only part draws, terminal order, registration offset, the flip
   (`MX`) when the variant draws the symbol upside down, and pins; a row with
@@ -847,7 +847,7 @@ the RNL language and its runtime belong to rnl.
   RNL's findings group by kind and place, and layout hints skip Canvas's own
   levels, dots and values, at most 30 (`packages/rnl/src/import-findings.test.ts`).
 - In the built editor, the Netlist panel copies `SPICE+RNL` and `Spectre+RNL`
-  as the runtime writes them in its Worker, and File → Import → `RNL…` brings
+  as the runtime writes them in its Worker, and File → Import → `RNL...` brings
   the copied file back with every part where it was drawn and the same netlist;
   examples opened from the library, their devices bound to the process, come
   back through either format, in SKY130 and Abstract (opened under it, or
@@ -856,7 +856,7 @@ the RNL language and its runtime belong to rnl.
   ties, a wire through a junction as one), each power label a power label and
   no Cell added (`rnl-round-trip.test.ts`, with the editor's entry step; one
   multi-Cell example switched to Abstract, copied from the panel and imported
-  through File → Import → `RNL…` in `apps/editor/e2e/rnl-interchange.spec.ts`).
+  through File → Import → `RNL...` in `apps/editor/e2e/rnl-interchange.spec.ts`).
 - Under an RNL format the panel shows the "About RNL" link, to the
   introduction page in a new tab, and under no other format; the desktop app's
   list of links has it (`apps/editor/e2e/rnl-interchange.spec.ts`,

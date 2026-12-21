@@ -1,6 +1,6 @@
 # The Differential Pair: The Heart of Analog Amplifiers
 
-*Analog IC Design — Basic to Medium*
+*Analog IC Design - Basic to Medium*
 
 ---
 

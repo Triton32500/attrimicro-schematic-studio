@@ -1,6 +1,6 @@
 # Content-Addressable Memory (CAM)
 
-*Electronic Circuits Study â€” Memory*
+*Electronic Circuits Study â€" Memory*
 
 ---
 

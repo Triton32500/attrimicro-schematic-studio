@@ -46,14 +46,14 @@ Primary owners: `packages/model`, `packages/edit-engine`, `packages/derived`
   `DATA<7,3,0>`, and comma-separated bundles such as `CLK,RESET,DATA<3:0>`.
   Members must be unique under logical Net name case folding; selection uses
   the same comparison and preserves the authored spelling. Expressions are
-  bounded to 256 characters and 256 members; indices are 0–65535. Expansion order is
+  bounded to 256 characters and 256 members; indices are 0-65535. Expansion order is
   electrical order. Text editing previews that order and width; invalid Enter
   keeps the draft, Escape discards it. Old names without a signal
   declaration remain scalar.
 - A vector formal terminal owns ordered stable member IDs, each on a scalar
   Base Net, and its generated parent Symbol has one aggregate pin. A bus Cell
   Pin is one; so is an external definition terminal with `signal.members`
-  (2–256 `{id, name}`, named by its expression, as a Cell Pin is), whose
+  (2-256 `{id, name}`, named by its expression, as a Cell Pin is), whose
   callers' endpoints carry `memberId` the same way. A Route's
   ordered member mappings join scalar endpoints, never one aggregate Net;
   Junctions retain ordered member identities. Parent names are independent of

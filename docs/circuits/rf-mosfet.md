@@ -1,6 +1,6 @@
 # RF MOSFET
 
-*Electronic Circuits Study â€” MOSFET*
+*Electronic Circuits Study â€" MOSFET*
 
 ---
 

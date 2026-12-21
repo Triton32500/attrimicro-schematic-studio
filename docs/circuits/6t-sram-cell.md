@@ -1,6 +1,6 @@
 # 6T SRAM Cell
 
-*Electronic Circuits Study â€” Memory*
+*Electronic Circuits Study â€" Memory*
 
 ---
 
