@@ -1,0 +1,30 @@
+# NMOS LDO Regulator
+
+*Electronic Circuits Study â€” LDO*
+
+---
+
+## Overview
+
+NMOS LDO Regulator is a fundamental building block in ldo design. This note covers its operating principle, key equations, electrical use cases, and drawbacks.
+
+## Key Equations
+
+```
+V_DO = V_GS - V_th;  needs charge pump or higher Vin
+```
+
+## Electrical Use Case
+
+Better transient; lower output noise.
+
+## Drawbacks
+
+Needs higher input; charge pump complexity.
+
+## References
+
+NMOS LDO papers
+
+---
+*Generated study note.*

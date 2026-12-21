@@ -1,0 +1,30 @@
+# NAND Flash Memory
+
+*Electronic Circuits Study â€” Memory*
+
+---
+
+## Overview
+
+NAND Flash Memory is a fundamental building block in memory design. This note covers its operating principle, key equations, electrical use cases, and drawbacks.
+
+## Key Equations
+
+```
+String current I_str = I_cell (series);  page read/write; block erase
+```
+
+## Electrical Use Case
+
+Bulk data storage; high density; low cost per bit.
+
+## Drawbacks
+
+No random access; bad blocks; wear leveling needed.
+
+## References
+
+NAND datasheets
+
+---
+*Generated study note.*

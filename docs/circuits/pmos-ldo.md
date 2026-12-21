@@ -1,0 +1,30 @@
+# PMOS LDO Regulator
+
+*Electronic Circuits Study â€” LDO*
+
+---
+
+## Overview
+
+PMOS LDO Regulator is a fundamental building block in ldo design. This note covers its operating principle, key equations, electrical use cases, and drawbacks.
+
+## Key Equations
+
+```
+V_DO = I_load*R_DS(on);  PMOS pass: gate driven by error amp
+```
+
+## Electrical Use Case
+
+Low dropout; simple; common.
+
+## Drawbacks
+
+Stability with cap; slow transient; PSRR.
+
+## References
+
+LDO design guides
+
+---
+*Generated study note.*

@@ -1,0 +1,30 @@
+# NOR Flash Memory
+
+*Electronic Circuits Study â€” Memory*
+
+---
+
+## Overview
+
+NOR Flash Memory is a fundamental building block in memory design. This note covers its operating principle, key equations, electrical use cases, and drawbacks.
+
+## Key Equations
+
+```
+I_cell = I_DS(V_GS);  read: I_cell vs I_ref;  program via CHEI; erase via FN
+```
+
+## Electrical Use Case
+
+Code storage, XIP; random access read; non-volatile.
+
+## Drawbacks
+
+Slow erase (sector); limited endurance; high voltage.
+
+## References
+
+Flash memory specs
+
+---
+*Generated study note.*

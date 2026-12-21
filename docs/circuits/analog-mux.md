@@ -1,0 +1,24 @@
+# Analog Multiplexer: Selecting Among Many Signals
+
+*Electronic Circuits Study — Interface*
+
+## Overview
+An analog multiplexer (mux) routes one of several analog inputs to a common output under digital control.
+
+## Key Equations
+```
+R_on = channel resistance (ohms)
+C_off = off-capacitance (pF)
+Bandwidth ~ 1/(2*pi*R_on*C_load)
+Crosstalk ~ 20*log(C_off/C_on) dB
+```
+
+## Electrical Use Case
+Data acquisition systems; sensor arrays; ADC input selection; test equipment.
+
+## Drawbacks
+On-resistance causes gain error; charge injection; crosstalk; bandwidth limits; leakage.
+
+## References
+Analog mux datasheets (TI, ADI).
+"""
