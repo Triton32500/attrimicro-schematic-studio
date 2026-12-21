@@ -1,4 +1,5 @@
 import {
+  cp,
   mkdir,
   mkdtemp,
   readFile,
@@ -170,7 +171,13 @@ async function publishSnapshot(root, files) {
       if (error.code !== "ENOENT") throw error;
     }
     try {
-      await rename(next, root);
+      try {
+        await rename(next, root);
+      } catch (error) {
+        if (error.code !== "EPERM" && error.code !== "ENOTEMPTY") throw error;
+        await cp(next, root, { recursive: true });
+        await rm(next, { recursive: true, force: true });
+      }
     } catch (error) {
       if (detached) {
         restoring = true;

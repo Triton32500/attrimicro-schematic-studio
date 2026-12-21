@@ -1,0 +1,24 @@
+{
+  "circuits": [
+    {
+      "id": "native-ota",
+      "title": "native ota",
+      "hasProject": true
+    },
+    {
+      "id": "native-ota-library",
+      "title": "native ota library",
+      "hasProject": true
+    },
+    {
+      "id": "ngspice-ota-qualification",
+      "title": "ngspice ota qualification",
+      "hasProject": true
+    },
+    {
+      "id": "rnl-agent-drawing",
+      "title": "rnl agent drawing",
+      "hasProject": false
+    }
+  ]
+}

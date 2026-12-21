@@ -1,0 +1,7 @@
+{
+  "id": "rnl-agent-drawing",
+  "title": "rnl agent drawing",
+  "license": "CC0-1.0 / Open Fixture",
+  "spice": "* Topology-only PMOS bulk ties with the pin offset seen in the Frequency Divider\n* @RNL(type=\"header\") { @VERSION(\"0.4\"); @USE-PACKAGE(name=\"rnl-std-all\", version=\"0.4\"); @DEVICE(name=\"*\", model=\"pch_pdk\", terminals=[\"d\", \"g\", \"s\", \"b\"], type=\"pmos\") }\n.subckt bulk_pair VDD IN OUTA OUTB\nXM3 OUTA IN VDD VDD pch_pdk w=1u l=0.15u\nXM2 OUTB IN VDD VDD pch_pdk w=1u l=0.15u\n* @RNL {\n*   #XM3 @PLACE(51, -15); #XM2 @PLACE(69, -15);\n*   &VDD @WIRE {#XM3:4 #XM2:4};\n*   (69, -13.8) @ANNOTATION(rotate=270) $ARROW_SYMBOL;\n*   &VDD @TEXT(\"VDD\") => @PLACE(68.5, -13.6);\n* }\n.ends bulk_pair\n",
+  "project": null
+}

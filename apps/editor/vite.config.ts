@@ -61,8 +61,9 @@ function versionStaticServiceWorker(): Plugin {
 }
 
 export default defineConfig({
-  // The Worker serves the editor from a domain root, so assets are absolute.
-  base: "/",
+  // Relative base so the build works on GitHub Pages project sites (/repo-name/)
+  // and on any static host without a domain root.
+  base: "./",
   // Share the small Gallery helpers without pulling in React. The development
   // test build preserves harness exports, which precludes this grouping.
   build:
