@@ -14,6 +14,7 @@ Medium-style study notes extracted from open analog IC design resources. Each no
 8. [SAR ADC](./08-sar-adc.md)
 9. [PLL Basics](./09-pll-basics.md)
 10. [gm/ID Methodology](./10-gm-over-id-methodology.md)
+11. [Phase Margin and Control Theory](./11-phase-margin-control-theory.md)
 
 ## Sources
 
