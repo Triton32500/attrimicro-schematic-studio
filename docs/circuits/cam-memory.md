@@ -10,9 +10,9 @@ Content-Addressable Memory (CAM) is a fundamental building block in memory desig
 
 ## Key Equations
 
-```
+$$
 Match line: ML = AND of bit comparisons;  search in O(1)
-```
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ NAND Flash Memory is a fundamental building block in memory design. This note co
 
 ## Key Equations
 
-```
-String current I_str = I_cell (series);  page read/write; block erase
-```
+$$
+String current I_{str} = I_{cell} (series);  page read/write; block erase
+$$
 
 ## Electrical Use Case
 

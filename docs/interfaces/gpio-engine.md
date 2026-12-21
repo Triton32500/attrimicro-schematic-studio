@@ -8,9 +8,9 @@ GPIO Engine is a key building block in engine design. This note covers its opera
 
 ## Key Parameters / Equations
 
-```
+$$
 Pin mux; drive strength; pull-up/down; interrupt; debounce
-```
+$$
 
 ## Electrical Use Case
 

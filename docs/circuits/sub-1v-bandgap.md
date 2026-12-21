@@ -10,9 +10,9 @@ Sub-1V Bandgap (DIBL-based) is a fundamental building block in bandgap design. T
 
 ## Key Equations
 
-```
-V_REF = V_BE - V_T*ln(N) (or use DIBL);  lower output voltage
-```
+$$
+V_{REF} = V_{BE} - V_T*ln(N) (or use DIBL);  lower output voltage
+$$
 
 ## Electrical Use Case
 

@@ -8,9 +8,9 @@ Interrupt Controller is a key building block in engine design. This note covers 
 
 ## Key Parameters / Equations
 
-```
+$$
 IRQ lines; priority; vector table; masking; nesting
-```
+$$
 
 ## Electrical Use Case
 

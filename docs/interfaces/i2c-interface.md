@@ -8,9 +8,9 @@ I2C Interface is a key building block in interface design. This note covers its 
 
 ## Key Parameters / Equations
 
-```
+$$
 SDA/SCL open-drain; 7/10-bit addr; ACK/NACK; clock stretching; speed 100k/400k/1M/3.4M
-```
+$$
 
 ## Electrical Use Case
 

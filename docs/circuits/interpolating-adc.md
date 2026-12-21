@@ -10,9 +10,9 @@ Interpolating ADC is a fundamental building block in adc design. This note cover
 
 ## Key Equations
 
-```
+$$
 Interpolation between comparators;  reduces preamp count
-```
+$$
 
 ## Electrical Use Case
 

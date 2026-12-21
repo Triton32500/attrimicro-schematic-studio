@@ -10,9 +10,9 @@ Simultaneous Sampling ADC is a fundamental building block in adc design. This no
 
 ## Key Equations
 
-```
+$$
 Multiple S/H;  common clock;  matched channels
-```
+$$
 
 ## Electrical Use Case
 

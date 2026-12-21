@@ -8,9 +8,9 @@ PWM Engine is a key building block in engine design. This note covers its operat
 
 ## Key Parameters / Equations
 
-```
+$$
 Duty cycle; frequency; resolution; dead-time
-```
+$$
 
 ## Electrical Use Case
 

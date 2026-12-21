@@ -10,9 +10,9 @@ Audio ADC (Delta-Sigma) is a fundamental building block in adc design. This note
 
 ## Key Equations
 
-```
+$$
 OSR ~ 64-256;  THD+N < -100dB
-```
+$$
 
 ## Electrical Use Case
 

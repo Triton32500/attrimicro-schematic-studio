@@ -10,9 +10,9 @@ Flash ADC is a fundamental building block in adc design. This note covers its op
 
 ## Key Equations
 
-```
-2^N - 1 comparators;  T_conv = 1 cycle;  resolution N
-```
+$$
+2^N - 1 comparators;  T_{conv} = 1 cycle;  resolution N
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@
 
 ## Key Equations
 
-```
-Q_store = C_s * V_DD;  t_retention ~ C_s*V_DD / I_leak
-```
+$$
+Q_{store} = C_s * V_{DD};  t_{retention} ~ C_s*V_{DD} / I_{leak}
+$$
 
 ## Electrical Use Case
 

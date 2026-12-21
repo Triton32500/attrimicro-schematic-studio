@@ -10,9 +10,9 @@ PMOS Enhancement MOSFET is a fundamental building block in mosfet design. This n
 
 ## Key Equations
 
-```
-I_D = 0.5*mu*Cox*(W/L)*(V_SG-|V_th|)^2
-```
+$$
+I_D = 0.5*mu*Cox*(W/L)*(V_{SG}-|V_{th}|)^2
+$$
 
 ## Electrical Use Case
 

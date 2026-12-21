@@ -10,9 +10,9 @@
 
 ## Key Equations
 
-```
-V_trip = (W/L)_pd/(W/L)_pu * (V_DD - V_th);  SNM = min(V_trip_left, V_trip_right)
-```
+$$
+V_{trip} = (W/L)_pd/(W/L)_pu * (V_{DD} - V_{th});  SNM = min(V_{trip}_left, V_{trip}_right)
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ Super-Junction MOSFET is a fundamental building block in mosfet design. This not
 
 ## Key Equations
 
-```
-Alternating p/n pillars;  charge balance;  high V_BR, low R_on
-```
+$$
+Alternating p/n pillars;  charge balance;  high V_{BR}, low R_{on}
+$$
 
 ## Electrical Use Case
 

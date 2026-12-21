@@ -10,9 +10,9 @@ Precision ADC with Calibration is a fundamental building block in adc design. Th
 
 ## Key Equations
 
-```
+$$
 Digital correction;  linearity < 1 LSB
-```
+$$
 
 ## Electrical Use Case
 

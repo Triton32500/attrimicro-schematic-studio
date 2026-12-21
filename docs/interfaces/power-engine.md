@@ -8,9 +8,9 @@ Power Management Engine is a key building block in engine design. This note cove
 
 ## Key Parameters / Equations
 
-```
+$$
 DVFS; power gating; voltage islands; sleep modes; PMIC
-```
+$$
 
 ## Electrical Use Case
 

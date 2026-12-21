@@ -10,9 +10,9 @@ MRAM (Magnetoresistive RAM) is a fundamental building block in memory design. Th
 
 ## Key Equations
 
-```
-TMR = (R_AP - R_P)/R_P;  write via STT: I_crit = 4*e*alpha*M_s*V/(hbar*g)
-```
+$$
+TMR = (R_{AP} - R_P)/R_P;  write via STT: I_{crit} = 4*e*alpha*M_s*V/(hbar*g)
+$$
 
 ## Electrical Use Case
 

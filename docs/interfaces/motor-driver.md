@@ -8,9 +8,9 @@ Motor Driver is a key building block in engine design. This note covers its oper
 
 ## Key Parameters / Equations
 
-```
+$$
 H-bridge; PWM; current sensing; protection; FET drivers
-```
+$$
 
 ## Electrical Use Case
 

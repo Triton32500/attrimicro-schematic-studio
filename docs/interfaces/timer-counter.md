@@ -8,9 +8,9 @@ Timer / Counter is a key building block in engine design. This note covers its o
 
 ## Key Parameters / Equations
 
-```
+$$
 Prescaler; compare; capture; PWM; overflow
-```
+$$
 
 ## Electrical Use Case
 

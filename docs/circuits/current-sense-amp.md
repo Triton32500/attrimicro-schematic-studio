@@ -6,12 +6,12 @@
 A current sense amplifier measures the voltage drop across a small shunt resistor and amplifies it to a usable level, enabling current monitoring.
 
 ## Key Equations
-```
-V_sense = I_load * R_shunt
-V_out = A * V_sense (gain A)
-Common-mode range = V_supply (high-side) or 0 (low-side)
-Bandwidth ~ gm/(2*pi*C_load)
-```
+$$
+V_{sense} = I_{load} * R_{shunt}
+V_{out} = A * V_{sense} (gain A)
+Common-mode range = V_{supply} (high-side) or 0 (low-side)
+Bandwidth ~ gm/(2*pi*C_{load})
+$$
 
 ## Electrical Use Case
 Battery management; motor control; overcurrent protection; power monitoring; DC-DC converters.

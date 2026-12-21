@@ -8,9 +8,9 @@ Cache Memory (L1/L2/L3) is a key building block in memory design. This note cove
 
 ## Key Parameters / Equations
 
-```
+$$
 Associativity; LRU; write-back/write-through; hit/miss; coherence (MESI)
-```
+$$
 
 ## Electrical Use Case
 

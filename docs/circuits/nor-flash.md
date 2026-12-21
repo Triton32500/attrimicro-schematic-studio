@@ -10,9 +10,9 @@ NOR Flash Memory is a fundamental building block in memory design. This note cov
 
 ## Key Equations
 
-```
-I_cell = I_DS(V_GS);  read: I_cell vs I_ref;  program via CHEI; erase via FN
-```
+$$
+I_{cell} = I_{DS}(V_{GS});  read: I_{cell} vs I_{ref};  program via CHEI; erase via FN
+$$
 
 ## Electrical Use Case
 

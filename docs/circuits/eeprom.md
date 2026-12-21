@@ -10,9 +10,9 @@ EEPROM is a fundamental building block in memory design. This note covers its op
 
 ## Key Equations
 
-```
-V_th shift via Fowler-Nordheim tunneling:  Q = C_ox*(V_prog - V_th);  erase/write ~ms
-```
+$$
+V_{th} shift via Fowler-Nordheim tunneling:  Q = C_{ox}*(V_{prog} - V_{th});  erase/write ~ms
+$$
 
 ## Electrical Use Case
 

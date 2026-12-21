@@ -10,9 +10,9 @@ Ring-Oscillator ADC is a fundamental building block in adc design. This note cov
 
 ## Key Equations
 
-```
-Oscillation freq ~ f(V_in);  digital output
-```
+$$
+Oscillation freq ~ f(V_{in});  digital output
+$$
 
 ## Electrical Use Case
 

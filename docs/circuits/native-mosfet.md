@@ -10,9 +10,9 @@ Native (Zero-Vth) MOSFET is a fundamental building block in mosfet design. This 
 
 ## Key Equations
 
-```
-V_th ~ 0;  I_D at V_GS=0;  used as pass/switch
-```
+$$
+V_{th} ~ 0;  I_D at V_{GS}=0;  used as pass/switch
+$$
 
 ## Electrical Use Case
 

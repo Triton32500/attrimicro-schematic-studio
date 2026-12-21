@@ -10,9 +10,9 @@ Cyclic (Algorithmic) ADC is a fundamental building block in adc design. This not
 
 ## Key Equations
 
-```
+$$
 Residue recycling;  1.5 bits/stage;  N cycles
-```
+$$
 
 ## Electrical Use Case
 

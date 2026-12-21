@@ -10,9 +10,9 @@ Stochastic ADC is a fundamental building block in adc design. This note covers i
 
 ## Key Equations
 
-```
+$$
 Uses random comparator offsets;  statistical conversion
-```
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ Single-Bit Sigma-Delta ADC is a fundamental building block in adc design. This n
 
 ## Key Equations
 
-```
+$$
 1-bit quantizer;  inherent linearity;  high OSR
-```
+$$
 
 ## Electrical Use Case
 

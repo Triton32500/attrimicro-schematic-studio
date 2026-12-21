@@ -10,9 +10,9 @@ Current-Mode LDO is a fundamental building block in ldo design. This note covers
 
 ## Key Equations
 
-```
+$$
 Current feedback;  output impedance controlled
-```
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ BJT-Based Bandgap is a fundamental building block in bandgap design. This note c
 
 ## Key Equations
 
-```
-V_REF = V_BE + (R2/R1)*V_T*ln(N);  uses parasitic BJT
-```
+$$
+V_{REF} = V_{BE} + (R2/R1)*V_T*ln(N);  uses parasitic BJT
+$$
 
 ## Electrical Use Case
 

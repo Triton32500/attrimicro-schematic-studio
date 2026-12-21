@@ -10,9 +10,9 @@ ESD Protection MOSFET is a fundamental building block in mosfet design. This not
 
 ## Key Equations
 
-```
-Snapback: V_t1, V_h, I_t2;  W large for current handling
-```
+$$
+Snapback: V_{t1}, V_h, I_{t2};  W large for current handling
+$$
 
 ## Electrical Use Case
 

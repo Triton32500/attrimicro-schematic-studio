@@ -10,9 +10,9 @@ Three-Step ADC is a fundamental building block in adc design. This note covers i
 
 ## Key Equations
 
-```
+$$
 Three stages;  higher resolution.
-```
+$$
 
 ## Electrical Use Case
 

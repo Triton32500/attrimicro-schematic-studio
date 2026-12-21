@@ -8,9 +8,9 @@ DMA Engine is a key building block in engine design. This note covers its operat
 
 ## Key Parameters / Equations
 
-```
+$$
 Direct memory access; channels; burst; scatter-gather; no CPU involvement
-```
+$$
 
 ## Electrical Use Case
 

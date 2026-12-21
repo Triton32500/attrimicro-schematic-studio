@@ -6,12 +6,12 @@
 An analog multiplexer (mux) routes one of several analog inputs to a common output under digital control.
 
 ## Key Equations
-```
-R_on = channel resistance (ohms)
-C_off = off-capacitance (pF)
-Bandwidth ~ 1/(2*pi*R_on*C_load)
-Crosstalk ~ 20*log(C_off/C_on) dB
-```
+$$
+R_{on} = channel resistance (ohms)
+C_{off} = off-capacitance (pF)
+Bandwidth ~ 1/(2*pi*R_{on}*C_{load})
+Crosstalk ~ 20*log(C_{off}/C_{on}) dB
+$$
 
 ## Electrical Use Case
 Data acquisition systems; sensor arrays; ADC input selection; test equipment.

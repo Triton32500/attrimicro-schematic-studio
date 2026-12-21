@@ -10,9 +10,9 @@ VCO-Based ADC is a fundamental building block in adc design. This note covers it
 
 ## Key Equations
 
-```
-Frequency ~ K_vco*V_in;  count pulses;  noise shaped
-```
+$$
+Frequency ~ K_{vco}*V_{in};  count pulses;  noise shaped
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ Microchip ADC Approach is a fundamental building block in adc design. This note 
 
 ## Key Equations
 
-```
+$$
 Low-power SAR;  MCU integrated.
-```
+$$
 
 ## Electrical Use Case
 

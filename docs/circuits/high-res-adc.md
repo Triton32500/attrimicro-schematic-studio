@@ -10,9 +10,9 @@ High-Resolution ADC (24-bit) is a fundamental building block in adc design. This
 
 ## Key Equations
 
-```
+$$
 Sigma-delta;  ENOB ~ 20-22 bits;  low noise
-```
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@
 
 ## Key Equations
 
-```
-Read path isolated: V_read = f(W_pass, W_read);  no read disturb
-```
+$$
+Read path isolated: V_{read} = f(W_{pass}, W_{read});  no read disturb
+$$
 
 ## Electrical Use Case
 

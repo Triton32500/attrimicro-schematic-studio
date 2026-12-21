@@ -10,9 +10,9 @@ SOI MOSFET is a fundamental building block in mosfet design. This note covers it
 
 ## Key Equations
 
-```
+$$
 Reduced C_j;  floating body effect;  kink effect
-```
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ Sigma-Delta ADC is a fundamental building block in adc design. This note covers 
 
 ## Key Equations
 
-```
-OSR = f_s/(2*f_BW);  SNR improves 3dB per octave (1st order)
-```
+$$
+OSR = f_s/(2*f_{BW});  SNR improves 3dB per octave (1st order)
+$$
 
 ## Electrical Use Case
 

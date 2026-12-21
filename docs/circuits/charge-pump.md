@@ -6,10 +6,10 @@
 A charge pump moves charge between capacitors using switches, multiplying or inverting voltage without inductors.
 
 ## Key Equations
-```
-V_out = (N+1)*V_in  (N-stage multiplier)
-Efficiency ~ V_out/V_in * I_out/(I_out + I_loss)
-```
+$$
+V_{out} = (N+1)*V_{in}  (N-stage multiplier)
+Efficiency ~ V_{out}/V_{in} * I_{out}/(I_{out} + I_{loss})
+$$
 
 ## Electrical Use Case
 Low-voltage to high-voltage conversion; flash memory programming; LED drivers; SoC internal supplies.

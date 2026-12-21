@@ -10,9 +10,9 @@ Noise-Shaping SAR ADC is a fundamental building block in adc design. This note c
 
 ## Key Equations
 
-```
+$$
 SAR + error feedback;  noise shaped like SD
-```
+$$
 
 ## Electrical Use Case
 

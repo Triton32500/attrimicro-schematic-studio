@@ -8,9 +8,9 @@ CAN Bus is a key building block in interface design. This note covers its operat
 
 ## Key Parameters / Equations
 
-```
+$$
 Differential; arbitration by ID; CRC; ACK; error frames; up to 1 Mbps (CAN-FD higher)
-```
+$$
 
 ## Electrical Use Case
 

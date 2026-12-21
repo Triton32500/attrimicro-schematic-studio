@@ -10,9 +10,9 @@ Adaptive Bias LDO is a fundamental building block in ldo design. This note cover
 
 ## Key Equations
 
-```
-Bias current scales with load;  I_bias = f(I_load)
-```
+$$
+Bias current scales with load;  I_{bias} = f(I_{load})
+$$
 
 ## Electrical Use Case
 

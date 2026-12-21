@@ -10,9 +10,9 @@ Trench MOSFET is a fundamental building block in mosfet design. This note covers
 
 ## Key Equations
 
-```
-Vertical channel;  W_eff increased;  lower R_DS(on)
-```
+$$
+Vertical channel;  W_{eff} increased;  lower R_{DS}(on)
+$$
 
 ## Electrical Use Case
 

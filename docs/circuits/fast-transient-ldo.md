@@ -10,9 +10,9 @@ Fast-Transient LDO is a fundamental building block in ldo design. This note cove
 
 ## Key Equations
 
-```
+$$
 Transient response t < 1us;  slew rate SR = I/C
-```
+$$
 
 ## Electrical Use Case
 

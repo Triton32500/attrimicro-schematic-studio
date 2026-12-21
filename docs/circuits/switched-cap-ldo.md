@@ -10,9 +10,9 @@ Switched-Capacitor LDO is a fundamental building block in ldo design. This note 
 
 ## Key Equations
 
-```
-Charge pump + regulator;  V_out = k*V_in
-```
+$$
+Charge pump + regulator;  V_{out} = k*V_{in}
+$$
 
 ## Electrical Use Case
 

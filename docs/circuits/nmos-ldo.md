@@ -10,9 +10,9 @@ NMOS LDO Regulator is a fundamental building block in ldo design. This note cove
 
 ## Key Equations
 
-```
-V_DO = V_GS - V_th;  needs charge pump or higher Vin
-```
+$$
+V_{DO} = V_{GS} - V_{th};  needs charge pump or higher Vin
+$$
 
 ## Electrical Use Case
 

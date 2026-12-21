@@ -6,11 +6,11 @@
 A Zener diode operated in reverse breakdown provides a stable reference voltage with minimal components.
 
 ## Key Equations
-```
-V_ref = V_Z (breakdown voltage)
-I_Z = (V_in - V_Z) / R_series
+$$
+V_{ref} = V_Z (breakdown voltage)
+I_Z = (V_{in} - V_Z) / R_{series}
 TC ~ dV_Z/dT (positive for V_Z > 5V, negative for < 5V)
-```
+$$
 
 ## Electrical Use Case
 Simple references; ESD protection; low-cost designs; overvoltage protection.

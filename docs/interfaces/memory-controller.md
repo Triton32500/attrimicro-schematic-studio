@@ -8,9 +8,9 @@ Memory Controller is a key building block in memory design. This note covers its
 
 ## Key Parameters / Equations
 
-```
+$$
 Scheduling; refresh; bank management; timing (tRCD, tRP, tCAS); QoS
-```
+$$
 
 ## Electrical Use Case
 

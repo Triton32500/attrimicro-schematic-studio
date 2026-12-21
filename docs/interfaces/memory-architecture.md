@@ -8,9 +8,9 @@ Memory Architecture is a key building block in memory design. This note covers i
 
 ## Key Parameters / Equations
 
-```
+$$
 Banks, rows, columns; address decoding; sense amps; row/column mux
-```
+$$
 
 ## Electrical Use Case
 

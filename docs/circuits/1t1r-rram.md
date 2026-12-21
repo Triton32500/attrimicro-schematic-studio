@@ -10,9 +10,9 @@
 
 ## Key Equations
 
-```
+$$
 Cell = 1 transistor + 1 RRAM;  select via word line
-```
+$$
 
 ## Electrical Use Case
 

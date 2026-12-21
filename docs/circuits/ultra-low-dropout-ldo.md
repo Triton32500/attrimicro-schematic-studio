@@ -10,9 +10,9 @@ Ultra-Low Dropout LDO is a fundamental building block in ldo design. This note c
 
 ## Key Equations
 
-```
-V_DO < 100mV;  low R_DS(on) pass device
-```
+$$
+V_{DO} < 100mV;  low R_{DS}(on) pass device
+$$
 
 ## Electrical Use Case
 

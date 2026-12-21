@@ -10,9 +10,9 @@ RRAM / Memristor is a fundamental building block in memory design. This note cov
 
 ## Key Equations
 
-```
-R_on/R_off ratio;  V_set/V_reset;  I_comp limits filament
-```
+$$
+R_{on}/R_{off} ratio;  V_{set}/V_{reset};  I_{comp} limits filament
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ RF Sampling ADC is a fundamental building block in adc design. This note covers 
 
 ## Key Equations
 
-```
+$$
 Direct RF input;  subsampling;  high f_s
-```
+$$
 
 ## Electrical Use Case
 

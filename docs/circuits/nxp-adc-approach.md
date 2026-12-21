@@ -10,9 +10,9 @@ NXP ADC Approach is a fundamental building block in adc design. This note covers
 
 ## Key Equations
 
-```
+$$
 Automotive SAR;  high temp;  safety.
-```
+$$
 
 ## Electrical Use Case
 

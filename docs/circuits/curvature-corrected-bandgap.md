@@ -10,9 +10,9 @@ Curvature-Corrected Bandgap is a fundamental building block in bandgap design. T
 
 ## Key Equations
 
-```
-V_REF = V_BG + alpha*T^2 correction term
-```
+$$
+V_{REF} = V_{BG} + alpha*T^2 correction term
+$$
 
 ## Electrical Use Case
 

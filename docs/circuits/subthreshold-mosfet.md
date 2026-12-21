@@ -10,9 +10,9 @@ Subthreshold MOSFET is a fundamental building block in mosfet design. This note 
 
 ## Key Equations
 
-```
-I_D = I_0*exp((V_GS-V_th)/nV_T)*(1-exp(-V_DS/V_T))
-```
+$$
+I_D = I_0*exp((V_{GS}-V_{th})/nV_T)*(1-exp(-V_{DS}/V_T))
+$$
 
 ## Electrical Use Case
 

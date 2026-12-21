@@ -10,9 +10,9 @@ Multi-Channel ADC is a fundamental building block in adc design. This note cover
 
 ## Key Equations
 
-```
+$$
 Mux + single ADC;  or parallel ADCs
-```
+$$
 
 ## Electrical Use Case
 

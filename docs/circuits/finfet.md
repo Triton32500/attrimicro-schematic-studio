@@ -10,9 +10,9 @@ FinFET is a fundamental building block in mosfet design. This note covers its op
 
 ## Key Equations
 
-```
-I_D ~ W_eff/L * f(V_GS);  W_eff = 2*H_fin + T_fin
-```
+$$
+I_D ~ W_{eff}/L * f(V_{GS});  W_{eff} = 2*H_{fin} + T_{fin}
+$$
 
 ## Electrical Use Case
 

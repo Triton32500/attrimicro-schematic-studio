@@ -8,9 +8,9 @@ Sensor Interface is a key building block in interface design. This note covers i
 
 ## Key Parameters / Equations
 
-```
+$$
 Analog front-end; ADC; digital filter; I2C/SPI; calibration
-```
+$$
 
 ## Electrical Use Case
 

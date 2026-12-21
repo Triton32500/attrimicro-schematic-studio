@@ -8,9 +8,9 @@ SPI Interface is a key building block in interface design. This note covers its 
 
 ## Key Parameters / Equations
 
-```
+$$
 MOSI/MISO/SCK/CS; full duplex; master/slave; clock polarity/phase (CPOL/CPHA)
-```
+$$
 
 ## Electrical Use Case
 

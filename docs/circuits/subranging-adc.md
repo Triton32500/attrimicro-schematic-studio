@@ -10,9 +10,9 @@ Sub-Ranging ADC is a fundamental building block in adc design. This note covers 
 
 ## Key Equations
 
-```
+$$
 Coarse + fine;  residue amplification
-```
+$$
 
 ## Electrical Use Case
 

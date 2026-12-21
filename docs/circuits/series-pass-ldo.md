@@ -10,9 +10,9 @@ Series-Pass LDO is a fundamental building block in ldo design. This note covers 
 
 ## Key Equations
 
-```
-Pass element in series with load;  V_out = V_in - V_drop
-```
+$$
+Pass element in series with load;  V_{out} = V_{in} - V_{drop}
+$$
 
 ## Electrical Use Case
 

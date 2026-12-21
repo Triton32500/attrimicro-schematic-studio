@@ -10,9 +10,9 @@ Power MOSFET is a fundamental building block in mosfet design. This note covers 
 
 ## Key Equations
 
-```
-R_DS(on) ~ L/(mu*Cox*W*(V_GS-V_th));  V_BR scaling
-```
+$$
+R_{DS}(on) ~ L/(mu*Cox*W*(V_{GS}-V_{th}));  V_{BR} scaling
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ MOS-Only Bandgap is a fundamental building block in bandgap design. This note co
 
 ## Key Equations
 
-```
-Uses MOS threshold voltage tempco;  V_REF = V_th + k*T
-```
+$$
+Uses MOS threshold voltage tempco;  V_{REF} = V_{th} + k*T
+$$
 
 ## Electrical Use Case
 

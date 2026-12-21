@@ -10,9 +10,9 @@ Low-Power ADC (nW) is a fundamental building block in adc design. This note cove
 
 ## Key Equations
 
-```
+$$
 I < 1uA;  subthreshold;  low f_s
-```
+$$
 
 ## Electrical Use Case
 

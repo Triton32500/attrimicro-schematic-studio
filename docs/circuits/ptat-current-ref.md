@@ -10,9 +10,9 @@ PTAT Current Reference is a fundamental building block in bandgap design. This n
 
 ## Key Equations
 
-```
-I_PTAT = (kT/q)/R * ln(N)
-```
+$$
+I_{PTAT} = (kT/q)/R * ln(N)
+$$
 
 ## Electrical Use Case
 

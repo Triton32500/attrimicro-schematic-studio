@@ -10,9 +10,9 @@ Mask ROM is a fundamental building block in memory design. This note covers its 
 
 ## Key Equations
 
-```
-Bit = presence/absence of transistor or contact;  R_bit = R_on or infinity
-```
+$$
+Bit = presence/absence of transistor or contact;  R_{bit} = R_{on} or infinity
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ Dual-Loop LDO is a fundamental building block in ldo design. This note covers it
 
 ## Key Equations
 
-```
+$$
 Fast loop + slow loop;  combines speed and accuracy
-```
+$$
 
 ## Electrical Use Case
 

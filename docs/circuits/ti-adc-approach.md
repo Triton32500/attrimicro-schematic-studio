@@ -10,9 +10,9 @@ Texas Instruments ADC Approach is a fundamental building block in adc design. Th
 
 ## Key Equations
 
-```
+$$
 Precision SAR + PGA;  high PSRR;  SPI interface
-```
+$$
 
 ## Electrical Use Case
 

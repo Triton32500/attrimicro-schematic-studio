@@ -10,9 +10,9 @@ Subthreshold Bandgap is a fundamental building block in bandgap design. This not
 
 ## Key Equations
 
-```
-I_D = I_0*exp(V_GS/nV_T);  V_REF from subthreshold V_GS
-```
+$$
+I_D = I_0*exp(V_{GS}/nV_T);  V_{REF} from subthreshold V_{GS}
+$$
 
 ## Electrical Use Case
 

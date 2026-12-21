@@ -10,9 +10,9 @@ RF MOSFET is a fundamental building block in mosfet design. This note covers its
 
 ## Key Equations
 
-```
-f_T = g_m/(2pi*(C_gs+C_gd));  f_max = f_T/(2*sqrt(R_g*(g_ds+2pi*f_T*C_gd)))
-```
+$$
+f_T = g_m/(2pi*(C_{gs}+C_{gd}));  f_{max} = f_T/(2*sqrt(R_g*(g_{ds}+2pi*f_T*C_{gd})))
+$$
 
 ## Electrical Use Case
 

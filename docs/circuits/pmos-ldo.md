@@ -10,9 +10,9 @@ PMOS LDO Regulator is a fundamental building block in ldo design. This note cove
 
 ## Key Equations
 
-```
-V_DO = I_load*R_DS(on);  PMOS pass: gate driven by error amp
-```
+$$
+V_{DO} = I_{load}*R_{DS}(on);  PMOS pass: gate driven by error amp
+$$
 
 ## Electrical Use Case
 

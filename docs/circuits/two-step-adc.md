@@ -10,9 +10,9 @@ Two-Step ADC is a fundamental building block in adc design. This note covers its
 
 ## Key Equations
 
-```
+$$
 Coarse flash + fine flash with S/H
-```
+$$
 
 ## Electrical Use Case
 

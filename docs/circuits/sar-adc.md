@@ -10,9 +10,9 @@ SAR ADC is a fundamental building block in adc design. This note covers its oper
 
 ## Key Equations
 
-```
-N cycles;  V_LSB = V_REF/2^N;  SNR = 6.02N+1.76 dB
-```
+$$
+N cycles;  V_{LSB} = V_{REF}/2^N;  SNR = 6.02N+1.76 dB
+$$
 
 ## Electrical Use Case
 

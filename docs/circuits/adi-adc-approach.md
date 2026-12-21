@@ -10,9 +10,9 @@ Analog Devices ADC Approach is a fundamental building block in adc design. This 
 
 ## Key Equations
 
-```
+$$
 Sigma-delta + digital filters;  high dynamic range
-```
+$$
 
 ## Electrical Use Case
 

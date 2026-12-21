@@ -10,9 +10,9 @@ Register File is a fundamental building block in memory design. This note covers
 
 ## Key Equations
 
-```
+$$
 Multi-port: read ports, write ports;  access time ~ gate delay
-```
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ Capless LDO is a fundamental building block in ldo design. This note covers its 
 
 ## Key Equations
 
-```
-No external cap; internal compensation;  BW ~ gm/C_int
-```
+$$
+No external cap; internal compensation;  BW ~ gm/C_{int}
+$$
 
 ## Electrical Use Case
 

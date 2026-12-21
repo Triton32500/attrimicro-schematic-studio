@@ -10,9 +10,9 @@ Infineon ADC Approach is a fundamental building block in adc design. This note c
 
 ## Key Equations
 
-```
+$$
 Automotive SAR;  high reliability.
-```
+$$
 
 ## Electrical Use Case
 

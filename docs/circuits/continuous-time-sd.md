@@ -10,9 +10,9 @@ Continuous-Time Sigma-Delta ADC is a fundamental building block in adc design. T
 
 ## Key Equations
 
-```
+$$
 Loop filter in CT;  anti-aliasing;  f_s arbitrary
-```
+$$
 
 ## Electrical Use Case
 

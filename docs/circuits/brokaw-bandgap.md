@@ -10,9 +10,9 @@ Brokaw Bandgap Reference is a fundamental building block in bandgap design. This
 
 ## Key Equations
 
-```
-V_REF = V_BE + (R2/R1)*V_T*ln(N);  TC cancel: dV_BE/dT + (R2/R1)*ln(N)*k/q = 0
-```
+$$
+V_{REF} = V_{BE} + (R2/R1)*V_T*ln(N);  TC cancel: dV_{BE}/dT + (R2/R1)*ln(N)*k/q = 0
+$$
 
 ## Electrical Use Case
 

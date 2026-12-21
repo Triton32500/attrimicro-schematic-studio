@@ -10,9 +10,9 @@ High-Speed ADC (GHz) is a fundamental building block in adc design. This note co
 
 ## Key Equations
 
-```
+$$
 f_s > 1 GS/s;  TI/pipeline;  interleaving
-```
+$$
 
 ## Electrical Use Case
 

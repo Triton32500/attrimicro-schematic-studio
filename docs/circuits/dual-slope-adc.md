@@ -10,9 +10,9 @@ Dual-Slope ADC is a fundamental building block in adc design. This note covers i
 
 ## Key Equations
 
-```
-T_int = N*V_in/(V_ref*f_clk);  resolution independent of component values
-```
+$$
+T_{int} = N*V_{in}/(V_{ref}*f_{clk});  resolution independent of component values
+$$
 
 ## Electrical Use Case
 

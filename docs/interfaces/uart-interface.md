@@ -8,9 +8,9 @@ UART Interface is a key building block in interface design. This note covers its
 
 ## Key Parameters / Equations
 
-```
+$$
 TX/RX; start/stop bits; baud rate; parity; 8N1 typical
-```
+$$
 
 ## Electrical Use Case
 

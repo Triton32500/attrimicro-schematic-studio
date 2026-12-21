@@ -8,9 +8,9 @@ Reset Engine is a key building block in engine design. This note covers its oper
 
 ## Key Parameters / Equations
 
-```
+$$
 POR; brown-out; watchdog; reset distribution; de-assertion
-```
+$$
 
 ## Electrical Use Case
 

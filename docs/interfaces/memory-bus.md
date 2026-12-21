@@ -8,9 +8,9 @@ Memory Bus (AHB/APB/AXI) is a key building block in interface design. This note 
 
 ## Key Parameters / Equations
 
-```
+$$
 AHB: high performance; APB: low power peripheral; AXI: high bandwidth, multiple channels
-```
+$$
 
 ## Electrical Use Case
 

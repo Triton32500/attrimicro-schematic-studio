@@ -10,9 +10,9 @@ Sense MOSFET is a fundamental building block in mosfet design. This note covers 
 
 ## Key Equations
 
-```
-I_sense = I_main * (W_sense/W_main);  current sensing
-```
+$$
+I_{sense} = I_{main} * (W_{sense}/W_{main});  current sensing
+$$
 
 ## Electrical Use Case
 

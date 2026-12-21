@@ -10,9 +10,9 @@ Digital LDO is a fundamental building block in ldo design. This note covers its 
 
 ## Key Equations
 
-```
-V_out = V_ref + (code)*LSB;  digital control loop
-```
+$$
+V_{out} = V_{ref} + (code)*LSB;  digital control loop
+$$
 
 ## Electrical Use Case
 

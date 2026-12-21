@@ -10,9 +10,9 @@ Renesas ADC Approach is a fundamental building block in adc design. This note co
 
 ## Key Equations
 
-```
+$$
 High-speed SAR;  automotive/industrial.
-```
+$$
 
 ## Electrical Use Case
 

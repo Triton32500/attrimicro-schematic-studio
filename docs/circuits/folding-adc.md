@@ -10,9 +10,9 @@ Folding ADC is a fundamental building block in adc design. This note covers its 
 
 ## Key Equations
 
-```
+$$
 Folding factor F;  comparators reduced by F
-```
+$$
 
 ## Electrical Use Case
 

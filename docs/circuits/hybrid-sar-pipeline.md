@@ -10,9 +10,9 @@ Hybrid SAR-Pipeline ADC is a fundamental building block in adc design. This note
 
 ## Key Equations
 
-```
+$$
 Coarse SAR + fine pipeline;  combines speed/res
-```
+$$
 
 ## Electrical Use Case
 

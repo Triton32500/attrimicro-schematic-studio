@@ -10,9 +10,9 @@ Folded Cascode LDO is a fundamental building block in ldo design. This note cove
 
 ## Key Equations
 
-```
+$$
 High gain error amp;  folded cascode topology
-```
+$$
 
 ## Electrical Use Case
 

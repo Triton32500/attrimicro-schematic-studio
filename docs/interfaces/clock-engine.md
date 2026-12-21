@@ -8,9 +8,9 @@ Clock Engine is a key building block in engine design. This note covers its oper
 
 ## Key Parameters / Equations
 
-```
+$$
 PLL/DLL; clock gating; clock tree; skew; jitter; distribution
-```
+$$
 
 ## Electrical Use Case
 

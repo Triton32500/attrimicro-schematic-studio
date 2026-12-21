@@ -10,9 +10,9 @@ Shunt Regulator is a fundamental building block in ldo design. This note covers 
 
 ## Key Equations
 
-```
-I_shunt = I_total - I_load;  V_out = V_ref
-```
+$$
+I_{shunt} = I_{total} - I_{load};  V_{out} = V_{ref}
+$$
 
 ## Electrical Use Case
 

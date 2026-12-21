@@ -10,9 +10,9 @@ Split-ADC (Calibration) is a fundamental building block in adc design. This note
 
 ## Key Equations
 
-```
+$$
 Two ADCs;  difference gives error;  digital correction
-```
+$$
 
 ## Electrical Use Case
 

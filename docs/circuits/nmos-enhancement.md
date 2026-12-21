@@ -10,9 +10,9 @@ NMOS Enhancement MOSFET is a fundamental building block in mosfet design. This n
 
 ## Key Equations
 
-```
-I_D = 0.5*mu*Cox*(W/L)*(V_GS-V_th)^2*(1+lambda*V_DS)
-```
+$$
+I_D = 0.5*mu*Cox*(W/L)*(V_{GS}-V_{th})^2*(1+lambda*V_{DS})
+$$
 
 ## Electrical Use Case
 

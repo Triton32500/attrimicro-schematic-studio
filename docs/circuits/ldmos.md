@@ -10,9 +10,9 @@ LDMOS (High-Voltage MOSFET) is a fundamental building block in mosfet design. Th
 
 ## Key Equations
 
-```
-V_BR ~ E_crit * L_drift;  R_on ~ L_drift/(mu*Cox*W)
-```
+$$
+V_{BR} ~ E_{crit} * L_{drift};  R_{on} ~ L_{drift}/(mu*Cox*W)
+$$
 
 ## Electrical Use Case
 

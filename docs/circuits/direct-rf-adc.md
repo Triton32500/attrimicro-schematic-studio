@@ -10,9 +10,9 @@ Direct RF ADC is a fundamental building block in adc design. This note covers it
 
 ## Key Equations
 
-```
+$$
 Digitize at RF;  no mixer;  high bandwidth
-```
+$$
 
 ## Electrical Use Case
 

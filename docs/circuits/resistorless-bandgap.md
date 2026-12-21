@@ -10,9 +10,9 @@ Resistorless Bandgap is a fundamental building block in bandgap design. This not
 
 ## Key Equations
 
-```
-Uses MOS in weak inversion instead of resistor;  V_REF = n*V_T*ln(N)
-```
+$$
+Uses MOS in weak inversion instead of resistor;  V_{REF} = n*V_T*ln(N)
+$$
 
 ## Electrical Use Case
 

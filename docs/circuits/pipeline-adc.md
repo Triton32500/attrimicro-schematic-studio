@@ -10,9 +10,9 @@ Pipeline ADC is a fundamental building block in adc design. This note covers its
 
 ## Key Equations
 
-```
-Stage gain = 2;  residue amplified;  T_conv = N/stages
-```
+$$
+Stage gain = 2;  residue amplified;  T_{conv} = N/stages
+$$
 
 ## Electrical Use Case
 

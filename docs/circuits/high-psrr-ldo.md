@@ -10,9 +10,9 @@ High-PSRR LDO is a fundamental building block in ldo design. This note covers it
 
 ## Key Equations
 
-```
+$$
 PSRR = 20log(gm*Rout*Amp);  cascode, high gain
-```
+$$
 
 ## Electrical Use Case
 

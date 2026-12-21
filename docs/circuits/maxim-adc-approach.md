@@ -10,9 +10,9 @@ Maxim/ADI Precision ADC Approach is a fundamental building block in adc design. 
 
 ## Key Equations
 
-```
+$$
 High-res SAR;  low noise;  small package
-```
+$$
 
 ## Electrical Use Case
 

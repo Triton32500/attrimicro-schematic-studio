@@ -10,9 +10,9 @@ CTAT Voltage Reference is a fundamental building block in bandgap design. This n
 
 ## Key Equations
 
-```
-V_CTAT = V_BE(T) ~ V_BG - (kT/q)*ln(T/T0)^n
-```
+$$
+V_{CTAT} = V_{BE}(T) ~ V_{BG} - (kT/q)*ln(T/T0)^n
+$$
 
 ## Electrical Use Case
 

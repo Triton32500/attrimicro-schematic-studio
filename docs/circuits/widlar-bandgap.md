@@ -10,9 +10,9 @@ Widlar Bandgap Reference is a fundamental building block in bandgap design. This
 
 ## Key Equations
 
-```
-V_REF = V_BE + (kT/q)*ln(N);  uses Widlar current source
-```
+$$
+V_{REF} = V_{BE} + (kT/q)*ln(N);  uses Widlar current source
+$$
 
 ## Electrical Use Case
 

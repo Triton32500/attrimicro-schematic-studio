@@ -10,9 +10,9 @@ Dual-Port SRAM is a fundamental building block in memory design. This note cover
 
 ## Key Equations
 
-```
+$$
 Two independent ports; arbitration;  read/write conflict handling
-```
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ Depletion-Mode MOSFET is a fundamental building block in mosfet design. This not
 
 ## Key Equations
 
-```
-I_D = I_DSS*(1 - V_GS/V_p)^2
-```
+$$
+I_D = I_{DSS}*(1 - V_{GS}/V_p)^2
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ FIFO Buffer Memory is a fundamental building block in memory design. This note c
 
 ## Key Equations
 
-```
+$$
 Depth = 2^k;  read/write pointers; full/empty flags
-```
+$$
 
 ## Electrical Use Case
 

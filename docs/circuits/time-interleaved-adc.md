@@ -10,9 +10,9 @@ Time-Interleaved ADC is a fundamental building block in adc design. This note co
 
 ## Key Equations
 
-```
-M channels;  f_s = M*f_ch;  gain/offset/timing mismatch
-```
+$$
+M channels;  f_s = M*f_{ch};  gain/offset/timing mismatch
+$$
 
 ## Electrical Use Case
 

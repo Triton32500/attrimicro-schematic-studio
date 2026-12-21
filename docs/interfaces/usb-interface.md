@@ -8,9 +8,9 @@ USB Interface is a key building block in interface design. This note covers its 
 
 ## Key Parameters / Equations
 
-```
+$$
 D+/D- differential; NRZI; packets; endpoints; host/device; 1.5/12/480/5/10/20 Gbps
-```
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ Gate-All-Around (GAA) FET is a fundamental building block in mosfet design. This
 
 ## Key Equations
 
-```
-W_eff = 4*R (nanowire) or 2*(W+H) (nanosheet)
-```
+$$
+W_{eff} = 4*R (nanowire) or 2*(W+H) (nanosheet)
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ STMicroelectronics ADC Approach is a fundamental building block in adc design. T
 
 ## Key Equations
 
-```
+$$
 Embedded SAR in MCU;  multi-channel;  DMA
-```
+$$
 
 ## Electrical Use Case
 

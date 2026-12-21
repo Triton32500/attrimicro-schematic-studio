@@ -8,9 +8,9 @@ Memory Page Management is a key building block in memory design. This note cover
 
 ## Key Parameters / Equations
 
-```
+$$
 Page = block of memory; page table; TLB; page fault; virtual to physical
-```
+$$
 
 ## Electrical Use Case
 

@@ -10,9 +10,9 @@ FRAM (Ferroelectric RAM) is a fundamental building block in memory design. This 
 
 ## Key Equations
 
-```
-P = epsilon*E;  switching charge Q_sw = 2*P_r*A;  read is destructive
-```
+$$
+P = epsilon*E;  switching charge Q_{sw} = 2*P_r*A;  read is destructive
+$$
 
 ## Electrical Use Case
 

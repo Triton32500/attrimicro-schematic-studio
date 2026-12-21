@@ -10,9 +10,9 @@ Low-Iq LDO is a fundamental building block in ldo design. This note covers its o
 
 ## Key Equations
 
-```
+$$
 I_q < 1uA;  bias currents minimized
-```
+$$
 
 ## Electrical Use Case
 

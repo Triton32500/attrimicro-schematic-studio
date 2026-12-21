@@ -10,9 +10,9 @@ Multi-Bit Sigma-Delta ADC is a fundamental building block in adc design. This no
 
 ## Key Equations
 
-```
+$$
 Quantizer M bits;  noise shaped;  DEM for matching
-```
+$$
 
 ## Electrical Use Case
 

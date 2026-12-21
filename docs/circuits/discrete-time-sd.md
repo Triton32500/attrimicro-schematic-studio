@@ -10,9 +10,9 @@ Discrete-Time Sigma-Delta ADC is a fundamental building block in adc design. Thi
 
 ## Key Equations
 
-```
+$$
 Switched-capacitor integrator;  clocked
-```
+$$
 
 ## Electrical Use Case
 
