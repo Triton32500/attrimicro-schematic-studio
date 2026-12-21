@@ -22,3 +22,11 @@ Shunt power loss (I^2*R); offset; CMRR; bandwidth; high-side needs level shiftin
 ## References
 Current sense amplifier datasheets (TI, ADI).
 """
+
+## Figures
+
+**Figure:** Current Sense Amplifier: Measuring Current via a Shunt block diagram
+
+**What it shows:** Typical schematic of Current Sense Amplifier: Measuring Current via a Shunt: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

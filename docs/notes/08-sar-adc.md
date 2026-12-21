@@ -76,3 +76,11 @@ SNR = 6.02N + 1.76 \text{ dB}
 ---
 
 *References: Analog Devices data converter tutorials; TI SAR ADC guides.*
+
+## Figures
+
+**Figure:** SAR ADC: Successive Approximation in Silicon block diagram
+
+**What it shows:** Typical schematic of SAR ADC: Successive Approximation in Silicon: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

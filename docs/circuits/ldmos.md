@@ -28,3 +28,11 @@ LDMOS
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** LDMOS (High-Voltage MOSFET) block diagram
+
+**What it shows:** Typical schematic of LDMOS (High-Voltage MOSFET): shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

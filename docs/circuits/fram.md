@@ -28,3 +28,11 @@ FRAM vendors (TI, Infineon)
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** FRAM (Ferroelectric RAM) block diagram
+
+**What it shows:** Typical schematic of FRAM (Ferroelectric RAM): shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

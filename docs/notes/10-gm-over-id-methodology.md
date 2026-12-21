@@ -56,3 +56,11 @@ In weak inversion:
 ---
 
 *References: Silveira, Flandre, Jespers, IEEE JSSC 1996; TI Precision Labs.*
+
+## Figures
+
+**Figure:** The \(g_m/I_D\) Methodology: Sizing Transistors by Efficiency block diagram
+
+**What it shows:** Typical schematic of The \(g_m/I_D\) Methodology: Sizing Transistors by Efficiency: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

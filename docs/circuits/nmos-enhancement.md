@@ -28,3 +28,13 @@ MOSFET basics
 
 ---
 *Generated study note.*
+
+## Figures
+
+![MOSFET structure](https://upload.wikimedia.org/wikipedia/commons/a/a5/MOSFET_Structure.png)
+
+**Figure:** MOSFET structure
+
+**What it shows:** Cross-section of an N-channel MOSFET: gate, source, drain, substrate. The gate voltage controls the channel between source and drain.
+
+Source: https://en.wikipedia.org/wiki/MOSFET

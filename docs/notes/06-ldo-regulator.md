@@ -68,3 +68,11 @@ PSRR \approx A_{EA} \cdot g_m \cdot R_{out}
 ---
 
 *References: Analog Devices precision labs; TI LDO application notes.*
+
+## Figures
+
+**Figure:** Low-Dropout (LDO) Regulator: Clean Power from a Noisy Supply block diagram
+
+**What it shows:** Typical schematic of Low-Dropout (LDO) Regulator: Clean Power from a Noisy Supply: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

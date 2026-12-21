@@ -83,3 +83,11 @@ at the cost of headroom: minimum output voltage \(\approx 2V_{OV}\).
 ---
 
 *References: Carusone/Johns & Martin; AICDesign lecture notes; CMOSedu study guide.*
+
+## Figures
+
+**Figure:** Current Mirrors: Copying a Bias Current with Precision block diagram
+
+**What it shows:** Typical schematic of Current Mirrors: Copying a Bias Current with Precision: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

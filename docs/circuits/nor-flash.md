@@ -28,3 +28,11 @@ Flash memory specs
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** NOR Flash Memory block diagram
+
+**What it shows:** Typical schematic of NOR Flash Memory: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

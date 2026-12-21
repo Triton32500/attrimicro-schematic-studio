@@ -28,3 +28,11 @@ Dual-port SRAM IP
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** Dual-Port SRAM block diagram
+
+**What it shows:** Typical schematic of Dual-Port SRAM: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

@@ -20,3 +20,11 @@ Medium-style study notes extracted from open analog IC design resources. Each no
 ## Sources
 
 Analog Integrated Circuit Design (Carusone/Johns & Martin), AICDesign.org, CMOSedu, TI Precision Labs, Stanford/Berkeley/MIT course materials, Prof. Razavi/Hajimiri lectures, OpenFASoC, and the Silveira gm/ID paper.
+
+## Figures
+
+**Figure:** Analog IC Design Notes (Basic to Medium) block diagram
+
+**What it shows:** Typical schematic of Analog IC Design Notes (Basic to Medium): shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

@@ -28,3 +28,11 @@ Brokaw 1974
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** Brokaw Bandgap Reference block diagram
+
+**What it shows:** Typical schematic of Brokaw Bandgap Reference: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

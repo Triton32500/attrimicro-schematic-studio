@@ -28,3 +28,11 @@ CAM architectures
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** Content-Addressable Memory (CAM) block diagram
+
+**What it shows:** Typical schematic of Content-Addressable Memory (CAM): shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

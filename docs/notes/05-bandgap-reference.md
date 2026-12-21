@@ -70,3 +70,11 @@ Result: \(V_{REF} \approx 1.25\,\text{V}\) (the silicon bandgap voltage), nearly
 ---
 
 *References: AICDesign temperature-stable references; CMOSedu study guide.*
+
+## Figures
+
+**Figure:** Bandgap Voltage Reference: Temperature-Independent Bias block diagram
+
+**What it shows:** Typical schematic of Bandgap Voltage Reference: Temperature-Independent Bias: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

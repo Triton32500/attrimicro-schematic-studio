@@ -20,3 +20,11 @@ Ripple; limited current; efficiency drops with load; EMI from switching.
 ## References
 Charge pump design guides; DC-DC converter texts.
 """
+
+## Figures
+
+**Figure:** Charge Pump: Voltage Multiplication Without Inductors block diagram
+
+**What it shows:** Typical schematic of Charge Pump: Voltage Multiplication Without Inductors: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

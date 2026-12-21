@@ -221,3 +221,11 @@ For each documented circuit (op-amp, LDO, ADC, etc.), the Verilog path is:
 ---
 
 *References: Verilog IEEE 1364; Verilog-AMS LRM; digital design textbooks; FPGA/ASIC tool flows.*
+
+## Figures
+
+**Figure:** How Verilog Code Is Produced and Connected: Step by Step block diagram
+
+**What it shows:** Typical schematic of How Verilog Code Is Produced and Connected: Step by Step: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

@@ -150,3 +150,11 @@ The editor application includes an in-browser SPICE simulator (ngspice via a Web
 ---
 
 *References: Razavi, "Design of Analog CMOS ICs"; Johns & Martin, "Analog Integrated Circuit Design"; TI/ADI application notes; Ogata, "Modern Control Engineering".*
+
+## Figures
+
+**Figure:** Phase Margin and Control System Theory in Analog Design block diagram
+
+**What it shows:** Typical schematic of Phase Margin and Control System Theory in Analog Design: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

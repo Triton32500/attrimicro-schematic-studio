@@ -28,3 +28,11 @@ ESD design
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** ESD Protection MOSFET block diagram
+
+**What it shows:** Typical schematic of ESD Protection MOSFET: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

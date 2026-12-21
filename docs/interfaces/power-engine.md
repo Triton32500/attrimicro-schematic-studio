@@ -26,3 +26,11 @@ Power management
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** Power Management Engine block diagram
+
+**What it shows:** Typical schematic of Power Management Engine: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

@@ -109,3 +109,11 @@ R_{out} \approx \frac{1}{g_m + g_{mb}}
 ---
 
 *References: Carusone/Johns & Martin; Berkeley EE140 notes.*
+
+## Figures
+
+**Figure:** Single-Stage Amplifiers: CS, CG, and Source Follower block diagram
+
+**What it shows:** Typical schematic of Single-Stage Amplifiers: CS, CG, and Source Follower: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

@@ -74,3 +74,11 @@ Phase noise (Leeson):
 ---
 
 *References: Razavi RF Microelectronics; TI oscillators.*
+
+## Figures
+
+**Figure:** Oscillators: Generating a Clock from Noise block diagram
+
+**What it shows:** Typical schematic of Oscillators: Generating a Clock from Noise: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

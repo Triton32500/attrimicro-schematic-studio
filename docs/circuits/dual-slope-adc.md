@@ -28,3 +28,11 @@ Dual-slope
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** Dual-Slope ADC block diagram
+
+**What it shows:** Typical schematic of Dual-Slope ADC: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

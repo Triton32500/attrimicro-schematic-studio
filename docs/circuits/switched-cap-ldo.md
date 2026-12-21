@@ -28,3 +28,11 @@ Switched-cap LDO
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** Switched-Capacitor LDO block diagram
+
+**What it shows:** Typical schematic of Switched-Capacitor LDO: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

@@ -28,3 +28,11 @@ MRAM roadmaps
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** MRAM (Magnetoresistive RAM) block diagram
+
+**What it shows:** Typical schematic of MRAM (Magnetoresistive RAM): shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

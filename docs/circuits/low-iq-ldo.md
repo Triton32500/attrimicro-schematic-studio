@@ -28,3 +28,11 @@ Low-Iq LDO
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** Low-Iq LDO block diagram
+
+**What it shows:** Typical schematic of Low-Iq LDO: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

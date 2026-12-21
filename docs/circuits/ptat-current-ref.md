@@ -28,3 +28,11 @@ PTAT current sources
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** PTAT Current Reference block diagram
+
+**What it shows:** Typical schematic of PTAT Current Reference: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

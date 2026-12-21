@@ -79,3 +79,11 @@ Rate of closure should be ~20 dB/decade; 40 dB/decade signals instability risk.
 ---
 
 *References: AICDesign two-stage op-amp notes; TI Precision Labs stability; Silveira gm/ID paper.*
+
+## Figures
+
+**Figure:** Two-Stage Miller Op-Amp: From Differential Input to Output block diagram
+
+**What it shows:** Typical schematic of Two-Stage Miller Op-Amp: From Differential Input to Output: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

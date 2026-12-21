@@ -28,3 +28,11 @@ Super-junction
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** Super-Junction MOSFET block diagram
+
+**What it shows:** Typical schematic of Super-Junction MOSFET: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

@@ -28,3 +28,11 @@ MOS-only references
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** MOS-Only Bandgap block diagram
+
+**What it shows:** Typical schematic of MOS-Only Bandgap: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

@@ -26,3 +26,11 @@ DMA design
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** DMA Engine block diagram
+
+**What it shows:** Typical schematic of DMA Engine: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

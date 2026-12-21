@@ -28,3 +28,13 @@ Flash ADC
 
 ---
 *Generated study note.*
+
+## Figures
+
+![Flash ADC](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Flash_ADC.svg/640px-Flash_ADC.svg.png)
+
+**Figure:** Flash ADC
+
+**What it shows:** Shows 2^N-1 comparators feeding a thermometer-to-binary encoder. All comparisons happen in one clock cycle, giving the highest speed.
+
+Source: https://en.wikipedia.org/wiki/Flash_ADC

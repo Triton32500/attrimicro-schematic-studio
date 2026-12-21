@@ -65,3 +65,11 @@ Phase noise (close-in, dominated by reference and loop):
 ---
 
 *References: Razavi, CMOS PLLs; Carusone/Johns & Martin.*
+
+## Figures
+
+**Figure:** Phase-Locked Loop (PLL): Locking Frequency and Phase block diagram
+
+**What it shows:** Typical schematic of Phase-Locked Loop (PLL): Locking Frequency and Phase: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

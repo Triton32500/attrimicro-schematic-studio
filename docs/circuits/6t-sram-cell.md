@@ -28,3 +28,13 @@ SRAM design guides
 
 ---
 *Generated study note.*
+
+## Figures
+
+![6T SRAM cell](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/6T_SRAM.svg/480px-6T_SRAM.svg.png)
+
+**Figure:** 6T SRAM cell
+
+**What it shows:** Two cross-coupled inverters store the bit; two access transistors connect to the bit lines. Read stability and write margin are set by the transistor sizing ratios.
+
+Source: https://en.wikipedia.org/wiki/Static_random-access_memory

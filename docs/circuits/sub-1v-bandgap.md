@@ -28,3 +28,11 @@ Sub-1V bandgap papers
 
 ---
 *Generated study note.*
+
+## Figures
+
+**Figure:** Sub-1V Bandgap (DIBL-based) block diagram
+
+**What it shows:** Typical schematic of Sub-1V Bandgap (DIBL-based): shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.

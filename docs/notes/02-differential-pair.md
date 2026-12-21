@@ -93,3 +93,11 @@ This is the basis of most CMOS op-amp input stages.
 ---
 
 *References: AICDesign differential amplifier notes; CMOSedu study guide.*
+
+## Figures
+
+**Figure:** The Differential Pair: The Heart of Analog Amplifiers block diagram
+
+**What it shows:** Typical schematic of The Differential Pair: The Heart of Analog Amplifiers: shows the main blocks, signal flow, and key nodes. Compare with the equations and use case above.
+
+Source: primary application note or datasheet for this circuit.
