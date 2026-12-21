@@ -1,167 +1,39 @@
-# Analog Canvas
+# Attrimicro Schematic Studio
 
-Analog Canvas is an open, connectivity-aware schematic editor and circuit
-gallery for analog design, where people and AI Agents work on the same circuit.
-
-[Browse the Gallery](https://analog-canvas.tokenzhang.com/) ·
-[Open the editor](https://analog-canvas.tokenzhang.com/editor) ·
-[Download the Windows preview](https://github.com/cascode-ai/analog-canvas/releases/download/desktop-preview-9f325996e025-18/analog-canvas-desktop-windows-x64-9f325996e025.zip) ·
-[Documentation](docs/README.md) · [Contributing](#contributing) · [Cite](#citation)
-
-## Goals
-
-- **One edit model for people and Agents.** An authorized Agent changes a
-  Project through MCP or HTTP with the same typed, revision-checked edits as
-  the editor ([architecture](docs/overall-product-plan.md)).
-- **A drawing is a circuit.** Connectivity, hierarchy and netlists come from
-  what is drawn. A tidy drawing, a clean save or an exit code never establishes
-  electrical correctness; that takes simulation and model evidence
-  ([core invariants](docs/overall-product-plan.md#core-invariants)).
-- **Textbook-quality figures.** Symbols and drawing style follow the Razavi
-  reference, the single visual authority
-  ([visual contract](docs/specs/razavi-visual-contract.md)), and SVG and PDF
-  exports stay vector ([export](docs/specs/export.md)).
-- **Gallery data.** Check revision rights before mirroring or AI training.
-  Existing grants and dataset licenses remain in force
-  ([usage policy](docs/specs/community-gallery.md#crawlers-ai-and-floods)).
-- **Fit existing flows.** Import and export structural SPICE and Spectre
-  ([compatibility](docs/user/spice-compatibility.md)), run the netlist with
-  your own simulator and PDK, and bring circuits in from Virtuoso or send them
-  to Virtuoso or Aether through [EDA plugins](docs/eda-import.md) that run
-  outside Canvas ([plugins](docs/specs/plugins.md)).
+A browser-based schematic editor and simulation workspace for analog and mixed-signal circuits.
 
 ## Start here
 
-- **Design a circuit:** [open the editor](https://analog-canvas.tokenzhang.com/editor)
-  to draw or import a netlist, build a hierarchy, check it, simulate SKY130 and IHP SG13G2
-  with ngspice in your browser, and export figures or netlists. **Save** keeps
-  the Project private; **Publish** shares it with the Gallery
-  ([user guide](docs/user/getting-started.md)).
-- **Check a device:** [search process releases](https://analog-canvas.tokenzhang.com/devices)
-  for drawings, netlist calls, browser runs and measured agreement.
-- **Explore or download circuits:**
-  [browse the Gallery](https://analog-canvas.tokenzhang.com/), or download any
-  public selection with one script and no account
-  ([bulk download](docs/specs/community-gallery.md#crawlers-ai-and-floods)).
-- **Connect an Agent:** click **Agent** in the editor and paste the connection
-  message into an Agent that can run tools, such as Claude Code or Codex
-  ([Agent guide](docs/agent/README.md)). Try [reusing an AC Testbench on a second
-  SKY130 OTA](netlists/sky130-miller-ota/README.md). Agents and scripts can also draw
-  without a browser from the [command line](docs/user/command-line.md).
-- **Connect another tool:** [plugins](https://analog-canvas.tokenzhang.com/plugins)
-  bring circuits in from Virtuoso, send them to Virtuoso or Aether, and connect
-  other environments. They run outside Canvas; add, adopt or request one in the
-  [plugins repository](https://github.com/cascode-ai/analog-canvas-plugins).
-- **Work offline or in slides:** the unsigned Windows desktop preview needs no
-  account ([setup](apps/desktop/README.md)), and the
-  [PowerPoint add-in](apps/powerpoint/README.md) reopens an embedded Project
-  from its slide.
+1. **Design a circuit.** Open the editor to draw or import a netlist. Build a hierarchy. Check the design. Simulate SKY130 and IHP SG13G2 with ngspice in your browser. Export figures or netlists.
+2. **Save keeps the Project private.** Publish shares it with the Gallery.
 
-## Run locally
+## Check a device
 
-With Node.js 24 or newer and pnpm 11.16.0 or newer, from the repository root:
+Search process releases for drawings, netlist calls, browser runs, and measured agreement.
 
-```sh
-pnpm install --frozen-lockfile
-pnpm build
-pnpm dev
-```
+## Explore or download circuits
 
-Build verifies the public PDK archives. The
-[process package contract](docs/specs/process-packages.md#build-and-release)
-describes cache-only setup.
+Browse the Gallery. Download any public selection with one script and no account (bulk download).
 
-Open `/editor` at the printed local URL. The development server starts a local
-Agent relay on first use, so **Agent** works without a separate Worker. The
-relay runs workspace packages from their built `dist/` output: after pulling
-package changes, rerun `pnpm build` and restart `pnpm dev`.
+## Connect an Agent
 
-## Repository map
+Click Agent in the editor. Paste the connection message into an Agent that can run tools, such as Claude Code or Codex. Try reusing an AC Testbench on a second SKY130 OTA. Agents and scripts can also draw without a browser from the command line.
 
-- `apps/`: the web editor with its Gallery and account surfaces (`editor/`),
-  the MCP server (`mcp-server/`), the Windows desktop preview (`desktop/`) and
-  the PowerPoint add-in (`powerpoint/`).
-- `packages/`: the circuit model, Edit Engine, connectivity, components, SPICE
-  and RNL interchange, export, simulation and the Agent contract. Which package
-  owns each concern: [sources of truth](docs/overall-product-plan.md#sources-of-truth).
-- `worker/`: the Cloudflare Worker and Durable Objects behind hosting, the
-  Gallery, accounts, Cloud Projects and Agent relay sessions.
-- `containers/`: ngspice startup policy and the China regional runtime
-  (`canvas-cn/`).
-- `netlists/`: one circuit per directory for the import corpus, simulation
-  examples and Agent layout evaluation.
-- `fixtures/`: test inputs and goldens, including the
-  [Razavi visual reference](fixtures/visual-reference/razavi-reference-v1/).
-- `scripts/`: build, generation, validation-gate, release and deployment
-  tooling; `config/` holds the Gallery, validation-gate and MCP-distribution
-  settings.
-- `references/` and `.agents/`: pinned external sources and the original
-  development skills.
-- `docs/`: the documentation ([index](docs/README.md)).
+## Connect another tool
 
-## Contributing
+Plugins bring circuits in from Virtuoso, send them to Virtuoso or Aether, and connect other environments. They run outside Canvas. Add, adopt, or request one in the plugins repository.
 
-- Share a circuit or Testbench in the [Gallery](https://analog-canvas.tokenzhang.com/)
-  or check a drawing in [Review](https://analog-canvas.tokenzhang.com/review).
-- Change a built-in symbol or its electrical rules in the [Component Library](packages/components/README.md).
-- Add a process device, model, Profile or independent qualification in [PDKs](https://github.com/cascode-ai/analog-canvas-pdks#contribute).
-- Build or register an external integration with [Plugins](https://github.com/cascode-ai/analog-canvas-plugins/blob/main/CONTRIBUTING.md).
-- For the editor, simulation engine, app integrations, docs or infrastructure,
-  see the [Canvas development guide](docs/README.md#contributor-reading-order).
+## Work offline or in slides
 
-Reports, technical proposals, reproductions and independent checks need no code.
-Use Issues in [Canvas](https://github.com/cascode-ai/analog-canvas/issues),
-[PDKs](https://github.com/cascode-ai/analog-canvas-pdks/issues) or
-[Plugins](https://github.com/cascode-ai/analog-canvas-plugins/issues).
-Report bugs in registered plugins to their source repositories.
-Small fixes can go straight to a PR. Discussing substantial changes first helps.
-Agent-assisted work is welcome. Follow the relevant guide for evidence,
-disclosure, licensing and safety.
+The unsigned Windows desktop preview needs no account. The PowerPoint add-in reopens an embedded Project from its slide.
 
-Keep GitHub author and co-author credit for those who wrote the code.
-Link reports, proposals, reproductions and reviews or thank their contributors by name.
+## Documentation
 
-## Contributors
-
-### Circuit & Community Contributors
-
-Thank you to everyone who shares circuits, fixes drawings or reviews public work.
-
-<a href="https://analog-canvas.tokenzhang.com/contributors" target="_blank" rel="noopener noreferrer"><img src="https://analog-canvas.tokenzhang.com/contributors.svg" alt="This week’s Gallery contributors. Open the full directory."></a>
-
-<a href="https://analog-canvas.tokenzhang.com/contributors" target="_blank" rel="noopener noreferrer">Browse all Gallery contributors</a>
-
-Software contributors · [Canvas](https://github.com/cascode-ai/analog-canvas/graphs/contributors) ·
-[PDKs](https://github.com/cascode-ai/analog-canvas-pdks/graphs/contributors) ·
-[Plugins](https://github.com/cascode-ai/analog-canvas-plugins/graphs/contributors)
+- Analog IC notes: `docs/notes/`
+- 100 circuit notes: `docs/circuits/` (index: `docs/INDEX_100.md`)
+- Interface, memory, and engine notes: `docs/interfaces/` (index: `docs/INDEX_INTERFACES.md`)
+- Example netlists: `docs/examples/ics/`
 
 ## License
 
-See [licensing and reuse](docs/licensing.md) for the design exception, scheduled CC BY-SA 4.0 component data and MIT exchange material.
-
-Copyright © 2026 Zengchun Chen and Zhishuai Zhang.
-
-Except where otherwise noted, Analog Canvas is licensed under the
-[GNU Affero General Public License v3.0 only](LICENSE.md)
-(`AGPL-3.0-only`). Modified versions that are distributed or made available
-for remote network interaction must provide their Corresponding Source under
-the same license. Third-party dependencies, reference material, and assets
-retain their respective copyright and license terms.
-
-## Citation
-
-If you use Analog Canvas in research, teaching, or another publication, cite:
-
-> Zengchun Chen and Zhishuai Zhang. _Analog Canvas_. 2026.
-> Available at: https://analog-canvas.tokenzhang.com/
-> Source code: https://github.com/cascode-ai/analog-canvas
-
-```bibtex
-@software{chen2026analogcanvas,
-  author = {Chen, Zengchun and Zhang, Zhishuai},
-  title = {Analog Canvas},
-  year = {2026},
-  url = {https://analog-canvas.tokenzhang.com/},
-  note = {Source code: https://github.com/cascode-ai/analog-canvas}
-}
-```
+AGPL-3.0. See LICENSE.
