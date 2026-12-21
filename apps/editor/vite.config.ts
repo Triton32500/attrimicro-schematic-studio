@@ -63,7 +63,7 @@ function versionStaticServiceWorker(): Plugin {
 export default defineConfig({
   // Relative base so the build works on GitHub Pages project sites (/repo-name/)
   // and on any static host without a domain root.
-  base: "./",
+  base: "/attrimicro-schematic-studio/",
   // Share the small Gallery helpers without pulling in React. The development
   // test build preserves harness exports, which precludes this grouping.
   build:
